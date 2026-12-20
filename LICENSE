@@ -32,7 +32,8 @@ PART 2: REVIEWS, CALIBRATION DATASETS, AND DOCUMENTATION — CC-BY-4.0
 Copyright (c) 2026 Sergei L. Kosakovsky Pond and Contributors
 
 All generated peer reviews (`reviews/`, `calibration/`, `ood/`, `repeatability/`,
-`peer_review_exp/`, `secular_trend_exp/`, `spond_self_audit/`), structured
+`peer_review_exp/`, `secular_trend_exp/`, `spond_self_audit/`,
+`anton_self_audit/`, `field_expansion_160/`, `open_review_exp/`), structured
 JSON metadata/calibration tables, and Markdown documentation (`*.md`) in this
 repository are licensed under the Creative Commons Attribution 4.0
 International License (CC-BY-4.0).
