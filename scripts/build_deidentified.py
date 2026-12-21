@@ -5,18 +5,16 @@ import re
 import json
 import random
 
-os.makedirs(str(REPO_ROOT / "papers_anon"), exist_ok=True)
-os.makedirs(str(REPO_ROOT / "reviews_anon"), exist_ok=True)
-
-with open(str(REPO_ROOT / "cohorts.json")) as f:
-    cohorts = json.load(f)
-
-ab_papers = cohorts["cohort_a"] + cohorts["cohort_b"]
-rng = random.Random(20261028)
-shuffled = list(ab_papers)
-rng.shuffle(shuffled)
-
-anon_map = {}
+def _load_ab_shuffled():
+    os.makedirs(str(REPO_ROOT / "papers_anon"), exist_ok=True)
+    os.makedirs(str(REPO_ROOT / "reviews_anon"), exist_ok=True)
+    with open(str(REPO_ROOT / "cohorts.json")) as f:
+        cohorts = json.load(f)
+    ab_papers = cohorts["cohort_a"] + cohorts["cohort_b"]
+    rng = random.Random(20261028)
+    shuffled = list(ab_papers)
+    rng.shuffle(shuffled)
+    return shuffled
 
 def extract_inline_formulas_from_xml(xml_text):
     """Ensure any <inline-formula> / <tex-math> tags in raw XML/HTML text are unwrapped into inline LaTeX."""
@@ -139,6 +137,41 @@ def scrub_manuscript(txt, meta, anon_id="ANON"):
     body = re.sub(r"https?://(?:www\.)?workflowhub\.eu/[^\s\)\]>]+", "[WORKFLOWHUB_REDACTED]", body, flags=re.IGNORECASE)
     body = re.sub(r"https?://(?:www\.)?(?:zenodo\.org/records?/\d+|figshare\.com/[^\s\)\]>]+|osf\.io/[A-Za-z0-9]+)", "[ARCHIVE_DOI_REDACTED]", body, flags=re.IGNORECASE)
 
+    # Hardened scrubbing for personal web hosts, publisher reporting-summary boilerplate,
+    # and inline IRB/ethics/MTA institutions (h/t Zach Hensel, PubPeer #comment-1319323).
+    body = re.sub(
+        r"(?:https?://)?(?:www\.)?(?:[A-Za-z0-9_.-]+\.(?:weebly\.com|github\.io|gitlab\.io|wixsite\.com|wordpress\.com|blogspot\.com|netlify\.app|vercel\.app)|sites\.google\.com/[^\s\)\]>]+|[^\s\)\]>]+/~[A-Za-z0-9_.-]+)(?:/[^\s\)\]>]*)?",
+        "[PERSONAL_URL_REDACTED]",
+        body,
+        flags=re.IGNORECASE,
+    )
+    body = re.sub(
+        r"\b(?:Nature\s+(?:Research|Portfolio)\s+Reporting\s+Summary|Cell\s+Press\s+STAR\s+Methods)\b",
+        "[PUBLISHER_SUMMARY_REDACTED]",
+        body,
+        flags=re.IGNORECASE,
+    )
+    _inst_pat = (
+        r"(?:the\s+)?(?:University\s+of\s+[A-Z][A-Za-z]+(?:\s+[A-Z][A-Za-z]+){0,3}"
+        r"|UC\s+[A-Z][A-Za-z]+"
+        r"|[A-Z][A-Za-z]+(?:\s+[A-Z][A-Za-z]+){0,3}\s+(?:University|College|Institute\s+of\s+Technology|Medical\s+Center|School\s+of\s+Medicine|University\s+Hospital|Children's\s+Hospital))"
+    )
+    body = re.sub(
+        rf"((?i:\b(?:ethical\s+regulations|ethics\s+committee|institutional\s+review\s+board|IRB|animal\s+care\s+and\s+use\s+committee|IACUC|research\s+ethics\s+board)\s+(?:of|at|from)\s+)){_inst_pat}",
+        r"\1[INSTITUTION_REDACTED]",
+        body,
+    )
+    body = re.sub(
+        rf"((?i:\bMaterial\s+Transfer\s+Agreement\s+between\s+)[^.;,\n]{{1,60}}?\s+and\s+){_inst_pat}",
+        r"\1[INSTITUTION_REDACTED]",
+        body,
+    )
+    body = re.sub(
+        rf"((?i:\bMaterial\s+Transfer\s+Agreement\s+between\s+)){_inst_pat}(\s+and\s+)",
+        r"\1[INSTITUTION_REDACTED]\2",
+        body,
+    )
+
     # Scrub author surnames from the author list (including short surnames when followed by et al. or year citations)
     common_words = {"wang", "chen", "zhang", "yang", "long", "park", "hill", "wood", "hall", "king", "west", "cole", "ross", "cook", "bell", "ward", "cox", "gray", "hunt", "pond", "love", "berg", "field"}
     if meta.get("authors"):
@@ -149,6 +182,13 @@ def scrub_manuscript(txt, meta, anon_id="ANON"):
                 # Always scrub 'Surname et al.' self-citations regardless of surname length
                 if len(surname) >= 3:
                     body = re.sub(r"\b" + re.escape(surname) + r"\s+et\s+al\.?", "[AUTHOR et al.]", body, flags=re.IGNORECASE)
+                if len(surname) >= 4 and surname.lower() not in common_words:
+                    body = re.sub(
+                        r"https?://[^\s\)\]>]*" + re.escape(surname) + r"[^\s\)\]>]*",
+                        "[PERSONAL_URL_REDACTED]",
+                        body,
+                        flags=re.IGNORECASE,
+                    )
                 if len(surname) >= 5 and surname.lower() not in common_words:
                     body = re.sub(r"\b" + re.escape(surname) + r"\b", "[AUTHOR]", body)
 
@@ -168,6 +208,8 @@ def scrub_manuscript(txt, meta, anon_id="ANON"):
     return "\n".join(header) + "\n" + body
 
 if __name__ == "__main__":
+    shuffled = _load_ab_shuffled()
+    anon_map = {}
     for idx, meta in enumerate(shuffled, 1):
         anon_id = f"ANON_{idx:02d}"
         pmcid = meta["pmcid"]
