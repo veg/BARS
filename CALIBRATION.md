@@ -27,11 +27,14 @@ Because `Gemini 4 Argon` (`gemini-4-argon`) was retired from standard catalogs i
 
 | Comparison | Pearson `r` | Spearman `ρ` | `ICC(2,1)` Consistency / Abs | Mean `Δ` (`SD`) | `<5.0` Agreement | `<6.0` Agreement | Median Latency |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `Gemini 4 Neon (High)` vs. `Argon` Mean3 | 0.9652 | 0.9698 | 0.9188 / 0.7974 | -1.224 (0.886) | 26/30 (86.7%) | 24/30 (80.0%) | 117.3s |
-| `Gemini Helium (High)` vs. `Argon` Mean3 | 0.9514 | 0.9517 | 0.8537 / 0.7298 | -1.238 (1.132) | 26/30 (86.7%) | 23/30 (76.7%) | 67.0s |
-| `Gemini Helium (High)` vs. `Neon (High)` | 0.9811 | 0.9860 | 0.9691 / 0.9701 | -0.013 (0.423) | 30/30 (100.0%) | 29/30 (96.7%) | ~1.75× faster |
+| `Gemini 4 Neon (High)` vs. `Argon` Mean3 (`n=30`) | 0.9652 | 0.9698 | 0.9188 / 0.7974 | -1.224 (0.886) | 26/30 (86.7%) | 24/30 (80.0%) | 117.3s |
+| `Gemini Helium (High)` vs. `Argon` Mean3 (`n=30`) | 0.9514 | 0.9517 | 0.8537 / 0.7298 | -1.238 (1.132) | 26/30 (86.7%) | 23/30 (76.7%) | 67.0s |
+| `Gemini Helium (High)` vs. `Neon (High)` (`n=30`) | 0.9811 | 0.9860 | 0.9691 / 0.9701 | -0.013 (0.423) | 30/30 (100.0%) | 29/30 (96.7%) | ~1.75× faster |
+| `Claude Opus 5.5 (High)` vs. `Argon` Mean3 (`n=18`) | 0.9769 | 0.9835 | 0.9283 / 0.8850 | -0.748 (0.871) | 18/18 (100.0%) | 17/18 (94.4%) | 93.6s |
+| `Claude Opus 5.5 (High)` vs. `Neon (High)` (`n=18`) | 0.9615 | 0.9633 | 0.9610 / 0.9077 | +0.678 (0.543) | 16/18 (88.9%) | 16/18 (88.9%) | — |
+| `Claude Opus 5.5 (High)` vs. `Helium (High)` (`n=18`) | 0.9571 | 0.9550 | 0.9484 / 0.8815 | +0.711 (0.576) | 16/18 (88.9%) | 15/18 (83.3%) | — |
 
-Linear anchor maps fitted strictly on the 30-paper repeatability anchor: `Argon_mean3 = -0.267 + 1.325 * Neon` (`Argon 5.0` → `3.98`, `Argon 6.0` → `4.73`) and `Argon_mean3 = -1.180 + 1.528 * Helium` (`Argon 5.0` → `4.04`, `Argon 6.0` → `4.70`). Verified `B1` anchor scores (`n = 10`): `6.73` (`Neon`, min `5.3`, `10/10 >= 5.0`) and `6.35` (`Helium`, min `5.5`, `10/10 >= 5.0`).
+Linear anchor maps fitted strictly on the repeatability anchor: `Argon_mean3 = -0.267 + 1.325 * Neon` (`Argon 5.0` → `3.98`, `Argon 6.0` → `4.73`), `Argon_mean3 = -1.180 + 1.528 * Helium` (`Argon 5.0` → `4.04`, `Argon 6.0` → `4.70`), and `Argon_mean3 = -1.160 + 1.348 * Opus` (`Argon 5.0` → `4.57`). Verified `A1 vs. B1` anchor separation: `Argon Mean3` (`9/9` internal vs. `10/10` B1, raw `AUC = 0.980`, internal `AUC = 1.000`), `Neon` (`6.73` B1, raw `AUC = 0.990`, internal `AUC = 1.000`), `Helium` (`6.35` B1, raw `AUC = 0.995`, internal `AUC = 1.000`), and Anthropic `Claude Opus 5.5 (High)` (`7.39` B1 vs. `4.20` A1 / `3.60` internal, raw `AUC = 0.971` [`5` A1 vs. `7` B1], internal `AUC = 1.000` [`4/4` vs. `7/7`]; `12/30` anchor papers were blocked by the CLI proxy's content-safety filter on `Opus`, including SARS-CoV-2 evolution and forensic genetics papers, vs. `0/235` blocked on `Neon`/`Helium`).
 
 #### Pre-Locked `Cohort A2 / B2` Validation (`N = 50`, Zero Post-Review Label Changes; `calibration_v2/results_v2_50.json`)
 

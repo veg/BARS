@@ -1,0 +1,171 @@
+{
+  "n_pooled_everyday": 1076,
+  "disaggregated_funding_1076": {
+    "zero_grants_declared": {
+      "n": 615,
+      "mean": 6.136,
+      "sd": 1.85,
+      "median": 6.4,
+      "pct_lt_5": 27.5
+    },
+    "non_nih_grants_declared": {
+      "n": 239,
+      "mean": 6.071,
+      "sd": 1.782,
+      "median": 6.2,
+      "pct_lt_5": 28.9
+    },
+    "nih_reporter_linked": {
+      "n": 222,
+      "mean": 7.368,
+      "sd": 1.428,
+      "median": 7.8,
+      "pct_lt_5": 8.1
+    }
+  },
+  "nih_constant_2025_usd_brackets_222": {
+    "lt_250k": {
+      "n": 14,
+      "mean": 6.579,
+      "sd": 1.489,
+      "median": 6.95,
+      "pct_lt_5": 21.4,
+      "median_usd_2025": 163568.0
+    },
+    "250k_to_600k": {
+      "n": 41,
+      "mean": 7.127,
+      "sd": 1.697,
+      "median": 7.7,
+      "pct_lt_5": 12.2,
+      "median_usd_2025": 428550.0
+    },
+    "lt_600k_combined": {
+      "n": 55,
+      "mean": 6.987,
+      "sd": 1.651,
+      "median": 7.6,
+      "pct_lt_5": 14.5,
+      "median_usd_2025": 364959.0
+    },
+    "600k_to_1_5m": {
+      "n": 62,
+      "mean": 7.292,
+      "sd": 1.484,
+      "median": 7.55,
+      "pct_lt_5": 9.7,
+      "median_usd_2025": 1035527.0
+    },
+    "ge_1_5m": {
+      "n": 105,
+      "mean": 7.611,
+      "sd": 1.218,
+      "median": 8.0,
+      "pct_lt_5": 3.8,
+      "median_usd_2025": 3057819.0
+    },
+    "800k_to_2_0m": {
+      "n": 70,
+      "mean": 7.549,
+      "sd": 1.345,
+      "median": 7.8,
+      "pct_lt_5": 7.1,
+      "median_usd_2025": 1309083.0
+    },
+    "ge_2_0m": {
+      "n": 81,
+      "mean": 7.61,
+      "sd": 1.194,
+      "median": 8.0,
+      "pct_lt_5": 2.5,
+      "median_usd_2025": 3677673.0
+    },
+    "ols_year_adjusted_ref_lt600k": {
+      "terms": [
+        "intercept",
+        "decade_centered_2010",
+        "tier_600k_1_5m",
+        "tier_ge_1_5m"
+      ],
+      "beta": [
+        6.9065,
+        -0.3896,
+        0.337,
+        0.6366
+      ],
+      "se": [
+        0.1837,
+        0.0889,
+        0.2512,
+        0.2257
+      ],
+      "p": [
+        0.0,
+        2e-05,
+        0.18113,
+        0.00523
+      ]
+    },
+    "log10_usd2025_vs_score_pearson": {
+      "r": 0.1363,
+      "p": 0.0425
+    }
+  },
+  "apc_tiers_2020_2025_only": {
+    "n_total": 432,
+    "tiers": {
+      "Commercial Megajournals ($1.7k-$3.9k)": {
+        "n": 236,
+        "mean": 5.076,
+        "sd": 1.675,
+        "median": 5.0,
+        "pct_lt_5": 49.6,
+        "mean_core8": 3.944,
+        "mean_apc_usd": 2955.0
+      },
+      "Diamond / Subsidized ($0-$1.2k)": {
+        "n": 10,
+        "mean": 3.7,
+        "sd": 1.811,
+        "median": 3.3,
+        "pct_lt_5": 80.0,
+        "mean_core8": 2.88,
+        "mean_apc_usd": 0.0
+      },
+      "High-APC Selective ($4.5k-$7.0k)": {
+        "n": 25,
+        "mean": 7.444,
+        "sd": 1.249,
+        "median": 7.7,
+        "pct_lt_5": 4.0,
+        "mean_core8": 5.869,
+        "mean_apc_usd": 6175.0
+      },
+      "Luxury Flagships ($9.5k-$12.3k)": {
+        "n": 9,
+        "mean": 7.756,
+        "sd": 1.195,
+        "median": 8.2,
+        "pct_lt_5": 0.0,
+        "mean_core8": 6.122,
+        "mean_apc_usd": 11483.0
+      },
+      "Selective Society / Univ Press ($2.0k-$4.2k)": {
+        "n": 152,
+        "mean": 6.129,
+        "sd": 1.993,
+        "median": 6.4,
+        "pct_lt_5": 28.9,
+        "mean_core8": 4.83,
+        "mean_apc_usd": 3216.0
+      }
+    },
+    "society_vs_megajournal": {
+      "diff_points": 1.053,
+      "welch_t": 5.4003,
+      "welch_p": 1.4137375587285447e-07,
+      "mannwhitney_p": 1.8415269800881815e-07
+    }
+  },
+  "cohort_b_exact_reconciliation": "Exact Cohort B overall mean across N=50 is 8.6120 \u00b1 0.9257 (rounded 8.61 \u00b1 0.93)."
+}

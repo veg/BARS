@@ -216,10 +216,14 @@ def summarize_telemetry(tel: dict[str, dict[str, Any]]) -> dict[str, Any]:
 def run_repeatability_summary() -> dict[str, Any]:
     rep_res = {r["anon_id"]: r for r in json.loads((REPO_ROOT / "repeatability/repeatability_results.json").read_text(encoding="utf-8"))}
     manifest = json.loads((REPO_ROOT / "repeatability/manifest.json").read_text(encoding="utf-8"))
+    cohorts_200 = json.loads((REPO_ROOT / "calibration/cohorts_200.json").read_text(encoding="utf-8"))
+    audit_by_id = {r["cohort_id"]: r.get("audit_status") for r in cohorts_200["cohort_a"]}
     neon_dir = REPO_ROOT / "repeatability/v2_neon_high_reviews"
     helium_dir = REPO_ROOT / "repeatability/v2_helium_high_reviews"
+    opus_dir = REPO_ROOT / "repeatability/v2_opus_5_5_high_reviews"
     neon_tel = load_telemetry(REPO_ROOT / "repeatability/v2_neon_high_telemetry.jsonl")
     helium_tel = load_telemetry(REPO_ROOT / "repeatability/v2_helium_high_telemetry.jsonl")
+    opus_tel = load_telemetry(REPO_ROOT / "repeatability/v2_opus_5_5_high_telemetry.jsonl")
 
     rows = []
     for item in manifest["selected_30"]:
@@ -227,10 +231,13 @@ def run_repeatability_summary() -> dict[str, Any]:
         ar = rep_res[aid]
         ns = parse_scores(neon_dir / f"{aid}.md")
         hs = parse_scores(helium_dir / f"{aid}.md")
+        op_path = opus_dir / f"{aid}.md"
+        os_ = parse_scores(op_path) if op_path.exists() else None
         rows.append({
             "anon_id": aid,
             "cohort_id": item["cohort_id"],
             "cohort": item["cohort"],
+            "audit_status": audit_by_id.get(item["cohort_id"]),
             "pmcid": item["pmcid"],
             "argon_run1": ar["run1"]["overall"],
             "argon_mean3": round(ar["mean_overall"], 3),
@@ -238,26 +245,77 @@ def run_repeatability_summary() -> dict[str, Any]:
             "neon_core": ns["core"],
             "helium_high": hs["overall"],
             "helium_core": hs["core"],
+            "opus_5_5_high": os_["overall"] if os_ else None,
+            "opus_core": os_["core"] if os_ else None,
         })
 
     def subset_stats(sub: list[dict[str, Any]]) -> dict[str, Any]:
-        return {
+        out_s: dict[str, Any] = {
             "neon_vs_argon_run1": compare_pair("Neon vs Argon Run1", [r["argon_run1"] for r in sub], [r["neon_high"] for r in sub]),
             "neon_vs_argon_mean3": compare_pair("Neon vs Argon Mean3", [r["argon_mean3"] for r in sub], [r["neon_high"] for r in sub]),
             "helium_vs_argon_run1": compare_pair("Helium vs Argon Run1", [r["argon_run1"] for r in sub], [r["helium_high"] for r in sub]),
             "helium_vs_argon_mean3": compare_pair("Helium vs Argon Mean3", [r["argon_mean3"] for r in sub], [r["helium_high"] for r in sub]),
             "helium_vs_neon": compare_pair("Helium vs Neon", [r["neon_high"] for r in sub], [r["helium_high"] for r in sub]),
         }
+        osub = [r for r in sub if r["opus_5_5_high"] is not None]
+        if len(osub) >= 3:
+            out_s["opus_vs_argon_run1"] = compare_pair("Opus vs Argon Run1", [r["argon_run1"] for r in osub], [r["opus_5_5_high"] for r in osub])
+            out_s["opus_vs_argon_mean3"] = compare_pair("Opus vs Argon Mean3", [r["argon_mean3"] for r in osub], [r["opus_5_5_high"] for r in osub])
+            out_s["opus_vs_neon"] = compare_pair("Opus vs Neon", [r["neon_high"] for r in osub], [r["opus_5_5_high"] for r in osub])
+            out_s["opus_vs_helium"] = compare_pair("Opus vs Helium", [r["helium_high"] for r in osub], [r["opus_5_5_high"] for r in osub])
+        return out_s
+
+    def a1_b1_sep(key: str) -> dict[str, Any] | None:
+        a_all = [r[key] for r in rows if r["cohort"] == "A" and r[key] is not None]
+        a_int = [r[key] for r in rows if r["cohort"] == "A" and r["audit_status"] == "internal_flaw" and r[key] is not None]
+        b_all = [r[key] for r in rows if r["cohort"] == "B" and r[key] is not None]
+        if not a_all or not b_all:
+            return None
+        # Linear map vs Argon_mean3 on completed rows
+        valid = [r for r in rows if r[key] is not None]
+        xs = [r[key] for r in valid]
+        ys = [r["argon_mean3"] for r in valid]
+        mx, my = mean(xs), mean(ys)
+        slope = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sum((x - mx) ** 2 for x in xs)
+        intercept = my - slope * mx
+        c5 = round((5.0 - intercept) / slope, 2)
+        return {
+            "n_a1": len(a_all),
+            "n_a1_internal": len(a_int),
+            "n_b1": len(b_all),
+            "a1_mean": round(mean(a_all), 3),
+            "a1_sd": round(sd(a_all), 3),
+            "a1_internal_mean": round(mean(a_int), 3) if a_int else None,
+            "b1_mean": round(mean(b_all), 3),
+            "b1_sd": round(sd(b_all), 3),
+            "roc_auc_raw": round(roc_auc(a_all, b_all), 4),
+            "roc_auc_internal": round(roc_auc(a_int, b_all), 4) if a_int else None,
+            "se_raw_lt5": f"{sum(1 for x in a_all if x < 5.0)}/{len(a_all)}",
+            "se_internal_lt5": f"{sum(1 for x in a_int if x < 5.0)}/{len(a_int)}" if a_int else None,
+            "sp_raw_lt5": f"{sum(1 for x in b_all if x >= 5.0)}/{len(b_all)}",
+            "argon_5_0_equivalent": c5,
+            "linear_map": f"Argon_mean3 = {intercept:.3f} + {slope:.3f} * {key}",
+            "se_internal_adj": f"{sum(1 for x in a_int if x < c5)}/{len(a_int)}" if a_int else None,
+            "sp_adj": f"{sum(1 for x in b_all if x >= c5)}/{len(b_all)}",
+        }
 
     out = {
         "n_papers": len(rows),
+        "n_opus_completed": sum(1 for r in rows if r["opus_5_5_high"] is not None),
         "overall_30": subset_stats(rows),
         "by_cohort": {
             c: subset_stats([r for r in rows if r["cohort"] == c]) for c in ("A", "B", "C")
         },
+        "anchor_a1_vs_b1_separation": {
+            "argon_mean3": a1_b1_sep("argon_mean3"),
+            "neon_high": a1_b1_sep("neon_high"),
+            "helium_high": a1_b1_sep("helium_high"),
+            "opus_5_5_high": a1_b1_sep("opus_5_5_high"),
+        },
         "telemetry": {
             "gemini-4-neon-high": summarize_telemetry(neon_tel),
             "gemini-helium-high": summarize_telemetry(helium_tel),
+            "claude-opus-5-5-high": summarize_telemetry(opus_tel),
         },
         "per_paper": rows,
     }

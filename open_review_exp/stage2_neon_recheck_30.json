@@ -1,0 +1,210 @@
+{
+  "protocol": "Independent cross-generation Stage 2 concordance re-adjudication (blind to Argon labels)",
+  "model": "gemini-4-neon-high",
+  "seed": 20261231,
+  "n_dossiers": 30,
+  "n_selective": 15,
+  "n_megajournal": 15,
+  "total_human_critiques_evaluated": 107,
+  "argon_vs_neon_resolution_unresolved_vs_addressed": {
+    "agreement": "89/107 (83.2%)",
+    "cohen_kappa": 0.4861
+  },
+  "argon_vs_neon_stage1_recall_match_vs_missed": {
+    "agreement": "69/107 (64.5%)",
+    "cohen_kappa": 0.3548
+  },
+  "recall_on_neon_unresolved": "12/20 (60.0%)",
+  "recall_on_argon_unresolved_graded_by_neon": "17/24 (70.8%)",
+  "all_critiques_recall_argon": "81/107 (75.7%)",
+  "all_critiques_recall_neon": "43/107 (40.2%)",
+  "neon_resolution_by_recall": {
+    "caveated_structural_limitation | Direct Match": 14,
+    "caveated_structural_limitation | Missed": 17,
+    "caveated_structural_limitation | Partial Match": 12,
+    "erased_reporting_omission | Missed": 39,
+    "erased_reporting_omission | Partial Match": 5,
+    "unresolved | Direct Match": 5,
+    "unresolved | Missed": 8,
+    "unresolved | Partial Match": 7
+  },
+  "ai_only_catches_audit": {
+    "total": 113,
+    "counts": {
+      "confirmed_ai_only": 110,
+      "ambiguous": 3
+    },
+    "confirmed_ai_only_pct": 97.3
+  },
+  "additional_human_critiques_flagged_by_neon_dossiers": 17,
+  "additional_human_critiques_total_items": 50,
+  "additional_human_critiques_detail": [
+    {
+      "anon_id": "OPEN_ANON_005",
+      "items": [
+        "Lack of tissue-specific causal genetic proof (such as conditional deletion of Haao in the yolk sac versus embryo using Cre driver lines or tetraploid embryo-ES cell complementation) to definitively establish that yolk sac endoderm NAD synthesis is essential for preventing CNDD (Reviewer #2).",
+        "Absence of longitudinal metabolite measurements at developmental stages after E10.5 following return to the Breeder diet to determine NAD recovery kinetics and the true duration of embryonic NAD deficiency (Reviewer #1).",
+        "Lack of direct RNA, protein, or enzymatic validation in the embryo itself during the E7.5-E10.5 susceptibility window (prior to the E11.5 HAAO assay) to confirm absence of embryonic kynurenine pathway activity rather than relying solely on reanalyzed scRNA-seq (Reviewer #1)."
+      ]
+    },
+    {
+      "anon_id": "OPEN_ANON_009",
+      "items": [
+        "Reviewer #1: Lack of orthogonal or functional validation (e.g., qPCR or CRISPR) for candidate hub genes weakens mechanistic claims.",
+        "Reviewer #2: The initial analysis only correlated WGCNA module eigengenes with SNP principal components without directly testing associations between transcriptome-derived SNPs and climatic variables, evaluating climate-related differential expression of SNP-bearing transcripts, or using GO enrichment to test whether differentially expressed transcripts and climate-associated SNP-bearing transcripts share biological functions.",
+        "Reviewer #3: Missing sampling-day environmental covariates beyond air temperature (specifically relative humidity / moisture conditions), which can substantially influence water-stress gene expression across sites."
+      ]
+    },
+    {
+      "anon_id": "OPEN_ANON_015",
+      "items": [
+        "Systematic quantitative comparison against existing non-hierarchical Matrix-F-based GGM models (e.g., BGGM) regarding stability and inference performance in high-dimensional settings (Reviewer #1)",
+        "Shallow biological interpretation and lack of biological validation of the recovered real-data networks (riboflavin gene expression and American Gut microbiome) against known gene interactions, pathway annotations, and prior literature (Reviewer #1, Reviewer #2, Reviewer #3)"
+      ]
+    },
+    {
+      "anon_id": "OPEN_ANON_022",
+      "items": [
+        "Potential pre-existing growth defect in the parental delta-mutL strain shared across delta-mutL-derived double mutants (L, LH, LQ) and missing documentation of strain-construction lineage and ancestral mutations (Reviewer #1 Major #3; Editor Decision Letter 0)",
+        "Quantifying adaptation speed via linear regression of non-linear, stepwise, or sigmoidal log(MIC) trajectories and relying on endpoint-only MA measurements assuming constant linear mutation accumulation (Reviewer #2 Major #2 and #1b)",
+        "Possibility that experimental evolution in growth-impaired mutator strains selects for compensatory reversal of baseline growth defects rather than antibiotic resistance (Reviewer #1, lines 351ff)"
+      ]
+    },
+    {
+      "anon_id": "OPEN_ANON_033",
+      "items": [
+        "Reviewer #2 (Major Issue): Lack of validation rates, data, and discussion for the focused subpool CRISPRa validation screen (523 WT and 542 ACE2-OE genes), requesting either clear reporting of how many hits validated or removal of the experiment.",
+        "Reviewer #2 (Major Issue) and Reviewer #1: Unproven ACE2 dependency in Fig 5A (ACE2-KO 293T cells)—without demonstrating baseline infectability of ACE2-KO cells (or performing double-knockout experiments), the lack of enhancement by LGMN or KCNA6 overexpression does not establish ACE2 dependency.",
+        "Reviewer #3 (Major Issue): Lack of validation of LGMN and KCNA6 phenotypes in standard, well-characterized coronavirus infection cell lines such as Vero or Calu-3.",
+        "Reviewer #3 (Major Issue): Lack of molecular mechanistic investigation into how KCNA6 promotes SARS-CoV-2 viral entry."
+      ]
+    },
+    {
+      "anon_id": "OPEN_ANON_035",
+      "items": [
+        "Reviewer #2: Provide formal statistical hypothesis tests (e.g., ANOVA or Kruskal-Wallis test) to support the claim that the median number of tests per participant was similar across pathways, and report confidence intervals for key metrics to convey precision.",
+        "Reviewer #2: Address sample and site representativeness relative to the broader UK healthcare worker population and explain how sites were selected.",
+        "Reviewer #2: Elaborate on data collection and qualitative analysis methods, including the specific questions asked in the participant feedback survey and how thematic analysis was conducted.",
+        "Reviewer #2 & Editor: Provide full ethics committee approval details and clarify informed consent procedures (especially for re-recruited participants), and remove personally identifiable participant names from Supporting Information file S2_File.pdf.",
+        "Reviewer #2: Discuss how variation in local laboratory testing impacts the overall study conclusions."
+      ]
+    },
+    {
+      "anon_id": "OPEN_ANON_039",
+      "items": [
+        "Reviewer #3 (Point 3): Validate whether sex differences in the 18 sex-divergent DEGs between BN and CM replicate across more than one external dataset (rather than relying on the Schartl dataset alone).",
+        "Reviewer #1: Test whether the differentially expressed genes and enriched immune pathways identified from the TempO-Seq dataset replicate in publicly available datasets."
+      ]
+    },
+    {
+      "anon_id": "OPEN_ANON_047",
+      "items": [
+        "Editorial/journal requirement in Decision Letter 0 flagged that the authors admitted in the submission form they failed to preserve the original underlying data ('passed their validity period' and unable to provide original data), demanding that all data underlying the study findings be made publicly available in a repository, the manuscript, or supporting information."
+      ]
+    },
+    {
+      "anon_id": "OPEN_ANON_063",
+      "items": [
+        "Unexplained patient selection and exclusion criteria for the 10 head-and-neck cancer patients drawn from Barker et al. (ref. 16), alongside weaker model fits (lower R^2) observed for patients receiving hyperfractionated regimens.",
+        "Risk of parameter overfitting due to fitting k_M and C_r individually across limited murine and human datasets without biological justification, and omission of confidence intervals, error margins, or formal hypothesis tests on goodness-of-fit.",
+        "Over-interpretation of minimal or absent curve separation between low and high vascular density trajectories in Figures 9A, 10A, 10C, 11A, and 11C."
+      ]
+    },
+    {
+      "anon_id": "OPEN_ANON_067",
+      "items": [
+        "Validate cross-reactivity and specificity of the multiplex primers and probes against other DENV serotypes and non-DENV flaviviruses/arboviruses (Reviewer #2, Comment 1).",
+        "Validate the multiplex qRT-PCR performance on a larger cohort of clinical human serum samples, including multi-serotype co-infections, and address archival sample storage duration and potential viral RNA degradation (Reviewer #1, Comments 1 and 8; Reviewer #3, Comment 3).",
+        "Explain why the reported qRT-PCR efficiencies appeared abnormally high (Reviewer #3, Comment 2).",
+        "Report competition assay results as absolute viral loads on a log10 scale rather than primarily relative percentages or linear axes (given ~1 log10 qRT-PCR variability), and specify the biological replicate structure underlying the error bars in Figure 4 (Reviewer #4).",
+        "Substantiate the claim that viral replicative fitness drives DENV serotype replacement relative to host immunity and herd immunity, and justify the clinical/epidemiological utility of the assay given existing commercial multiplex diagnostics (Reviewer #4)."
+      ]
+    },
+    {
+      "anon_id": "OPEN_ANON_076",
+      "items": [
+        "Failure to adjust between-group comparisons of mean changes for baseline values or perform a sensitivity analysis controlling for the significant baseline BMI imbalance (p = 0.03) on primary and secondary outcomes (Reviewer #2)."
+      ]
+    },
+    {
+      "anon_id": "OPEN_ANON_080",
+      "items": [
+        "Bioinformatic survey of plasmid databases or metagenomes to evaluate the natural prevalence and generality of streamlined/cryptic plasmids sympatric with closely related AMR plasmids (Editor & Reviewer #1).",
+        "Comparing copA* versus copA_WT allele frequencies against AMR-region read depth within sequenced clones to confirm that high-PCN copA* mutations reside specifically on streamlined rather than full-length or recombinant plasmid variants (Reviewer #3).",
+        "Confounding of the multi-day horizontal invasion assay by host growth and intercellular fitness differences, motivating short-term mating assays (0-3 cell divisions) and head-to-head host competitive fitness assays rather than monoculture growth-rate comparisons alone (Reviewer #3).",
+        "Lack of direct experimental validation that AMR-region deletion relieves fitness cost independently of plasmid size (e.g., via random DNA replacement) and lack of direct measurements of transfer rate or transfer gene expression in finO-mutated clones such as sm68c (Reviewers #1 & #3).",
+        "Mechanistic question of how a trans-acting copA* allele selectively confers a vertical transmission advantage to streamlined plasmids over co-resident ancestral R1 within the same cell, and whether secreted beta-lactamase allows homoplasmic daughter subpopulations rather than true intracellular plasmid co-existence (Reviewer #3).",
+        "Concern that relying on ampicillin sensitivity (loss of bla) does not prove absence of all other antibiotic resistance genes in the R1 AMR region, plus need to clarify the non-conjugative plasmid location and ampicillin maintenance regime of pEcoRI/pEcoRV during barrier assays (Reviewer #2)."
+      ]
+    },
+    {
+      "anon_id": "OPEN_ANON_089",
+      "items": [
+        "Limited population sampling (small number of populations and individuals) and absence of phenotypic data to validate that inferred genomic sweep patterns reflect local adaptation (raised by Reviewer #2 and the Reviewing Editor).",
+        "Evaluating the geographic scale of local adaptation by testing sweep sharing between sympatric cross-subspecies pairs rather than testing sweep sharing as a function of geographic proximity within each subspecies (raised by Reviewer #1)."
+      ]
+    },
+    {
+      "anon_id": "OPEN_ANON_090",
+      "items": [
+        "Cross-sectional design across two non-overlapping cohorts lacking validation in an independent cohort (Reviewer #3, major issue).",
+        "Absence of primary-pathogen read-mapping quality control verifying SARS-CoV-2 and Dengue virus reference genome coverage in sequencing reads (Reviewer #2, major issue).",
+        "Undefined and inconsistent methodology terminology ('non-canonical metatranscriptomics' vs. 'holo-transcriptomics') with insufficient bioinformatics pipeline details, benchmarking, and validation (Reviewers #1 and #2, major issues)."
+      ]
+    },
+    {
+      "anon_id": "OPEN_ANON_092",
+      "items": [
+        "Underdeveloped spatial transcriptomics evaluation lacking quantitative benchmarking of PaaSc against competing pathway scoring methods despite spatial transcriptomics being a core claim of the manuscript (R3)."
+      ]
+    },
+    {
+      "anon_id": "OPEN_ANON_098",
+      "items": [
+        "Handling of multi-localization protein families in the OrthoFinder family-level analysis: how families containing paralogs targeted to different compartments versus organelle-exclusive families are classified, which may introduce spurious missed proteins (R2).",
+        "Lack of quality-control (QC) parameters for the experimental organelle reference proteomes, potential experimental contamination, and how discrepancies across experimental studies are reconciled (R2).",
+        "Need to compare animal mitochondrial N-terminal targeting sequences (mNTS) alongside plant/algal evolutionary groups in the NTS feature analysis, given that mitochondrial predictors are heavily trained on metazoan sequences (R1 Point 4).",
+        "Confounded historical comparison of WoLF PSORT (released ~12 years earlier with a 2004 database lacking non-angiosperm genomes) directly against TargetP 2.0 without accounting for era-dependent training data availability (R1 Point 5).",
+        "Lack of step-by-step reproducible instructions in the Zenodo archive to enable reproducing the analyses from the deposited scripts and spreadsheets (R3, Decision Letter 1)."
+      ]
+    },
+    {
+      "anon_id": "OPEN_ANON_099",
+      "items": [
+        "Lack of raw 16S sequencing data processing methodology, per-sample post-processing read counts, and assessment of sequencing depth adequacy (R2)."
+      ]
+    }
+  ],
+  "sample_ids": [
+    "OPEN_ANON_002",
+    "OPEN_ANON_005",
+    "OPEN_ANON_009",
+    "OPEN_ANON_014",
+    "OPEN_ANON_015",
+    "OPEN_ANON_019",
+    "OPEN_ANON_020",
+    "OPEN_ANON_022",
+    "OPEN_ANON_023",
+    "OPEN_ANON_031",
+    "OPEN_ANON_033",
+    "OPEN_ANON_035",
+    "OPEN_ANON_039",
+    "OPEN_ANON_043",
+    "OPEN_ANON_047",
+    "OPEN_ANON_060",
+    "OPEN_ANON_061",
+    "OPEN_ANON_062",
+    "OPEN_ANON_063",
+    "OPEN_ANON_066",
+    "OPEN_ANON_067",
+    "OPEN_ANON_076",
+    "OPEN_ANON_080",
+    "OPEN_ANON_084",
+    "OPEN_ANON_089",
+    "OPEN_ANON_090",
+    "OPEN_ANON_092",
+    "OPEN_ANON_093",
+    "OPEN_ANON_098",
+    "OPEN_ANON_099"
+  ]
+}

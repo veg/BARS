@@ -37,6 +37,7 @@ AIRGAP_CWD = Path("/tmp/bars_airgap_cwd")
 MODELS = {
     "neon": ("gemini-4-neon-high", "Gemini 4 Neon (High)", "neon_high"),
     "helium": ("gemini-helium-high", "Gemini Helium (High)", "helium_high"),
+    "opus": ("claude-opus-5-5-high", "Claude Opus 5.5 (High)", "opus_5_5_high"),
 }
 
 TIERS = [
@@ -303,7 +304,10 @@ def run_single(job: dict[str, Any], template_text: str, timeout_s: int, max_retr
             continue
 
         if proc.returncode != 0:
-            last_errs = [f"exit={proc.returncode}: {(proc.stderr or proc.stdout)[:240]}"]
+            msg = (proc.stderr or proc.stdout)[:240]
+            last_errs = [f"exit={proc.returncode}: {msg}"]
+            if "content safety filters" in msg.lower() or "quota" in msg.lower() or "credit" in msg.lower():
+                break
             time.sleep(2 * attempt)
             continue
 
