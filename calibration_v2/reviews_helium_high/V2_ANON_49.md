@@ -1,0 +1,70 @@
+# Review of V2_ANON_49
+
+**Manuscript Title:** [REDACTED FOR BLINDED REVIEW]  
+**Authors:** [REDACTED FOR BLINDED REVIEW]  
+**Journal / Preprint:** [REDACTED FOR BLINDED REVIEW]  
+**Overall Score:** **5.2 / 10.0** (Mixed / Salvageable) | **Scientific Core Score:** **4.4 / 8.0**  
+* **Score Breakdown:** Rigor: 1.7/3.5 | Claims: 1.4/2.5 | Biology: 1.3/2.0 | Reproducibility: 0.8/2.0
+
+---
+
+### 1. SUMMARY AND OVERALL IMPACT STATEMENT
+
+This manuscript evaluates the factor structure and ICD-11 diagnostic endorsement rates of the Latin American Spanish International Trauma Questionnaire (ITQ) in a baseline community sample of N = 557 trauma-exposed adults recruited from northern Colombia (Cesar and Atlántico departments) between February 2022 and June 2023 as part of the MI-VIDA study. Trauma exposure was assessed with a binary adapted LEC-5 checklist (reported as 17 items plus four added items), and five confirmatory factor analysis (CFA) models were fit in R 4.1 (`lavaan`) using standard maximum likelihood (ML) estimation. The authors conclude that the correlated six-factor model (Model 3) provides the best fit (printed as χ² = 115.397, d.f. = 39, P < 0.001, CFI = 0.970, TLI = 0.982, RMSEA = 0.059, SRMR = 0.023), outperforming the correlated two-factor higher-order model (Model 5; printed as χ² = 169.996, d.f. = 47, CFI = 0.959, TLI = 0.971, RMSEA = 0.069, SRMR = 0.036), and report probable ICD-11 PTSD and CPTSD rates of 23.69% and 33.40%, respectively. No analysis code or public repository is provided; the Data Availability statement is redacted, the Supporting Information section is empty, and Fig. 1 and the reference list are absent from the reviewed text.
+
+The study addresses an underrepresented, conflict-affected population and targets an established measurement question. The underlying factorial comparison is salvageable: the correlated six-factor solution is likely to remain well supported after proper ordinal estimation. However, the current manuscript suffers from several serious reporting, estimation, and table-integrity failures: the CFI and TLI columns in Table 4 are transposed across all five models; standard ML is applied to skewed 5-point ordinal Likert items without robust or polychoric sensitivity analyses; missing-data handling is unreported despite variable denominators across tables; Table 2 contains an arithmetic/denominator error that inflates index trauma counts to 533 (110.54%); and the case–control sampling design is ignored when interpreting probable diagnosis percentages as prevalence estimates. All of these issues can be corrected through computational re-analysis, table verification, and reframing using the existing dataset.
+
+---
+
+### 2. SPECIFIC CONCLUSIONS AND ASSESSMENT OF SUPPORT
+
+* **Model 3 (six-factor correlated) provides the best fit among the five tested models: Moderately Supported.**  
+  Even after correcting the transposed CFI and TLI columns in Table 4 (Model 3: CFI = 0.982, TLI = 0.970; Model 5: CFI = 0.971, TLI = 0.959; exact check detailed below), Model 3 improves substantially over the nested Model 5 (Δχ² = 54.599, Δd.f. = 8, p < 0.001) and yields a small approximate BIC advantage (BIC₃ − BIC₅ ≈ −4.02 at N = 557). That said, the authors neither run a formal nested test nor report AIC/BIC, RMSEA 90% confidence intervals, or results from an ordinal-appropriate estimator (WLSMV or MLR). Under standard ML with skewed 5-point items, χ² differences and RMSEA point estimates (0.059 vs 0.069) cannot establish whether Model 3 outperforms Model 5 beyond sampling and non-normality error.
+
+* **The Latin American Spanish ITQ is a valid measure of CPTSD in this Colombian sample: Overstated.**  
+  The empirical evaluation covers only structural validity (via ML CFA) and Cronbach's α for two-item subscales (α = 0.70–0.86) and total/domain sums (α = 0.90–0.92). The manuscript omits translation or dialectical adaptation procedures, reports no measurement invariance tests across heterogeneous subgroups or survey modes (sex, urban vs rural residence, displacement status, ethnicity, self-report vs researcher-assisted completion), omits convergent/discriminant/criterion validity analyses despite collecting trauma counts and victim status, and does not provide the full 6 × 6 factor correlation matrix (stating only lower bounds of r ≥ 0.80 within PTSD and r ≥ 0.77 within DSO, which leaves discriminant validity between two-item factors unverifiable).
+
+* **Probable CPTSD (33.40%) exceeds PTSD (23.69%) and indicates elevated CPTSD burden in internally displaced groups: Fragile / Overstated.**  
+  Table 3 reports these percentages under an `N = 557` header, yet 221 + 122 + 172 = 515 (42 participants, or 7.5%, are silently excluded). More fundamentally, the Methods identify MI-VIDA as a case–control study recruited from clinics and recruitment events, yet the Results and Discussion compare raw screening percentages directly to general-population epidemiological rates (1.8–6.7% nationwide; 38.7% in Buenaventura) without accounting for case–control enrichment or self-selection. Furthermore, 11.49% of the sample did not report forced displacement, the displacement item does not explicitly distinguish internal from external displacement, and neither factor structure nor diagnostic rates are stratified by displacement status.
+
+* **Item-level loadings and psychometric structure align with prior international ITQ studies: Moderately Supported.**  
+  All 12 symptom indicators load substantially on their assigned factors (0.602–0.897, assuming standardized output), and the weaker loading for DSO1 (0.602) relative to DSO2–DSO6 (0.837–0.897) is consistent with the known heterogeneity of the two-item affect dysregulation domain (hyper- vs hypo-activation). However, characterizing 0.602 as "highly favourable" overstates an indicator accounting for roughly 36% of item variance, and the manuscript omits standard errors, R², and explicit confirmation that Table 5 shows standardized loadings. The discussion of identity memory theory and trauma-reminder mechanisms (Ref 35) is biologically and clinically plausible as background context, but remains untested because no appraisal, cue-reactivity, or memory-phenomenology variables were measured.
+
+---
+
+### 3. CONSTRUCTIVE AND DOABLE SUGGESTIONS FOR IMPROVEMENT
+
+#### 1. Re-estimate all CFA models with an ordinal estimator and complete model comparisons
+* **WHY:** Standard ML assumes continuous, multivariate normal indicators, whereas ITQ symptom items are 5-point ordinal scales (0–4) with pronounced endorsement skew (47–82% scoring ≥ 2 across domains in Table 3). ML inflates χ²/d.f. and distorts LRTs, RMSEA, and factor loadings. In addition, Table 4 lacks formal nested comparisons, information criteria, RMSEA confidence intervals, and Model 5 parameter estimates.
+* **WHAT:** Re-run Models 1–5 using WLSMV (treating items as ordered categorical) alongside MLR (robust continuous ML) as a sensitivity check. Explicitly define Models 1–5 in text (not solely via Fig. 1), specify factor scaling/identification and residual assumptions, and report exact missing-data handling.
+* **HOW:** In `lavaan`, fit all models with `ordered = TRUE, estimator = "WLSMV"` (checking pairwise missingness) and `estimator = "MLR", missing = "fiml"`, reporting the exact `lavaan` version and `N` used in each fit. Add scaled Δχ² tests (`lavTestLRT`), AIC/BIC/ssaBIC (from MLR), RMSEA 90% CIs, the 6 × 6 factor correlation matrix (with discriminant validity checks such as HTMT or AVE), standardized loadings with SEs/CIs/R², and Model 5's second-order loadings and PTSD–DSO correlation. Check Spearman–Brown reliability coefficients or McDonald's ω alongside α for two-item subscales.
+
+#### 2. Fix Table 4's transposed CFI/TLI columns and audit all numerical tables
+* **WHY:** Algebraic verification using the 12-indicator null model (d.f.₀ = 66, implied χ²₀ ≈ 4307.5) shows that every row in Table 4 swaps CFI and TLI:
+  - Model 1 (χ² = 1170.549, d.f. = 54): CFI = 0.737, TLI = 0.678 (printed as 0.678, 0.737).
+  - Model 2 (χ² = 456.546, d.f. = 53): CFI = 0.905, TLI = 0.882 (printed as 0.882, 0.905).
+  - Model 3 (χ² = 115.397, d.f. = 39): CFI = 0.982, TLI = 0.970 (printed as 0.970, 0.982).
+  - Model 4 (χ² = 452.047, d.f. = 48): CFI = 0.905, TLI = 0.869 (printed as 0.869, 0.905).
+  - Model 5 (χ² = 169.996, d.f. = 47): CFI = 0.971, TLI = 0.959 (printed as 0.959, 0.971).
+  Note that once corrected, Models 2 and 4 have TLI < 0.90, contradicting the statement that "Models 2–5 displayed adequate fit indices according to the CFI and TLI."
+* **WHAT & HOW:** Regenerate Tables 1–4 directly from the analysis script, print exact valid `n` for every row and diagnostic total, and verify every inline statistic against table output before resubmission.
+
+#### 3. Test measurement invariance and leverage existing variables for construct validity
+* **WHY:** Claiming the ITQ is valid across this sample without testing invariance across key demographic/design strata or checking external correlates leaves major validity gaps. Notably, the proportion of participants who received researcher assistance vs self-completed the survey is unreported, creating an unmodeled administration-mode confound.
+* **WHAT:** Evaluate configural, metric, and scalar invariance (using WLSMV/theta guidelines) across sex (male vs female), residence (urban vs rural), and survey administration mode (self-report vs researcher-assisted), if sample sizes permit. Document the proportions of clinic vs event recruits and researcher-assisted completions, and test convergent/criterion associations using the already collected LEC-5 trauma count, forced displacement, and official victim registry status.
+* **HOW:** Run `lavaan::cfa` / `semTools::measEq.syntax` multi-group models (applying ΔCFI ≤ 0.010, ΔRMSEA ≤ 0.015 criteria) and report regressions/correlations of latent or summed PTSD and DSO scores against cumulative trauma exposure and forced displacement. Also report whether the ITQ functional impairment items were analyzed (only symptom items are mentioned in Materials, though impairment appears in Table 3).
+
+#### 4. Align scope, sampling-frame framing, and claims with what the data support
+* **WHY:** Framing raw case–control screening rates as population prevalence estimates and generalizing unstratified results to "internally displaced groups" overstates the study design and measurements.
+* **WHAT:** Replace "prevalence rates" with "sample screening rates" or "probable caseness proportions," explicitly explain how the case–control recruitment design (and clinic vs event sampling) shapes these numbers, and clarify that the study primarily establishes *factorial* (structural) validity pending clinical-interview and convergent-validity validation.
+* **HOW:** Revise the Abstract, Results, and Discussion to remove direct equivalence claims against general-population epidemiological prevalence surveys (Refs 11, 13), temper causal language regarding identity memory theory and trauma reminders to explicitly labeled hypotheses, and stratify Table 3 by forced displacement status (or acknowledge the unstratified nature and lack of an internal-vs-external displacement item). Document the source/adaptation process of the Latin American Spanish ITQ version.
+
+#### 5. Technical, mathematical, and editorial cleanup
+* **WHY:** Multiple verifiable discrepancies between tables, text, and Materials undermine confidence in data handling and code reproducibility.
+* **WHAT & HOW:**
+  - **Table 2 (Index trauma column):** The 21 index trauma rows excluding "Fire or explosion" sum to n = 477 and 100.03% (e.g., 232 / 477 = 48.64%, 57 / 477 = 11.95%). Adding "Fire or explosion" (56, 10.51%) yields n = 533 and **110.54%**; moreover, 56 / 533 = 10.51%, indicating a different denominator was applied to that row relative to all other rows. Audit the raw data export and fix the calculation and Results text.
+  - **Table 2 (Materials mismatch):** Materials states "17 items included in the LEC-5, plus four additional items," yet Table 2 contains a fifth undocumented item: "Parent or partner ridicule" (lifetime n = 201, 36.09%; index n = 10, 2.10%). Document this item and clarify why Captivity lacks a combined lifetime total row.
+  - **Table 3 (Missing diagnoses):** Clarify why diagnostic totals sum to 515 rather than 557 (42 missing, 7.5%), and report exact valid denominators for every symptom row (ranging from 548 to 555).
+  - **Table 1 vs Results text mismatches:** Reconcile lower socioeconomic status (`98.21%` in text vs `541 (98.19%)` in Table 1; 541 / 551 = 98.19%), armed conflict victim rate (`95.91%` in text vs `479 + 52 = 531`, 531 / 554 = `95.85%` in Table 1), and ethnicity wording ("Half the sample" reflects 230 / 420 = 54.8% of respondents, whereas 137 / 557 = 24.6% are missing; 230 / 557 = 41.3%). Add units/summary label to the Age row (`43.97 (14.06)`).
+  - **Table 5 & Supplement:** Label whether Table 5 loadings are standardized, add SEs/CIs/R², and reconcile the naming discrepancy between "Supplementary Material" (Results text) and "Supplementary File 1" (Table 5 footnote). Populate the Supporting Information section with the item labels and 6 × 6 correlation matrix, and publish the R/`lavaan` analysis script alongside a documented controlled-access procedure appropriate for sensitive conflict-trauma data.
+  - **Copyediting:** Fix typos and duplicate prose: "concerted effect" → "concerted effort"; "in the Colombia" → "in Colombia"; "Widowed/widowed" (Table 1); "stratums" → "strata"; "these data and results and based entirely" → "these data and results are based entirely"; remove/merge the duplicated closing paragraph at the end of Discussion (two consecutive paragraphs start with "Despite these limitations..." / "Despite the limitations noted..."). Verify the ambiguous phrasing describing Ref 19 ("PTSD prevalence rate of 31.2%, with the majority of respondents further screening positively for CPTSD (20.7%)"). Ensure the full bibliography and Fig. 1 are included in the final submission package.

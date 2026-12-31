@@ -1,0 +1,66 @@
+# Review of FEXP_ANON_005
+
+**Manuscript Title:** [REDACTED FOR BLINDED REVIEW]  
+**Authors:** [REDACTED FOR BLINDED REVIEW]  
+**Journal / Preprint:** [REDACTED FOR BLINDED REVIEW]  
+**Overall Score:** **6.0 / 10.0** (Mixed / Salvageable) | **Scientific Core Score:** **4.6 / 8.0**  
+* **Score Breakdown:** Rigor: 1.8/3.5 | Claims: 1.5/2.5 | Biology: 1.3/2.0 | Reproducibility: 1.4/2.0
+
+---
+
+### 1. SUMMARY AND OVERALL IMPACT STATEMENT
+
+This manuscript describes the centralized SARS-CoV-2 genomic analysis infrastructure developed for the COVID-19 Genomics UK (COG-UK) consortium, which processed >3 million viral genomes (accounting for 49% of global SARS-CoV-2 sequences by the end of 2020) on CLIMB-COVID. It traces the transition from a monolithic Snakemake workflow (`grapevine`) to two decoupled Nextflow workflows: `Datapipe` (quality control, `pangolin` lineage assignment, deduplication, pairwise reference alignment to Wuhan-Hu-1 via `minimap2` and `gofasta`, variant recording, geographic cleaning, weekly merging with non-UK GISAID genomes, and JSON-configured output dissemination) and `Phylopipe` (problematic-site masking, sequence hashing, optional downsampling, six-sublineage partitioning and subtree inference with double-precision `FastTree` v2.1.10 under Jukes–Cantor, subtree grafting, daily incremental updates via `UShER`, pruning of branches with >30 private mutations, rerooting on `Wuhan/WH04/2020`, and annotation of `uk_lineages` and `phylotypes`). Pipeline source code is released under GNU GPL-3.0, private clinical and geographic metadata are appropriately governed within a controlled UK computing environment, and sanitized subsets are distributed publicly.
+
+The engineering narrative documents pragmatic architectural adaptations—such as decoupling alignment from phylogenetics, retaining filtered samples in metadata with exclusion-reason flags, streaming large CSV tables with `csv.DictReader`, and using JSON output recipes—that demonstrably supported major UK public health workflows and downstream academic tools. However, as a scientific methods and software report, the manuscript contains no quantitative validation of its primary deliverable: it includes only a single schematic workflow diagram (Figure 1), zero dataset or QC summary tables, zero runtime or memory benchmarks, and zero phylogenetic accuracy evaluations, despite invoking prior benchmarking experiments and comparative performance gains. Core inference steps (`uk_lineages`, `phylotypes`, downsampling, ambiguity filtering in `Phylopipe`, and UShER rebuild triggers) are omitted from the main text, `FastTree` is mischaracterized as parsimony-based, and the hard >30 private-mutation pruning rule creates an unexamined risk of discarding genuine saltational or highly diverged variants. These gaps can be resolved through retrospective benchmarking on public snapshots, phylogenetic sensitivity analyses, explicit algorithmic documentation, and targeted textual corrections without generating new sequencing data.
+
+---
+
+### 2. SPECIFIC CONCLUSIONS AND ASSESSMENT OF SUPPORT
+
+* **Operational scalability and daily turnaround of `Datapipe` and `Phylopipe` across >3 million genomes: Moderately Supported.**  
+  Real-world deployment at national scale is corroborated by the downstream tools and published studies consuming pipeline outputs, and the architectural choices (reference-guided pairwise alignment, sequence hashing, workflow decoupling, and streaming metadata parsing) are technically sound. However, the manuscript provides no wall-clock runtimes, peak memory profiles, compute allocations, or daily completion rates across dataset sizes to substantiate claims of rapid, reliable daily execution, nor quantitative evidence showing that Nextflow handled SLURM node failures better than Snakemake or that `csv.DictReader` outperformed `pandas` by a measured margin.
+
+* **Accuracy of the split-and-graft `FastTree` and incremental `UShER` phylogenetic framework: Fragile.**  
+  Although the Discussion references "a series of benchmarking experiments" used to select `FastTree` over `IQ-TREE`, no benchmark results are shown. The pipeline relies on strong simplifying approximations—partitioning into six Pango sublineages, independent subtree estimation under Jukes–Cantor (which ignores strong SARS-CoV-2 C-to-U transition bias and base-composition skew), tip-based subtree grafting, and incremental parsimony placement with periodic rebuilds when trees "became unwieldy or gained errors"—without evaluating topological concordance against unpartitioned global phylogenies or handling of recombinant lineages. Additionally, the Discussion ("Scaling phylogenetic methods") erroneously characterizes `FastTree` as an "inference engine for parsimony-based tree reconstruction," whereas `FastTree` uses minimum-evolution heuristics and approximate maximum likelihood.
+
+* **Reliability of inferred `uk_lineages` and `phylotypes` under heavy downsampling and asymmetric update schedules: Fragile.**  
+  The main text does not specify the algorithm or software rules used to infer binary UK/non-UK ancestral states, delineate independent UK introductions (`uk_lineages`), or codify internal nodes into `phylotypes`, nor how the downsampling procedure ("30 days plus background data") selects background taxa. Because UK genomes comprised nearly half of global data in 2020 and were ingested daily whereas non-UK GISAID genomes were processed weekly, severe geographic over-representation, temporal update lag, and aggressive downsampling can systematically bias introduction counts and phylogenetic cluster definitions; none of these effects are quantified.
+
+* **Heuristic branch pruning (>30 private mutations) and QC filtering cleanly remove sequencing artifacts without discarding genuine biological variation: Methodologically Flawed.**  
+  Pruning branches with >30 private mutations as "artefactual" is vulnerable to silently excising authentic saltational lineages arising from chronic infections or highly diverged variants of concern (for example, Omicron lineages emerged with >30 substitutions on their stem branches). In addition, while `Datapipe` specifies a >5% `N` filter, `Phylopipe` excludes sequences with "too many ambiguous bases" without stating a threshold in the main text, omits the source and version of the masked globally problematic sites list, and leaves deduplication tie-breaking rules unspecified.
+
+* **Broad public health and scientific utility of centralized outputs and metadata codification: Well Supported.**  
+  The claim that centralized, standardized outputs enabled non-specialist public health teams and researchers to act on genomic data is well backed by concrete integrations (CIVET, Microreact, COG-UK Mutation Explorer, GRINCH, UCSC Genome Browser tree) and cited empirical analyses covering regional introductions, variant severity, early recombinants, wastewater surveillance, T-cell escape, and Delta emergence.
+
+---
+
+### 3. CONSTRUCTIVE AND DOABLE SUGGESTIONS FOR IMPROVEMENT
+
+#### 1. Add Quantitative Runtime, Memory, and QC Attrition Benchmarks
+* **WHY:** A software and pipeline manuscript that attributes its design to scaling bottlenecks, `pandas` memory limits, SLURM resilience, and benchmarking experiments requires empirical measurements to support those claims and guide future pandemic pipeline builders.
+* **WHAT:** Add a quantitative summary table of the processed dataset and a benchmark figure (or table) comparing runtime, peak RAM, and throughput across dataset scales and key engineering transitions.
+* **HOW:** Extract historical execution logs from CLIMB-COVID (or rerun `Datapipe` and `Phylopipe` on public COG-UK/GISAID snapshots spanning ~10⁴, 10⁵, and 10⁶ genomes) to report: (a) total sequences ingested and percentage excluded by each QC filter (>5% `N`, deduplication, ambiguous bases, >30 private mutations); (b) wall-clock time and peak memory per major stage (`minimap2`/`gofasta`, `pangolin`, split-graft `FastTree`, daily `UShER` update); (c) peak RAM and runtime of `pandas` versus the custom `csv.DictReader` module on a fixed metadata table; and (d) SLURM job failure/retry rates under Snakemake versus Nextflow if logs are retained.
+
+#### 2. Validate Phylogenetic Shortcuts and Document `uk_lineages` / `phylotypes` Inference
+* **WHY:** Without topological validation and algorithmic specification in the main text, readers cannot evaluate whether six-sublineage Jukes–Cantor grafting, heavy downsampling, and daily-UK/weekly-global merging distort trees or inferred UK introduction counts.
+* **WHAT:** Explicitly describe the inference algorithms for `uk_lineages`, `phylotypes`, downsampling, and `UShER` branch-length rescaling in the main text, and benchmark phylogenetic concordance and introduction-count stability.
+* **HOW:** On a representative historical snapshot (e.g., 50,000–100,000 public sequences), compare trees built via (i) six-sublineage Jukes–Cantor `FastTree` grafting, (ii) GTR+CAT `FastTree` grafting, and (iii) full `UShER` placement against an unpartitioned reference phylogeny using normalized Robinson–Foulds or quartet distances and `uk_lineage` cluster concordance (e.g., Adjusted Rand Index). Perform a sensitivity analysis varying the downsampling window (e.g., 30 vs 100 vs 180 days) and simulating a 7-day lag in non-UK GISAID deposition to quantify bias in estimated UK introduction counts, and define the exact quantitative trigger used for periodic `UShER` tree rebuilds.
+
+#### 3. Audit the >30 Private-Mutation Pruning Rule and Report Exact QC/Masking Parameters
+* **WHY:** A blanket >30 private-mutation cutoff risks systematically removing highly diverged genuine lineages (chronic-infection variants and saltational VOCs) alongside sequencing errors, while omitted filtering thresholds prevent exact methodological auditing.
+* **WHAT:** Re-evaluate the >30-mutation pruning rule using clade-size or quality checks, and specify all filtering, masking, and deduplication rules in the main text.
+* **HOW:** Audit historical pruned branches to determine what fraction represented true sequencing artifacts versus genuine diverged lineages (e.g., whether multiple independent samples shared the long stem branch, or whether private mutations clustered at amplicon dropouts/recombination breakpoints). Recommend flagging rather than silently dropping long branches supported by high-coverage or multiple isolates. Explicitly state in `Datapipe` and `Phylopipe`: (a) the exact ambiguous-base threshold in `Phylopipe`; (b) the source, citation, and count of masked problematic and nanopore adaptor sites; (c) the tie-breaking criterion for deduplicating biological isolates and `sample_name` duplicates (e.g., lowest `N` count, earliest collection date); and (d) the justification for the `5×10⁻⁶` branch-length collapse threshold (~0.15 SNPs for a ~29.9 kb genome) relative to `UShER` integer-mutation scaling.
+
+#### 4. Correct the Mischaracterization of `FastTree` and Calibrate Comparative Claims
+* **WHY:** Describing `FastTree` as parsimony-based is factually incorrect, and unqualified claims about Nextflow versus Snakemake reliability or unshown `IQ-TREE` benchmarks overreach the presented evidence.
+* **WHAT:** Correct the description of `FastTree`, temper unbenchmarked comparative statements, and explicitly note biological limitations of reference-only alignment and lineage-based partitioning.
+* **HOW:** In Discussion ("Scaling phylogenetic methods"), revise "adopted FastTree ... as the inference engine for parsimony-based tree reconstruction" to reflect minimum-evolution and approximate maximum-likelihood inference. Frame the Snakemake-to-Nextflow migration as an operational observation unless supported by failure-rate metrics. Add a brief paragraph discussing how discarding insertions from the FASTA alignment and partitioning by Pango lineage affect recombinant detection and structural-variant tracking.
+
+#### 5. Technical, Reproducibility, and Editorial Cleanup
+* **WHY:** Missing software versions, absent minimal test fixtures, typographical errors, and malformed citations reduce reproducibility and polish.
+* **WHAT & HOW:**
+  - **Software versions & environments:** Report exact pinned versions (or version ranges) and container/Conda environment specifications for `Nextflow`, `Snakemake`, `pangolin`, `gofasta`, `UShER`, `IQ-TREE`, and tagged releases (with persistent archival DOIs) for `Datapipe`, `Phylopipe`, and `grapevine`.
+  - **Minimal reproducible example:** Document a small, publicly runnable test dataset (e.g., 500 public SARS-CoV-2 genomes) and an example JSON configuration recipe so external teams can verify end-to-end execution.
+  - **Tool and field typos:** Correct `minimap v2.17` to `minimap2 v2.17` (`Datapipe`), `uk_linages` to `uk_lineages` (`Phylopipe`), and redundant phrasing `datapipe pipeline` to `Datapipe` (`Phylopipe`). Clarify the metadata file format handoff between `Datapipe` (which reads `TSV`) and `Phylopipe` (which reads `CSV`).
+  - **Citation formatting:** Add the missing publication year to `( COG-UK )` ("The impact of centralized phylogenetic analysis"), standardize `( COVID 2020 )` to the full consortium author label, and remove the stray author initial in `( Du Plessis L et al. 2021 )`.
