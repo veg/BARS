@@ -57,7 +57,7 @@ We sequenced amplicons from 4 UR and 15 INS samples using the Oxford Nanopore Mi
 
 ### Bioinformatic processing
 
-Raw signal level data from the MinION were basecalled using Albacore version 2.0.2 (Oxford Nanopore Technologies, Oxford, UK) and demultiplexed using Porechop version 0.2.3_seqan2.1.1 ( [GITHUB_REPO_REDACTED] ). Primer binding sites were trimmed from reads using custom scripts, and trimmed reads were mapped to Zika reference strain H/PF/2013 (GenBank Accession KJ776791 ) using BWA v0.7.17 [ 29 ]. We used Nanopolish version 0.9.0 ( [GITHUB_REPO_REDACTED] ) to determine single nucleotide variants from the event-level data, and used custom scripts to extract consensus genomes given the variant calls and the reference sequence. Coverage depth of at least 20x was required to call a SNP; sites with insufficient coverage were masked with N, denoting that the exact nucleotide at that site is unknown. After bioinformatic assembly, 8 samples produced sufficiently complete genomes to be informative for phylogenetic analysis.
+Raw signal level data from the MinION were basecalled using Albacore version 2.0.2 (Oxford Nanopore Technologies, Oxford, UK) and demultiplexed using Porechop version 0.2.3_seqan2.1.1 ( [CODE_REPO_REDACTED] ). Primer binding sites were trimmed from reads using custom scripts, and trimmed reads were mapped to Zika reference strain H/PF/2013 (GenBank Accession KJ776791 ) using BWA v0.7.17 [ 29 ]. We used Nanopolish version 0.9.0 ( [CODE_REPO_REDACTED] ) to determine single nucleotide variants from the event-level data, and used custom scripts to extract consensus genomes given the variant calls and the reference sequence. Coverage depth of at least 20x was required to call a SNP; sites with insufficient coverage were masked with N, denoting that the exact nucleotide at that site is unknown. After bioinformatic assembly, 8 samples produced sufficiently complete genomes to be informative for phylogenetic analysis.
 
 
 ### Dataset curation
@@ -67,7 +67,7 @@ All publicly available Asian lineage ZIKV genomes and their associated metadata 
 
 ### Phylogeographic analysis
 
-Data were cleaned and canonicalized using Nextstrain Fauna ( [GITHUB_REPO_REDACTED] ), a databasing tool that enforces a schema for organizing sequence data and sample metadata, thereby creating datasets compatible with the Nextstrain Augur analytic pipeline ( [GITHUB_REPO_REDACTED] ) and the Nextstrain Auspice visualization platform ( [GITHUB_REPO_REDACTED] ). A full description of the Nextstrain pipelines can be found in Hadfield et al. [ 31 ]. Briefly, Nextstrain Augur performs a multiple sequence alignment with MAFFT [ 32 ], which is then trimmed to the reference sequence. A maximum likelihood phylogeny is inferred using IQ-TREE [ 33 ]. Augur then uses TreeTime [ 34 ] to estimate a molecular clock; rates inferred by TreeTime are comparable to BEAST [ 34 ], a program that infers temporally-resolved phylogenies in a Bayesian framework [ 35 ]. Given the inferred molecular clock, TreeTime then creates a temporally-resolved phylogeny, infers sequence states at internal nodes, and estimates the geographic migration history across the tree. These data are exported as JSON files that can be interactively visualized on the web using Nextstrain Auspice.
+Data were cleaned and canonicalized using Nextstrain Fauna ( [CODE_REPO_REDACTED] ), a databasing tool that enforces a schema for organizing sequence data and sample metadata, thereby creating datasets compatible with the Nextstrain Augur analytic pipeline ( [CODE_REPO_REDACTED] ) and the Nextstrain Auspice visualization platform ( [CODE_REPO_REDACTED] ). A full description of the Nextstrain pipelines can be found in Hadfield et al. [ 31 ]. Briefly, Nextstrain Augur performs a multiple sequence alignment with MAFFT [ 32 ], which is then trimmed to the reference sequence. A maximum likelihood phylogeny is inferred using IQ-TREE [ 33 ]. Augur then uses TreeTime [ 34 ] to estimate a molecular clock; rates inferred by TreeTime are comparable to BEAST [ 34 ], a program that infers temporally-resolved phylogenies in a Bayesian framework [ 35 ]. Given the inferred molecular clock, TreeTime then creates a temporally-resolved phylogeny, infers sequence states at internal nodes, and estimates the geographic migration history across the tree. These data are exported as JSON files that can be interactively visualized on the web using Nextstrain Auspice.
 
 
 ### Rarefaction analysis
@@ -199,11 +199,6 @@ Consistent with other studies, our estimates of when introductions to Colombia o
 We found evidence for two separate introductions of ZIKV to Colombia, one of which occurred five to eight months prior to the official confirmation of ZIKV in Colombia. Refining our estimates of when ZIKV circulated in Colombia improves our definition of when individuals were at risk for ZIKV infection. Accurately defining this exposure period increases the ability of population-level observational studies to properly measure associations between ZIKV infection and outcomes of interest. In addition, we found that the majority of ZIKV diversity in Colombia descends from one of these two introductions, and rarefaction analyses suggest that we would not identify more introductions with greater genomic sampling. Taken together, these findings suggest that most cases of ZIKV infection were attributable to ZIKV transmission within Colombia after a single introduction event, and that cases of ZIKV infection acquired in other countries and brought back to Colombia were rare. As the majority of Colombian ZIKV infections were locally-acquired, infection prevention and control measures targeting local spread might have limited the scale of the outbreak within Colombia.
 
 
-## Acknowledgements
-
-We thank R. Shabman, B. Pickett, P. Rahal, L. Karan, R. Delgado, A. Enfissi, N. Grubaugh, and R. Lanciotti for giving us permission to include unpublished genomes available on GenBank in our analysis. We also thank Maria Fernanda Torres for facilitating this collaboration and Adam Geballe for generously loaning space in his laboratory at the Fred Hutch.
-
-
 ## Abbreviations
 
 Cycle threshold value
@@ -220,14 +215,9 @@ Universidad del Rosario
 AB, LHM, DPR, IML, MEH, JDR, MMR, and TB conceived of the study and contributed to study design. AB, LHM, KLD, LP, AR, and CT, performed the lab work. AB and BP performed the bioinformatic assembly. AB performed the phylogeographic analysis. AB, LHM, and TB interpreted the data and wrote the manuscript. DPR, MEH, DPC, JDR, and MMR facilitated the collaboration and sought ethics approvals for the work. JDR, DPC, and MMR provided clinical samples and metadata. All authors provided critical feedback that helped shape the research and the manuscript. All authors read and approved the final manuscript.
 
 
-## Funding
-
-AB is supported by the National Science Foundation Graduate Research Fellowship Program under Grant No. DGE-1256082. LHM, DPR, MEH, and IML are supported by NIH U54 GM111274 . LHM is an Open Philanthropy Project fellow of the Life Sciences Research Foundation. This work was partially supported by Grupo de Virología, Dirección de Redes en Salud Pública, Instituto Nacional de Salud. Bogotá D.C, Colombia. CT and JDR are funded by Gobernación de Córdoba, sistema general de regalias (SGR) Colombia, Grant No. 754/2013 and by Dirección de Investigación e Innovación from Universidad del Rosario. TB is a Pew Biomedical Scholar and is supported by NIH R35 GM119774-01. The funding bodies had no role in the design of the study, data collection, data analysis, data interpretation, nor in the writing of the manuscript.
-
-
 ## Availability of data and materials
 
-All priming schemes, kit specifications, laboratory protocols, bioinformatic pipelines, and sequence validation information are openly available at [GITHUB_REPO_REDACTED] . Nextstrain analytic and visualization code is available at [GITHUB_REPO_REDACTED] . Code and builds specific to the analysis presented here, as well as all genomes sequenced for this study, are openly available at [GITHUB_REPO_REDACTED] . Consensus sequences are also available on NCBI GenBank (accessions MK049245 through MK049252 ). The phylogeny and all inferences reported here can be interactively explored at https://nextstrain.org/community/blab/zika-colombia .
+All priming schemes, kit specifications, laboratory protocols, bioinformatic pipelines, and sequence validation information are openly available at [CODE_REPO_REDACTED] . Nextstrain analytic and visualization code is available at [CODE_REPO_REDACTED] . Code and builds specific to the analysis presented here, as well as all genomes sequenced for this study, are openly available at [CODE_REPO_REDACTED] . Consensus sequences are also available on NCBI GenBank (accessions MK049245 through MK049252 ). The phylogeny and all inferences reported here can be interactively explored at https://nextstrain.org/community/blab/zika-colombia .
 
 
 ## Ethics approval and consent to participate
@@ -236,11 +226,6 @@ In Colombia, most ZIKV diagnostic testing occurred at the INS. However, Colombia
 
 
 ## Consent for publication
-
-
-## Competing interests
-
-The authors declare no competing interests.
 
 
 ## Footnotes
@@ -253,4 +238,4 @@ This section collects any data citations, data availability statements, or suppl
 
 ### Data Availability Statement
 
-All priming schemes, kit specifications, laboratory protocols, bioinformatic pipelines, and sequence validation information are openly available at [GITHUB_REPO_REDACTED] . Nextstrain analytic and visualization code is available at [GITHUB_REPO_REDACTED] . Code and builds specific to the analysis presented here, as well as all genomes sequenced for this study, are openly available at [GITHUB_REPO_REDACTED] . Consensus sequences are also available on NCBI GenBank (accessions MK049245 through MK049252 ). The phylogeny and all inferences reported here can be interactively explored at https://nextstrain.org/community/blab/zika-colombia .
+All priming schemes, kit specifications, laboratory protocols, bioinformatic pipelines, and sequence validation information are openly available at [CODE_REPO_REDACTED] . Nextstrain analytic and visualization code is available at [CODE_REPO_REDACTED] . Code and builds specific to the analysis presented here, as well as all genomes sequenced for this study, are openly available at [CODE_REPO_REDACTED] . Consensus sequences are also available on NCBI GenBank (accessions MK049245 through MK049252 ). The phylogeny and all inferences reported here can be interactively explored at https://nextstrain.org/community/blab/zika-colombia .

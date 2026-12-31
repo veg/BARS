@@ -1,6 +1,8 @@
-# Anonymous Manuscript ID: TIME_ANON_67
+# PMC12609956 ([YEAR])
+**Title:** Phylogenetic and Molecular Characterization of a Novel Reassortant High-Pathogenicity Avian Influenza A (H7N6) Virus Detected in New Zealand Poultry.
+**Authors:** Wilson A, Jauregui R, Gias E, Low YS, Little A, Johnston H, Stanislawek W, Chernyavtseva A, McCulley M.
+**Journal:** Int J Mol Sci ([YEAR]) | **PMID:** 41226658
 
-*(All identifying metadata, author names, journal titles, DOIs, and publication/citation calendar years have been scrubbed for temporally blinded review.)*
 
 ## Abstract
 
@@ -25,7 +27,7 @@ This study systematically investigates the phylogenetic and molecular characteri
 
 ## 2.1. Genomic Analysis of Global H7 Viruses Indicates a Pathogenic Shift from a Domestic Strain of H7 LPAI
 
-The first recorded outbreak of H7 AIV in chickens occurred in Italy in 1902, and since then, H7 AIVs have been circulating globally in various host species [ 24 ]. To understand the global distribution of H7 influenza viruses, we obtained and analyzed all available metadata in the GISAID EpiFlu™ database (n = 7647). Although first detected in 1902, cases of H7 AIVs began to drastically increase across the globe in the late 1990s ( Figure 1 A). Of all documented H7 AIVs in the GISAID EpiFlu™ database, the majority of H7 AIVs are characterized as H7N9 (n = 3032), with over 89% (n = 2701) of those further characterized as LPAI ( Figure 1 B). Further to this, H7 viruses hold the potential to infect a wide range of host species ( Figure 1 C). Of note, chickens, ducks, and humans were the most well represented host groups in the EpiFlu™ database (32%, 22%, and 21%, respectively), followed by turkeys (8%), environmental detections (8%), and other avian species (5%). Given that H7 viruses are well represented in the GISAID EpiFlu™ database, we obtained genome sequences for H7 HPAI viruses detected between [YEAR] and [YEAR] in Asia and Oceania to determine the phylogenetic placement of New Zealand’s H7N6 HPAI in relation to international strains. Phylogenetic analysis shows that the H7N6 HPAI is genetically distinct from other H7 HPAI viruses previously detected across Asia and Oceania ( Figure 2 ). Analysis of the H7N6 HPAI HA gene sequence using NCBI BLAST yielded a 94.7% pairwise identity top hit to a domestic H7N7 LPAI virus detected in [YEAR] (GenBank ID: PX271007.1 ). This finding strongly indicated a shift in pathogenicity from a domestic strain of H7 LPAI.
+The first recorded outbreak of H7 AIV in chickens occurred in Italy in [YEAR], and since then, H7 AIVs have been circulating globally in various host species [ 24 ]. To understand the global distribution of H7 influenza viruses, we obtained and analyzed all available metadata in the GISAID EpiFlu™ database (n = 7647). Although first detected in [YEAR], cases of H7 AIVs began to drastically increase across the globe in the late 1990s ( Figure 1 A). Of all documented H7 AIVs in the GISAID EpiFlu™ database, the majority of H7 AIVs are characterized as H7N9 (n = 3032), with over 89% (n = 2701) of those further characterized as LPAI ( Figure 1 B). Further to this, H7 viruses hold the potential to infect a wide range of host species ( Figure 1 C). Of note, chickens, ducks, and humans were the most well represented host groups in the EpiFlu™ database (32%, 22%, and 21%, respectively), followed by turkeys (8%), environmental detections (8%), and other avian species (5%). Given that H7 viruses are well represented in the GISAID EpiFlu™ database, we obtained genome sequences for H7 HPAI viruses detected between [YEAR] and [YEAR] in Asia and Oceania to determine the phylogenetic placement of New Zealand’s H7N6 HPAI in relation to international strains. Phylogenetic analysis shows that the H7N6 HPAI is genetically distinct from other H7 HPAI viruses previously detected across Asia and Oceania ( Figure 2 ). Analysis of the H7N6 HPAI HA gene sequence using NCBI BLAST yielded a 94.7% pairwise identity top hit to a domestic H7N7 LPAI virus detected in [YEAR] (GenBank ID: PX271007.1 ). This finding strongly indicated a shift in pathogenicity from a domestic strain of H7 LPAI.
 
 
 > **Figure 1:** Distribution of H7 influenza viruses available in the GISAID EpiFlu™ database. ( A ) Temporal distribution of H7 viruses characterized and uploaded to the GISAID EpiFlu™ database (Log 10 transformed). ( B ) Number of H7 HPAI vs. LPAI genome sequences available in the GISAID EpiFlu™ database, sorted by subtype. ( C ) Host species distribution for H7 viruses.
@@ -85,9 +87,27 @@ Given that we were unable to characterize the precursor H7 LPAI virus that is hy
 
 ## 2.3. Molecular Analysis of the H7N6 HPAI Virus Reveals Mutational Events Associated with Changes in Host Specificity and Host Cell Receptor Binding
 
-To assess the risk of potential zoonotic spillover into mammalian species, a thorough mutational analysis for each H7N6 HPAI gene was performed. As previously reported by [REDACTED_AUTHOR] et al. [YEAR], the H7N6 HPAI cleavage site between the HA1 and HA2 proteins features the polybasic amino acid motif PEGPKRRKR/GLF, caused by the combination of a 6 bp insertion and a single nucleotide variant in the nucleotide sequence directly preceding the cleavage site [ 23 ].
+To assess the risk of potential zoonotic spillover into mammalian species, a thorough mutational analysis for each H7N6 HPAI gene was performed. As previously reported by McCulley et al. [YEAR], the H7N6 HPAI cleavage site between the HA1 and HA2 proteins features the polybasic amino acid motif PEGPKRRKR/GLF, caused by the combination of a 6 bp insertion and a single nucleotide variant in the nucleotide sequence directly preceding the cleavage site [ 23 ].
 
 Mutation analysis of each gene segment was performed using the GISAID FluSurver tool and are presented in Supplementary Table S1 . Of the significant mutational events observed, five mutations were predicted to be associated with host specificity shift and/or host cell receptor binding, and four predicted to affect virulence ( Table 3 ). PB2-I292V is an adaptive marker documented to promote replication in mammalian hosts and has been detected in emergent H7 viruses isolated from humans [ 26 ]. For influenza viruses with the PB2-I292V mutation, in vivo studies have demonstrated increased replication and greater pathogenic potential through the enhancement of viral polymerase activity and attenuation of interferon-β induction [ 26 ]. However, the PB2 mutation most associated with mammalian adaptation, PB2-E627K, was not detected.
+
+
+### Table 3: Mutations detected in the HPAI H7N6 genome which are predicted to be associated with host specificity shift and/or host cell receptor binding, virulence, or affect the HA receptor binding site. Mutation analysis was performed in GISAID using FluSurver. All mutational events were annotated using H7 numbering. A full list of detected mutations is provided in Supplementary Table S1 .
+
+| Sequence | Mutation | Predicted Effects and/or Structural Interactions | Reference |
+| 1|PB2|A/Chicken/NZ/W24_2595/[YEAR](H7N6) | I292V | Host specificity shift | [ 27 ] |
+| 4|HA|A/Chicken/NZ/W24_2595/[YEAR](H7N6) | L162V | Antigenic drift, escape mutant, host specificity shift, host cell receptor binding, binding small ligand(s), antibody recognition sites | [ 28 , 29 ] |
+| N164T | Virulence, antigenic drift, escape mutant, viral oligomerization, antibody recognition sites, binding small ligand(s) | [ 30 ] |
+| T165S | Virulence, antigenic drift, escape mutant, viral oligomerization, antibody recognition sites, binding small ligand(s) | [ 31 ] |
+| G195A | Virulence, antigenic drift, escape mutant, host specificity shift, host cell receptor binding, binding small ligand(s), viral oligomerization, antibody recognition sites | [ 28 , 32 ] |
+| Q231L | Virulence, viral oligomerization, binding small ligand(s), host cell receptor binding, antibody recognition sites | [ 33 ] |
+| S236P | Host specificity shift, viral oligomerization, binding small ligand(s), antibody recognition sites, host cell receptor binding | [ 34 ] |
+Genomic analysis revealed six single nucleotide mutational events within the H7N6 HPAI HA gene that are predicted to affect host specificity and host cell receptor binding, or affect the HA receptor binding site: HA-L162V, -N164T, -T165S, -G195A, -Q231L, and -S236P (annotated using H7 numbering). Given the potential functional significance of these mutations, we first analyzed the receptor binding site of the H7N6 HPAI HA protein to investigate sialic acid (SA) binding specificity. The HA receptor binding site features the residues E190, G225, Q226, and G228, which are associated with α2,3-linked SA binding specificity in H7 viruses (avian-like), and were found to be conserved after comparison to H7N7 LPAI, and H4N6 LPAI HA genes ( Figure 5 A) [ 9 ]. Whilst the 130-loop domain for the H7N6 HPAI features the K140Q mutation when compared to the H7N7 LPAI sequence (marked blue in Figure 5 A), this mutational event was not called using FluSurver as the reference sequence used for analysis also presents with a Q at residue 140. Sites of each of the six mutational events affecting the HA receptor binding site, and their relative proximities to the key functional domains of the receptor binding site, are shown in Figure 5 B. Finally, two further mutational events were called in the H7N6 HPAI genome that are predicted to remove potential N-glycosylation sites, HA-T143A and NA-N54S, which may impact viral infectivity, stability, protein structure, and the resulting host immune response ( Supplementary Table S1 ) [ 35 ].
+
+
+> **Figure 5:** Protein structure modelling reveals mutations within the receptor binding site of the H7N6 HPAI haemagglutinin gene. ( A ) schematic of the HA receptor binding site and the amino acid sequences of the 130-loop, 190-helix, and 220-loop domains. The HA cleavage site is marked by the black triangle. Mutational events called using the FluSurver tool are marked in red. Mutational events called through comparison to a New Zealand H7N7 LPAI genome are marked in blue. ( B ) protein structure modelling of the H7N6 HPAI HA receptor binding site, annotating the six HA receptor binding site mutations in relative proximity to the key loop and helix domains. The 130-loop and 220-loop domains are coloured green. The 190-helix domain is coloured purple. Protein structure modelling was performed using the SWISS-MODEL workspace [ 36 ].
+
+Overall, the H7N6 HPAI virus features several mutations that are predicted to increase virulence and promote host susceptibility shifts. However, structural proteomic studies are required to fully elucidate the functional impacts of these mutations, which are outside the scope of this work.
 
 
 ## 3. Discussion
@@ -123,7 +143,7 @@ Raw sequence reads produced by the sequencing instrument were compiled into one 
 
 ## 4.4. Avian Influenza Subtype Analysis
 
-Avian influenza A subtype was initially determined in real-time by comparing k-mer profiles of sequenced reads against a non-redundant subset of haemagglutinin (HA) and neuraminidase (NA) gene segments obtained from the GISAID EpiFlu™ database using Flui, an automated subtyping tool developed in collaboration with Dragonfly Data Science, Wellington, New Zealand ( [GITHUB_REPO_REDACTED] , accessed on 22 August [YEAR]). Subtypes were then confirmed by examining the mapping rates of sequenced reads, using Minimap2 v2.28 with the same non-redundant subset of HA and NA sequences used in the first round of mapping as a reference.
+Avian influenza A subtype was initially determined in real-time by comparing k-mer profiles of sequenced reads against a non-redundant subset of haemagglutinin (HA) and neuraminidase (NA) gene segments obtained from the GISAID EpiFlu™ database using Flui, an automated subtyping tool developed in collaboration with Dragonfly Data Science, Wellington, New Zealand ( [CODE_REPO_REDACTED] , accessed on 22 August [YEAR]). Subtypes were then confirmed by examining the mapping rates of sequenced reads, using Minimap2 v2.28 with the same non-redundant subset of HA and NA sequences used in the first round of mapping as a reference.
 
 
 ## 4.5. Phylogenetic Analysis
@@ -136,6 +156,11 @@ To understand the phylogenetic context of the virus, closely related genomes wer
 The genome assembly was uploaded to FluSurver ( https://flusurver.bii.a-star.edu.sg , accessed on 22 August [YEAR]) to identify candidate mutations predicted to have significant phenotypic or functional impacts when compared to reference AIV genomes. For each mutation, a level of significance was automatically assigned by FluSurver based on previous reports of similar mutational events in the literature. Candidate mutations of interest were interrogated and individually curated to determine their predicted functional effects. Haemagglutinin protein structure modelling was performed using SWISS-MODEL [ 36 ].
 
 We widely acknowledge the Ministry for Primary Industries Animal Health Laboratory, and the Diagnostics, Readiness and Surveillance directorate (Biosecurity New Zealand, Ministry for Primary Industries) for providing the resources for this work. In addition, we wish to acknowledge the affected property for their prompt notification of the initial mortality event, and for their co-operation and assistance throughout the biosecurity response. Finally, we wish to thank Richard Hall and Jonathan Foxwell for their internal peer review of the manuscript.
+
+
+## Supplementary Materials
+
+The following supporting information can be downloaded at: https://www.mdpi.com/article/10.3390/ijms262110623/s1 .
 
 
 ## Appendix A
@@ -173,7 +198,7 @@ Ethical review and approval were waived for this study as all authors are affili
 
 ## Data Availability Statement
 
-The H4N6 viral genome sequences generated in this study were deposited into NCBI GenBank under accession numbers provided in Table 1 , and in GISAID under the reference number EPI_ISL_20152005. The H7N6 HPAI viral genome sequences were deposited into NCBI GenBank and GISAID according to [REDACTED_AUTHOR] et al., [YEAR] [ 23 ].
+The H4N6 viral genome sequences generated in this study were deposited into NCBI GenBank under accession numbers provided in Table 1 , and in GISAID under the reference number EPI_ISL_20152005. The H7N6 HPAI viral genome sequences were deposited into NCBI GenBank and GISAID according to McCulley et al., [YEAR] [ 23 ].
 
 
 ## Conflicts of Interest
@@ -186,9 +211,22 @@ The authors declare no conflicts of interest.
 This article has been republished with a minor correction to the Informed Consent Statement. This change does not affect the scientific content of the article.
 
 
+## Funding Statement
+
+This research received no external funding.
+
+
+## Footnotes
+
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+
+
 ## Associated Data
+
+
+## Supplementary Materials
 
 
 ## Data Availability Statement
 
-The H4N6 viral genome sequences generated in this study were deposited into NCBI GenBank under accession numbers provided in Table 1 , and in GISAID under the reference number EPI_ISL_20152005. The H7N6 HPAI viral genome sequences were deposited into NCBI GenBank and GISAID according to [REDACTED_AUTHOR] et al., [YEAR] [ 23 ].
+The H4N6 viral genome sequences generated in this study were deposited into NCBI GenBank under accession numbers provided in Table 1 , and in GISAID under the reference number EPI_ISL_20152005. The H7N6 HPAI viral genome sequences were deposited into NCBI GenBank and GISAID according to McCulley et al., [YEAR] [ 23 ].

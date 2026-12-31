@@ -188,7 +188,7 @@ To get the final residual matrix, we subtract each method’s bulk-like matrix f
 
 ### Residual factorization and evaluation
 
-The residual matrices contain pseudobulks (rows) by genes (columns) for each reference used in deconvolution (with all cell types and with missing cell types). Because the residuals have negative values, we shift the distribution of values by the minimum value needed for all values to be greater than 0. We factorize each residual using non-negative matrix factorization (NMF) [ 25 ] with Nonnegative Double Singular Value Decomposition (nnsvd) initiation, and with maximum iterations of 10,000 for each. We set the number of NMF factors across all analyses to be number of factors = number of missing cell types + 1 . The extra component is meant to account for variability in the data from sources other than a missing cell type. Each NMF component’s values are scaled to be between 0 and 1 (the scale of proportions) and further compared to each of the missing cell type’s proportions for only pseudobulks in which we expect the distribution of proportions to be distributed between nearly 0 and 1 (random proportions). For realistic proportions, we do not expect the proportions to have that distribution, and therefore the RMSE is not meaningful and not calculated in those cases. For random proportions, the RMSE and Pearson’s correlation for each combination of component missing cell type is computed and recorded. For realistic proportions, only Pearson’s correlation is recorded. In the current study, we do not evaluate metrics to detect the presence or number of missing cell types a priori, but analysis on these metrics can be found in the GitHub repository under [GITHUB_REPO_REDACTED] .
+The residual matrices contain pseudobulks (rows) by genes (columns) for each reference used in deconvolution (with all cell types and with missing cell types). Because the residuals have negative values, we shift the distribution of values by the minimum value needed for all values to be greater than 0. We factorize each residual using non-negative matrix factorization (NMF) [ 25 ] with Nonnegative Double Singular Value Decomposition (nnsvd) initiation, and with maximum iterations of 10,000 for each. We set the number of NMF factors across all analyses to be number of factors = number of missing cell types + 1 . The extra component is meant to account for variability in the data from sources other than a missing cell type. Each NMF component’s values are scaled to be between 0 and 1 (the scale of proportions) and further compared to each of the missing cell type’s proportions for only pseudobulks in which we expect the distribution of proportions to be distributed between nearly 0 and 1 (random proportions). For realistic proportions, we do not expect the proportions to have that distribution, and therefore the RMSE is not meaningful and not calculated in those cases. For random proportions, the RMSE and Pearson’s correlation for each combination of component missing cell type is computed and recorded. For realistic proportions, only Pearson’s correlation is recorded. In the current study, we do not evaluate metrics to detect the presence or number of missing cell types a priori, but analysis on these metrics can be found in the GitHub repository under [CODE_REPO_REDACTED] .
 
 
 ### Evaluation of residuals real bulk RNA-seq data
@@ -213,11 +213,6 @@ Additional file 1: Supplemental Figures (Fig. S) 1-15.
 Additional file 2: Supplemental Table 1. (Data origin, links and processing details).
 
 
-## Acknowledgements
-
-The authors would like to thank Dr. Negar Janani and Dr. Emma Lathouwers for code review.
-
-
 ### Peer review information
 
 Veronique van den Berghe and George Inglis were the primary editors of this article and managed its editorial process and peer review in collaboration with the rest of the editorial team. The peer-review history is available in the online version of this article.
@@ -228,14 +223,9 @@ Veronique van den Berghe and George Inglis were the primary editors of this arti
 AI: conception, design, analysis, interpretation, creation of software, drafting. NRD: interpretation and substantial revision. LG: substantial revision. WL: substantial revision. SCH: conception and design. JAD: conception and design. CSG: interpretation, conception, and design. All authors read and approved the final manuscript. All authors read and approved the final manuscript.
 
 
-## Funding
-
-This work was supported in part by a grant from the National Institutes of Health’s National Cancer Institute (R01 CA237170).
-
-
 ## Data availability
 
-The data that support the findings of this study are all freely available. The count data can be downloaded through the Gene Expression Omnibus with accession numbers GSE176067 (adipose single-cell), GSE176171 (adipose single-nucleus), adipose bulks ( GSE174475 ) [ 28 ], and GSE217517 for HGSOC data [ 17 ]. The PBMC data provided by 10x Genomics can be directly accessed through their website [ 24 ]. The code developed for this study is available at our GitHub repository [ 36 ]: [GITHUB_REPO_REDACTED] under BSD 3-Clause License, and Zenodo [ 37 ]. The repository includes all necessary scripts and a README file with setup instructions and usage guidelines. For updates or assistance, users can refer to the repository or open an issue for queries. Our aim is to support transparency and reproducibility in computational research through this open-access resource.
+The data that support the findings of this study are all freely available. The count data can be downloaded through the Gene Expression Omnibus with accession numbers GSE176067 (adipose single-cell), GSE176171 (adipose single-nucleus), adipose bulks ( GSE174475 ) [ 28 ], and GSE217517 for HGSOC data [ 17 ]. The PBMC data provided by 10x Genomics can be directly accessed through their website [ 24 ]. The code developed for this study is available at our GitHub repository [ 36 ]: [CODE_REPO_REDACTED] under BSD 3-Clause License, and Zenodo [ 37 ]. The repository includes all necessary scripts and a README file with setup instructions and usage guidelines. For updates or assistance, users can refer to the repository or open an issue for queries. Our aim is to support transparency and reproducibility in computational research through this open-access resource.
 
 
 ## Declarations
@@ -245,11 +235,6 @@ The data that support the findings of this study are all freely available. The c
 
 
 ### Consent for publication
-
-
-### Competing interests
-
-The authors declare no competing interests.
 
 
 ## Footnotes
@@ -268,4 +253,4 @@ Additional file 2: Supplemental Table 1. (Data origin, links and processing deta
 
 ### Data Availability Statement
 
-The data that support the findings of this study are all freely available. The count data can be downloaded through the Gene Expression Omnibus with accession numbers GSE176067 (adipose single-cell), GSE176171 (adipose single-nucleus), adipose bulks ( GSE174475 ) [ 28 ], and GSE217517 for HGSOC data [ 17 ]. The PBMC data provided by 10x Genomics can be directly accessed through their website [ 24 ]. The code developed for this study is available at our GitHub repository [ 36 ]: [GITHUB_REPO_REDACTED] under BSD 3-Clause License, and Zenodo [ 37 ]. The repository includes all necessary scripts and a README file with setup instructions and usage guidelines. For updates or assistance, users can refer to the repository or open an issue for queries. Our aim is to support transparency and reproducibility in computational research through this open-access resource.
+The data that support the findings of this study are all freely available. The count data can be downloaded through the Gene Expression Omnibus with accession numbers GSE176067 (adipose single-cell), GSE176171 (adipose single-nucleus), adipose bulks ( GSE174475 ) [ 28 ], and GSE217517 for HGSOC data [ 17 ]. The PBMC data provided by 10x Genomics can be directly accessed through their website [ 24 ]. The code developed for this study is available at our GitHub repository [ 36 ]: [CODE_REPO_REDACTED] under BSD 3-Clause License, and Zenodo [ 37 ]. The repository includes all necessary scripts and a README file with setup instructions and usage guidelines. For updates or assistance, users can refer to the repository or open an issue for queries. Our aim is to support transparency and reproducibility in computational research through this open-access resource.

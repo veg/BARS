@@ -167,14 +167,9 @@ This analysis is based on SARS-CoV-2 sequencing data shared by researchers aroun
 
 ### Analysis
 
-The code used to run this analysis is publicly available at [GITHUB_REPO_REDACTED] . It is organized as a Snakemake workflow ( Köster and Rahmann 2012 ). I used Nextclade dataset 2022-07-26T12:00:00Z with the reference sequence MN908947 (Wuhan-Hu-1). The codon analysis ignores ORF9b , which is fully contained in N but in a different reading frame. Tabular files with estimates of evolutionary rates, the mutation distribution, and fitness costs are included in the git repository.
+The code used to run this analysis is publicly available at [CODE_REPO_REDACTED] . It is organized as a Snakemake workflow ( Köster and Rahmann 2012 ). I used Nextclade dataset 2022-07-26T12:00:00Z with the reference sequence MN908947 (Wuhan-Hu-1). The codon analysis ignores ORF9b , which is fully contained in N but in a different reading frame. Tabular files with estimates of evolutionary rates, the mutation distribution, and fitness costs are included in the git repository.
 
 The fitness costs of each positions are estimated from the Nextclade columns unlabeledSubstitutions and reversionSubstitutions for each sequence that has the QC status good . For each Pango lineage, I count how often each specific mutation was observed. I then calculate how many lineages show minor variations for each mutation. To avoid the loss of signal through sequencing errors, I drop lineages at which only a single mutation at this position is observed. To turn this count into a measure of mutational tolerance, I normalize the number of lineages with minor variation by the mutation rate away from the ancestral base at this position within the lineage.
-
-
-## Acknowledgements
-
-I gratefully acknowledge the work by thousands of scientists and health-care professionals that collect the samples, generate, and share the sequence data on which this analysis is built. I am also grateful to Jesse Bloom, Louis du Plessis, and Florence Débarre for valuable feed-back on the manuscript and to Cornelius Roemer and Emma Hodcroft for stimulating discussions on many aspects of SARS-CoV-2 evolution.
 
 
 ## Supplementary data

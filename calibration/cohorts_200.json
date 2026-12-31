@@ -17,7 +17,10 @@
       "refutation": "Worobey et al. / community scrutiny",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC7107875",
@@ -36,7 +39,10 @@
       "refutation": "MacLean et al. (2020) Nat Microbiol",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC7196762",
@@ -55,7 +61,10 @@
       "refutation": "Sanchez-Pacheco et al. (2020) PNAS; Mavian et al. (2020) PNAS",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC7184484",
@@ -74,7 +83,10 @@
       "refutation": "Pollock et al. (2020) MBE",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC7138088",
@@ -93,7 +105,10 @@
       "refutation": "Zhang et al. (2020) JPR; Castells et al. (2020) JMV",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC9349972",
@@ -112,7 +127,10 @@
       "refutation": "Post-publication phylogenetic refutations",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC7199730",
@@ -131,7 +149,10 @@
       "refutation": "De Maio et al. (2020); Turakhia et al. (2020) PLoS Genet",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "upstream_or_congruence",
-      "defect_locus_broad6": "upstream_or_congruence"
+      "defect_locus_broad6": "upstream_or_congruence",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "external_reanalysis_or_congruence",
+      "audit_provenance_note": "Identifying submitting-lab sequencing/homoplasy errors in early SARS-CoV-2 GISAID genomes required cross-lab external metadata unavailable in the manuscript text alone. Blinded BARS scored 6.6/10."
     },
     {
       "pmcid": "PMC7428442",
@@ -150,14 +171,17 @@
       "refutation": "Environmental surveillance methodological critiques",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC8529295",
       "pmid": "33176598",
       "doi": "10.1177/0300891620974755",
       "title": "Unexpected detection of SARS-CoV-2 antibodies in the prepandemic period in Italy.",
-      "authors": "Apolone G, Montomoli E, Manenti A, Boeri M, Sabia F, Hyseni I, Mazzini L, Martinuzzi D, Cantone L, Milanese G, Sestini S, Suatoni P, Marchian\u00f2 A, Bollati V, Sozzi G, Pastorino U.",
+      "authors": "Apolone G, Montomoli E, Manenti A, Boeri M, Sabia F, Hyseni I, Mazzini L, Martinuzzi D, Cantone L, Milanese G, Sestini S, Suatoni P, Marchianò A, Bollati V, Sozzi G, Pastorino U.",
       "journal": "Tumori",
       "year": 2021,
       "citedByCount": 109,
@@ -169,7 +193,10 @@
       "refutation": "WHO/re-testing & serological specificity critiques",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC7276232",
@@ -188,7 +215,10 @@
       "refutation": "MacLean et al. (2020) / phylogenetic linkage critiques",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC5182071",
@@ -207,7 +237,10 @@
       "refutation": "Sohail et al. (2019) eLife; Berg et al. (2019) eLife",
       "defect_locus_giant_strict": "upstream_consortium",
       "defect_locus_pilot5": "upstream_or_congruence",
-      "defect_locus_broad6": "upstream_or_congruence"
+      "defect_locus_broad6": "upstream_or_congruence",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_method_upstream_input",
+      "audit_provenance_note": "Sound Singleton Density Score (SDS) framework; empirical height analysis consumed upstream GIANT GWAS summary statistics later shown to contain residual stratification. Blinded BARS scored 8.1/10."
     },
     {
       "pmcid": "PMC7267315",
@@ -226,7 +259,10 @@
       "refutation": "Volz et al. (2021); ecological confounding critiques",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC7375454",
@@ -245,7 +281,10 @@
       "refutation": "Phylogenetic & epidemiological confounding critiques",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC7247990",
@@ -260,11 +299,15 @@
       "cohort_id": "A14",
       "cohort": "A",
       "domain": "Viral Epidemiology",
-      "ground_truth_flaw": "Bhattacharyya et al. (2020) D614G and host protease polymorphism mortality correlation: country-level ecological regression without individual-level linkage",
+      "ground_truth_flaw": "Eaaswarkhanth et al. (2020) Int J Infect Dis D614G country-level ecological mortality correlation without individual-level linkage or epidemic-stage control",
       "refutation": "Ecological fallacy critiques",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "ground_truth_flaw_v1_agent_note": "Bhattacharyya et al. (2020) D614G and host protease polymorphism mortality correlation: country-level ecological regression without individual-level linkage",
+      "audit_provenance_note": "Metadata note corrected from erroneous 'Bhattacharyya et al.' label in v1 cohorts_200.json to actual PMCID authors (Eaaswarkhanth et al. 2020)."
     },
     {
       "pmcid": "PMC7395502",
@@ -283,7 +326,10 @@
       "refutation": "Hensel et al. (2020); randomized trial & methodological refutations",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC7500457",
@@ -302,7 +348,10 @@
       "refutation": "Gihawi et al. (2023) mBio",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC6858566",
@@ -321,14 +370,17 @@
       "refutation": "Fletcher et al. (2023) Nature",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC9567272",
       "pmid": "36179670",
       "doi": "10.1016/j.cell.2022.09.005",
       "title": "Pan-cancer analyses reveal cancer-type-specific fungal ecologies and bacteriome interactions.",
-      "authors": "Narunsky-Haziza L, Sepich-Poore GD, Livyatan I, Asraf O, Martino C, Nejman D, Gavert N, Stajich JE, Amit G, Gonz\u00e1lez A, Wandro S, Perry G, Ariel R, Meltser A, Shaffer JP, Zhu Q, Balint-Lahat N, Barshack I, Dadiani M, Gal-Yam EN, Patel SP, Bashan A, Swafford AD, Pilpel Y, Knight R, Straussman R.",
+      "authors": "Narunsky-Haziza L, Sepich-Poore GD, Livyatan I, Asraf O, Martino C, Nejman D, Gavert N, Stajich JE, Amit G, González A, Wandro S, Perry G, Ariel R, Meltser A, Shaffer JP, Zhu Q, Balint-Lahat N, Barshack I, Dadiani M, Gal-Yam EN, Patel SP, Bashan A, Swafford AD, Pilpel Y, Knight R, Straussman R.",
       "journal": "Cell",
       "year": 2022,
       "citedByCount": 455,
@@ -340,7 +392,10 @@
       "refutation": "Gihawi et al. (2023); Salzberg et al. critiques",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC7757858",
@@ -359,7 +414,10 @@
       "refutation": "Tumor microbiome reanalysis literature",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "upstream_or_congruence",
-      "defect_locus_broad6": "upstream_or_congruence"
+      "defect_locus_broad6": "upstream_or_congruence",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "external_reanalysis_or_congruence",
+      "audit_provenance_note": "Human tumor microbiome study subject to subsequent external low-biomass reanalysis debates rather than a formal retraction or standalone internal arithmetic contradiction. Blinded BARS scored 7.2/10."
     },
     {
       "pmcid": "PMC5617305",
@@ -378,13 +436,16 @@
       "refutation": "Erlich (2017) bioRxiv/Nature news refutation",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC6613792",
       "pmid": "31160814",
       "doi": "10.1038/s41591-019-0459-6",
-      "title": "CCR5-\u220632 is deleterious in the homozygous state in humans.",
+      "title": "CCR5-∆32 is deleterious in the homozygous state in humans.",
       "authors": "Wei X, Nielsen R.",
       "journal": "Nat Med",
       "year": 2019,
@@ -397,7 +458,10 @@
       "refutation": "Maier et al. (2020) Nat Med",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC3261167",
@@ -416,7 +480,10 @@
       "refutation": "MacArthur / Sebastiani Science retraction (2011)",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC3480734",
@@ -435,7 +502,10 @@
       "refutation": "Sohail et al. (2019) eLife; Berg et al. (2019) eLife",
       "defect_locus_giant_strict": "upstream_consortium",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "upstream_or_congruence"
+      "defect_locus_broad6": "upstream_or_congruence",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_method_upstream_input",
+      "audit_provenance_note": "Sound standing-variation test; empirical height analysis consumed upstream GIANT GWAS summary statistics later shown to contain residual stratification. Blinded BARS scored 7.4/10."
     },
     {
       "pmcid": "PMC4125079",
@@ -454,7 +524,10 @@
       "refutation": "Berg et al. (2019) eLife self-correction",
       "defect_locus_giant_strict": "upstream_consortium",
       "defect_locus_pilot5": "upstream_or_congruence",
-      "defect_locus_broad6": "upstream_or_congruence"
+      "defect_locus_broad6": "upstream_or_congruence",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_method_upstream_input",
+      "audit_provenance_note": "Sound Q_X theoretical/statistical framework; empirical height analysis consumed upstream GIANT GWAS summary statistics later shown (including by Berg et al. 2019 eLife, B18) to contain residual stratification. Blinded BARS (ANON_20) scored 9.1/10 (Exemplary)."
     },
     {
       "pmcid": "PMC3935878",
@@ -473,7 +546,10 @@
       "refutation": "Moore et al. (2016) PNAS; Louca & Pennell (2020) Nature",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "upstream_or_congruence",
-      "defect_locus_broad6": "upstream_or_congruence"
+      "defect_locus_broad6": "upstream_or_congruence",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "external_reanalysis_or_congruence",
+      "audit_provenance_note": "BAMM diversification method whose non-identifiability on extant timetrees was proved six years later by the Louca & Pennell (2020) congruence-class theorem. Blinded BARS scored 6.2/10."
     },
     {
       "pmcid": "PMC8135569",
@@ -493,7 +569,10 @@
       "protocol_note": "Originally included in pilot Cohort B as B02 (identified review on bioRxiv preprint PMC7523107 scored 7.5); reclassified to Cohort A (A26) after Pekar et al. (2022) Science refutation of proCoV2 rooting was documented and blinded review of published MBE text (PMC8135569) scored 3.3. Independently scored 4.2/10 (Reject) in the 164-paper blinded Pond self-audit (SP_ANON_003).",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC4929217",
@@ -512,7 +591,10 @@
       "refutation": "Lauder et al. (2016) Microbiome; de Goffau et al. (2019) Nature",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC8240556",
@@ -531,7 +613,10 @@
       "refutation": "Kennedy et al. (2023) Nature",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC8110246",
@@ -550,7 +635,10 @@
       "refutation": "Kennedy et al. (2023) Nature; de Goffau et al. (2021)",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Provenance note: PMC8110246 (Rackaityte et al. 2020 Nat Med) used cautious headline wording ('Viable bacterial colonization is highly limited...'); retained in internal_flaw stratum per original low-biomass contamination critique (Kennedy et al. 2023) for conservative sensitivity reporting. Blinded BARS scored 7.3/10."
     },
     {
       "pmcid": "PMC1863478",
@@ -569,7 +657,10 @@
       "refutation": "Mallick et al. (2009) Genome Res; Schneider et al. (2009) Science",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_method_upstream_input",
+      "audit_provenance_note": "Standard PAML branch-site scan with Q>=20 masking on the 6x draft chimpanzee assembly; later high-coverage assemblies showed upstream base-call error inflation rather than an internal statistical defect. Blinded BARS scored 7.4/10."
     },
     {
       "pmcid": "PMC2837078",
@@ -588,14 +679,17 @@
       "refutation": "Yang & dos Reis (2011) MBE",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC8264168",
       "pmid": "34236606",
       "doi": "10.1007/s12560-021-09487-9",
       "title": "SARS-CoV-2 in Human Sewage and River Water from a Remote and Vulnerable Area as a Surveillance Tool in Brazil.",
-      "authors": "Fongaro G, Rogovski P, Savi BP, Cadamuro RD, Pereira JVF, Anna IHS, Rodrigues IH, Souza DSM, Saravia EGT, Rodr\u00edguez-L\u00e1zaro D, da Silva Lanna MC.",
+      "authors": "Fongaro G, Rogovski P, Savi BP, Cadamuro RD, Pereira JVF, Anna IHS, Rodrigues IH, Souza DSM, Saravia EGT, Rodríguez-Lázaro D, da Silva Lanna MC.",
       "journal": "Food Environ Virol",
       "year": 2022,
       "citedByCount": 34,
@@ -607,7 +701,10 @@
       "refutation": "Worobey / environmental virology scrutiny",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC7196402",
@@ -626,7 +723,10 @@
       "refutation": "Post-publication clinical virology critiques",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC7864798",
@@ -645,7 +745,10 @@
       "refutation": "Costagliola et al. (2022) Eur J Epidemiol refutation",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC7859469",
@@ -664,7 +767,10 @@
       "refutation": "Lytras et al. (2022) Genome Res",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "cohort_builder_mispull",
+      "audit_provenance_note": "LLM cohort-builder genre mis-pull: PMC7859469 (Sallard et al. 2021 Environ Chem Lett) is a critical review and reproducible re-analysis article, not a refuted primary study. Blinded BARS (ANON_111) scored 7.8/10."
     },
     {
       "pmcid": "PMC7077245",
@@ -683,7 +789,10 @@
       "refutation": "Coronaviridae phylogenetics critiques",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "cohort_builder_mispull",
+      "audit_provenance_note": "LLM cohort-builder title/PMCID collision: PMC7077245 is Gralinski & Menachery (Jan 2020 Viruses) overview 'Return of the Coronavirus: 2019-nCoV', confused with Vilar & Iscla (2020). Blinded BARS (ANON_195) scored 6.7/10."
     },
     {
       "pmcid": "PMC7106301",
@@ -702,7 +811,10 @@
       "refutation": "Boni et al. (2020) Nat Microbiol",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC7166400",
@@ -721,7 +833,10 @@
       "refutation": "MacLean et al. (2020) Nat Microbiol",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC7174922",
@@ -740,7 +855,10 @@
       "refutation": "Phylogenetic linkage critiques",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC7375210",
@@ -759,7 +877,10 @@
       "refutation": "Turakhia et al. (2020) PLoS Genet",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC7458444",
@@ -774,11 +895,15 @@
       "cohort_id": "A41",
       "cohort": "A",
       "domain": "Viral Evolution",
-      "ground_truth_flaw": "Lvov et al. / Lau et al. (2020) EID emergence of SARS-CoV-2 through recombination and purifying selection: failure to separate recombinant blocks before molecular clock/selection inference",
+      "ground_truth_flaw": "Li, Giorgi et al. (2020) Sci Adv SARS-CoV-2 recombination and purifying selection: unidentifiable RBM recombination directionality vs. ancestral sorting and selection",
       "refutation": "Boni et al. (2020) Nat Microbiol",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "ground_truth_flaw_v1_agent_note": "Lvov et al. / Lau et al. (2020) EID emergence of SARS-CoV-2 through recombination and purifying selection: failure to separate recombinant blocks before molecular clock/selection inference",
+      "audit_provenance_note": "Metadata note corrected from erroneous 'Lvov et al. / Lau et al. (2020) EID' label in v1 cohorts_200.json to actual PMCID authors (Li, Giorgi et al. 2020 Sci Adv)."
     },
     {
       "pmcid": "PMC9488757",
@@ -797,7 +922,10 @@
       "refutation": "Randomized BCG trial refutations",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "cohort_builder_mispull",
+      "audit_provenance_note": "LLM cohort-builder polarity mis-pull: PMC9488757 (Ledesma et al. 2022 PLOS ONE) is a methodological refutation proving early BCG ecological claims were spurious, erroneously selected by matching 'Spurious... BCG'. Blinded BARS (ANON_139) scored 7.3/10."
     },
     {
       "pmcid": "PMC7267326",
@@ -812,11 +940,15 @@
       "cohort_id": "A43",
       "cohort": "A",
       "domain": "Epidemiology / Stats",
-      "ground_truth_flaw": "Kloc et al. (2020) ecological correlation of BCG vaccination policy and COVID-19 mortality: ecological fallacy and country-level confounding",
+      "ground_truth_flaw": "Miyasaka (2020) EMBO Mol Med commentary on BCG vaccination policy and COVID-19 mortality: ecological country-level comparison lacking individual-level causal control",
       "refutation": "Hensel et al. (2020) / RCT refutations",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "ground_truth_flaw_v1_agent_note": "Kloc et al. (2020) ecological correlation of BCG vaccination policy and COVID-19 mortality: ecological fallacy and country-level confounding",
+      "audit_provenance_note": "Metadata note corrected from erroneous 'Kloc et al. (2020)' label in v1 cohorts_200.json to actual PMCID author (Miyasaka 2020 EMBO Mol Med)."
     },
     {
       "pmcid": "PMC8759701",
@@ -832,13 +964,16 @@
       "cohort": "A",
       "domain": "Statistical Genetics",
       "ground_truth_flaw": "Ahmed et al. (2022) PLoS One wheat 90k SNP GWAS (PMC8759701): non-positive-semidefinite correlation matrix in Table 1 (det(R) = -0.729 < 0), biologically implausible trait means (TGW = 73 g; canopy temperature dropping under heat stress before heat stress was applied), unadjusted P <= 1e-3 threshold (~514 expected false positives vs 320 reported MTAs), and GAPIT total CMLM R^2 misreported as single-SNP PVE (summing to 300-800% variance).",
-      "refutation": "Retraction Notice: PLoS One 2023 Jun 14;18(6):e0286776 (DOI: 10.1371/journal.pone.0286776; PMID: 37314997; PMCID: PMC10266673) \u2014 retracted due to compromised peer review, authorship, and competing-interest concerns; severe internal mathematical/statistical invalidity verified in ANON_78.",
+      "refutation": "Retraction Notice: PLoS One 2023 Jun 14;18(6):e0286776 (DOI: 10.1371/journal.pone.0286776; PMID: 37314997; PMCID: PMC10266673) — retracted due to compromised peer review, authorship, and competing-interest concerns; severe internal mathematical/statistical invalidity verified in ANON_78.",
       "retraction_doi": "10.1371/journal.pone.0286776",
       "retraction_pmid": "37314997",
       "retraction_category": "Compromised peer review / paper-mill sweep + internal mathematical invalidity (det(R) < 0)",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC11999383",
@@ -854,13 +989,16 @@
       "cohort": "A",
       "domain": "Statistical Genetics",
       "ground_truth_flaw": "Nian et al. (2025) JMIR Form Res two-sample Mendelian randomization of COVID-19 and Graves disease (PMC11999383): unrecognized ancestry mismatch between European COVID-19 HGI exposures (clumped with 1000G EUR) and East Asian BioBank Japan outcome (bbj-a-123), mathematically impossible Table 2 MR-Egger 95% CI (0.786-1.245, asymmetric around OR=1.047 and 4x narrower than IVW 0.405-2.851), inverted F-statistic equation, and exposure/outcome reversal in Table 2.",
-      "refutation": "Retraction Notice: J Med Internet Res 2026 Jun 12;28:e101185 (DOI: 10.2196/101185; PMID: 42284586; PMCID: PMC13263009) \u2014 retracted due to compromised peer-review process and undisclosed reviewer conflict; severe internal 2SMR and mathematical CI errors verified in ANON_91.",
+      "refutation": "Retraction Notice: J Med Internet Res 2026 Jun 12;28:e101185 (DOI: 10.2196/101185; PMID: 42284586; PMCID: PMC13263009) — retracted due to compromised peer-review process and undisclosed reviewer conflict; severe internal 2SMR and mathematical CI errors verified in ANON_91.",
       "retraction_doi": "10.2196/101185",
       "retraction_pmid": "42284586",
       "retraction_category": "Compromised peer review + internal mathematical/ancestry invalidity",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC4225573",
@@ -876,13 +1014,16 @@
       "cohort": "A",
       "domain": "Transcriptomics & CompBio",
       "ground_truth_flaw": "Gao et al. (2013) BMC Neurol Parkinson putamen microarray re-analysis of GSE20291 (PMC4225573): 12,688 unadjusted Student t-tests at p < 0.05 with no fold-change cutoff (~634 expected false positives out of 715 reported DEGs; expected FDR ~89%), whole-genome rather than U133A array background in DAVID, degree-confounded HPRD hub claims, and misattribution of public US GEO dataset ethics approval to the authors hospital.",
-      "refutation": "Retraction Notice: BMC Neurol 2015 Mar 26;15:45 (DOI: 10.1186/s12883-015-0307-3; PMID: 25884429; PMCID: PMC4374333) \u2014 retracted due to third-party peer-review manipulation; foundational multiple-testing failure (89% expected FDR) verified in ANON_77.",
+      "refutation": "Retraction Notice: BMC Neurol 2015 Mar 26;15:45 (DOI: 10.1186/s12883-015-0307-3; PMID: 25884429; PMCID: PMC4374333) — retracted due to third-party peer-review manipulation; foundational multiple-testing failure (89% expected FDR) verified in ANON_77.",
       "retraction_doi": "10.1186/s12883-015-0307-3",
       "retraction_pmid": "25884429",
       "retraction_category": "Compromised peer review + unadjusted multiple testing (89% expected FDR)",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC9468935",
@@ -898,13 +1039,16 @@
       "cohort": "A",
       "domain": "Transcriptomics & CompBio",
       "ground_truth_flaw": "Zhang et al. (2022) Comput Math Methods Med necroptosis-related lncRNA signature in glioma (PMC9468935): direct validation-set survival leakage (pre-filtering 43 candidate lncRNAs by requiring univariate Cox P < 0.001 in the CGGA validation cohort before LASSO training on TCGA), feeding continuous limma::removeBatchEffect outputs into integer-count DESeq2 across collinear TCGA-tumor vs GTEx-normal batches, and self-contradictory immunotherapy susceptibility claims between Sections 3.6 and 3.8.",
-      "refutation": "Retraction Notice: Comput Math Methods Med 2023 Dec 6;2023:9838096 (DOI: 10.1155/2023/9838096; PMID: 38094385; PMCID: PMC10718893) \u2014 retracted following publisher investigation into systematic manipulation; test-set survival leakage and DESeq2 pipeline errors verified in ANON_187.",
+      "refutation": "Retraction Notice: Comput Math Methods Med 2023 Dec 6;2023:9838096 (DOI: 10.1155/2023/9838096; PMID: 38094385; PMCID: PMC10718893) — retracted following publisher investigation into systematic manipulation; test-set survival leakage and DESeq2 pipeline errors verified in ANON_187.",
       "retraction_doi": "10.1155/2023/9838096",
       "retraction_pmid": "38094385",
       "retraction_category": "Compromised peer review / paper-mill sweep + CGGA validation survival leakage",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC12471436",
@@ -920,13 +1064,16 @@
       "cohort": "A",
       "domain": "Transcriptomics & CompBio",
       "ground_truth_flaw": "Lee et al. (2025) J Pers Med machine-learning survival prediction in castration-resistant prostate cancer (PMC12471436): severe immortal-time / lookahead bias (predicting survival from CRPC diagnosis using post-diagnosis time to first-line therapy and durations of 1st/2nd/3rd-line treatments), pre-split IterativeImputer data leakage across all 801 patients, and misclassifying right-censored patients as dead (reporting 17.7% 2-year OS when total study mortality was 73.4%).",
-      "refutation": "Retraction Notice: J Pers Med 2026 Feb 2;16(2):83 (DOI: 10.3390/jpm16020083; PMID: 41627288; PMCID: PMC12863097) \u2014 retracted by Editorial Board and authors specifically due to confirmed methodological flaws in model development/validation and information leakage.",
+      "refutation": "Retraction Notice: J Pers Med 2026 Feb 2;16(2):83 (DOI: 10.3390/jpm16020083; PMID: 41627288; PMCID: PMC12863097) — retracted by Editorial Board and authors specifically due to confirmed methodological flaws in model development/validation and information leakage.",
       "retraction_doi": "10.3390/jpm16020083",
       "retraction_pmid": "41627288",
       "retraction_category": "Direct analytical/methodological retraction (information leakage and model validation flaws)",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC12609430",
@@ -942,13 +1089,16 @@
       "cohort": "A",
       "domain": "Transcriptomics & CompBio",
       "ground_truth_flaw": "Abdi et al. (2025) Int J Mol Sci Duloxetine targeting pSTAT3 in-silico and RNA-seq study (PMC12609430): docking pSTAT3 (6QHD) at the coiled-coil domain (residues 176-207) vs unphosphorylated STAT3 (6NJS) at the SH2 domain (591-639), using JAK1/2 inhibitor Ruxolitinib as a positive control for direct STAT3 binding, inverted DEG threshold (-log10(p) < 0.05), and mm39 alignment vs mm10 rMATS GTF assembly mismatch.",
-      "refutation": "Retraction Notice: Int J Mol Sci 2026 Jun 23;27(13):5656 (DOI: 10.3390/ijms27135656; PMID: 42340316; PMCID: PMC13292605) \u2014 retracted by Editorial Board following investigation confirming inconsistencies in the molecular docking simulations and methodological limitations.",
+      "refutation": "Retraction Notice: Int J Mol Sci 2026 Jun 23;27(13):5656 (DOI: 10.3390/ijms27135656; PMID: 42340316; PMCID: PMC13292605) — retracted by Editorial Board following investigation confirming inconsistencies in the molecular docking simulations and methodological limitations.",
       "retraction_doi": "10.3390/ijms27135656",
       "retraction_pmid": "42340316",
       "retraction_category": "Direct analytical/methodological retraction (molecular docking inconsistencies and methodological flaws)",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     },
     {
       "pmcid": "PMC13107010",
@@ -964,13 +1114,16 @@
       "cohort": "A",
       "domain": "Transcriptomics & CompBio",
       "ground_truth_flaw": "Zhou et al. (2025) Acta Biochim Biophys Sin scRNA-seq of H1N1 in chicken and mouse hosts (PMC13107010): merging chicken (Gallus_gallus-6.0) and mouse (GRCm39) lung/trachea cells across 4 timepoints into a single unstratified UMAP/barplot, annotating avian/murine cells with human PBMC and pig bulk RNA-seq SingleR references, claiming expansion of avian neutrophils (birds have heterophils, not neutrophils) and human HLA-DR/IL8 expression, and attributing the same Figure 1C barplot to chickens in Results and mammals in Discussion.",
-      "refutation": "Retraction Notice: Acta Biochim Biophys Sin (Shanghai) 2026 Sep 15 (DOI: 10.3724/abbs.2026153; PMID: 42743020) \u2014 formal retraction of publication; catastrophic cross-species scRNA-seq bioinformatic and immunological invalidity verified in ANON_173.",
+      "refutation": "Retraction Notice: Acta Biochim Biophys Sin (Shanghai) 2026 Sep 15 (DOI: 10.3724/abbs.2026153; PMID: 42743020) — formal retraction of publication; catastrophic cross-species scRNA-seq bioinformatic and immunological invalidity verified in ANON_173.",
       "retraction_doi": "10.3724/abbs.2026153",
       "retraction_pmid": "42743020",
       "retraction_category": "Formal retraction + cross-species scRNA-seq bioinformatic/immunological invalidity",
       "defect_locus_giant_strict": "internal",
       "defect_locus_pilot5": "internal",
-      "defect_locus_broad6": "internal"
+      "defect_locus_broad6": "internal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "internal_flaw",
+      "audit_provenance_note": "Verified internal methodological, statistical, contamination, or analytical flaw (primary or retracted empirical study)."
     }
   ],
   "cohort_b": [
@@ -985,7 +1138,9 @@
       "authors": "Jones FC, Grabherr MG, Chan YF, Russell P, Mauceli E, Johnson J, Swofford R, Pirun M, Zody MC, White S, Birney E, Searle S, Schmutz J, Grimwood J, Dickson MC, Myers RM, Miller CT, Summers BR, Knecht AK, Brady SD, Zhang H, Pollen AA, Howes T, Amemiya C, Broad Institute Genome Sequencing Platform & Whole Genome Assembly Team, Baldwin J, Bloom T, Jaffe DB, Nicol R, Wilkinson J, Lander ES, Di Palma F, Lindblad-Toh K, Kingsley DM.",
       "journal": "Nature",
       "year": 2012,
-      "notes": "Landmark empirical whole-genome discovery of parallel adaptive evolution in marine and freshwater threespine sticklebacks (Jones et al. 2012 Nature)."
+      "notes": "Landmark empirical whole-genome discovery of parallel adaptive evolution in marine and freshwater threespine sticklebacks (Jones et al. 2012 Nature).",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC7418704",
@@ -1001,7 +1156,9 @@
       "cohort": "B",
       "domain": "Viral Evolution",
       "validation_note": "Starr et al. (2020) Cell: deep mutational scanning of SARS-CoV-2 Spike RBD binding and expression",
-      "validation": "Gold-standard replicated experimental evolution benchmark"
+      "validation": "Gold-standard replicated experimental evolution benchmark",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "cohort_id": "B03",
@@ -1014,7 +1171,9 @@
       "authors": "Goldstein RA, Pollard ST, Shah SD, Pollock DD.",
       "journal": "Molecular biology and evolution",
       "year": 2015,
-      "notes": "Rigorous empirical and evolutionary analysis demonstrating that nonadaptive amino acid convergence rates decrease over time due to epistatic constraints (Goldstein et al. 2015 Mol Biol Evol)."
+      "notes": "Rigorous empirical and evolutionary analysis demonstrating that nonadaptive amino acid convergence rates decrease over time due to epistatic constraints (Goldstein et al. 2015 Mol Biol Evol).",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC7332439",
@@ -1030,7 +1189,9 @@
       "cohort": "B",
       "domain": "Viral Evolution",
       "validation_note": "Korber et al. (2020) Cell: Spike D614G increases SARS-CoV-2 infectivity and frequency",
-      "validation": "Independently replicated in vitro, in vivo, and epidemiologically"
+      "validation": "Independently replicated in vitro, in vivo, and epidemiologically",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "cohort_id": "B05",
@@ -1043,7 +1204,9 @@
       "authors": "Agashe D, Sane M, Phalnikar K, Diwan GD, Habibullah A, Martinez-Gomez NC, Sahasrabuddhe V, Polachek W, Wang J, Chubiz LM, Marx CJ.",
       "journal": "Molecular biology and evolution",
       "year": 2016,
-      "notes": "Rigorous experimental evolution study demonstrating rapid parallel adaptation driven by large-effect beneficial synonymous mutations (Agashe et al. 2016 Mol Biol Evol)."
+      "notes": "Rigorous experimental evolution study demonstrating rapid parallel adaptation driven by large-effect beneficial synonymous mutations (Agashe et al. 2016 Mol Biol Evol).",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "cohort_id": "B06",
@@ -1056,7 +1219,9 @@
       "authors": "Risso VA, Manssour-Triedo F, Delgado-Delgado A, Arco R, Barroso-delJesus A, Ingles-Prieto A, Godoy-Ruiz R, Gavira JA, Gaucher EA, Ibarra-Molero B, Sanchez-Ruiz JM.",
       "journal": "Molecular biology and evolution",
       "year": 2015,
-      "notes": "Empirical ancestral protein resurrection and experimental biochemistry study demonstrating conservation of site-specific amino acid preferences over billions of years (Risso et al. 2015 Mol Biol Evol)."
+      "notes": "Empirical ancestral protein resurrection and experimental biochemistry study demonstrating conservation of site-specific amino acid preferences over billions of years (Risso et al. 2015 Mol Biol Evol).",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "cohort_id": "B07",
@@ -1066,10 +1231,12 @@
       "pmid": "32461654",
       "doi": "10.1038/s41586-020-2308-7",
       "title": "The mutational constraint spectrum quantified from variation in 141,456 humans.",
-      "authors": "Karczewski KJ, Francioli LC, Tiao G, Cummings BB, Alf\u00f6ldi J, Wang Q, Collins RL, Laricchia KM, Ganna A, Birnbaum DP, Gauthier LD, Brand H, Solomonson M, Watts NA, Rhodes D, Singer-Berk M, England EM, Seaby EG, Kosmicki JA, Walters RK, Tashman K, Farjoun Y, Banks E, Poterba T, Wang A, Seed C, Whiffin N, Chong JX, Samocha KE, Pierce-Hoffman E, Zappala Z, O'Donnell-Luria AH, Minikel EV, Weisburd B, Lek M, Ware JS, Vittal C, Armean IM, Bergelson L, Cibulskis K, Connolly KM, Covarrubias M, Donnelly S, Ferriera S, Gabriel S, Gentry J, Gupta N, Jeandet T, Kaplan D, Llanwarne C, Munshi R, Novod S, Petrillo N, Roazen D, Ruano-Rubio V, Saltzman A, Schleicher M, Soto J, Tibbetts K, Tolonen C, Wade G, Talkowski ME, Genome Aggregation Database Consortium, Neale BM, Daly MJ, MacArthur DG.",
+      "authors": "Karczewski KJ, Francioli LC, Tiao G, Cummings BB, Alföldi J, Wang Q, Collins RL, Laricchia KM, Ganna A, Birnbaum DP, Gauthier LD, Brand H, Solomonson M, Watts NA, Rhodes D, Singer-Berk M, England EM, Seaby EG, Kosmicki JA, Walters RK, Tashman K, Farjoun Y, Banks E, Poterba T, Wang A, Seed C, Whiffin N, Chong JX, Samocha KE, Pierce-Hoffman E, Zappala Z, O'Donnell-Luria AH, Minikel EV, Weisburd B, Lek M, Ware JS, Vittal C, Armean IM, Bergelson L, Cibulskis K, Connolly KM, Covarrubias M, Donnelly S, Ferriera S, Gabriel S, Gentry J, Gupta N, Jeandet T, Kaplan D, Llanwarne C, Munshi R, Novod S, Petrillo N, Roazen D, Ruano-Rubio V, Saltzman A, Schleicher M, Soto J, Tibbetts K, Tolonen C, Wade G, Talkowski ME, Genome Aggregation Database Consortium, Neale BM, Daly MJ, MacArthur DG.",
       "journal": "Nature",
       "year": 2020,
-      "notes": "Landmark empirical human genetic variation and mutational constraint discovery across 141,456 humans in gnomAD (Karczewski et al. 2020 Nature)."
+      "notes": "Landmark empirical human genetic variation and mutational constraint discovery across 141,456 humans in gnomAD (Karczewski et al. 2020 Nature).",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "cohort_id": "B08",
@@ -1079,17 +1246,19 @@
       "pmid": "25642633",
       "doi": "10.1038/ng.3190",
       "title": "Efficient Bayesian mixed-model analysis increases association power in large cohorts.",
-      "authors": "Loh PR, Tucker G, Bulik-Sullivan BK, Vilhj\u00e1lmsson BJ, Finucane HK, Salem RM, Chasman DI, Ridker PM, Neale BM, Berger B, Patterson N, Price AL.",
+      "authors": "Loh PR, Tucker G, Bulik-Sullivan BK, Vilhjálmsson BJ, Finucane HK, Salem RM, Chasman DI, Ridker PM, Neale BM, Berger B, Patterson N, Price AL.",
       "journal": "Nature genetics",
       "year": 2015,
-      "notes": "Foundational linear mixed-model method controlling population structure and relatedness in biobank GWAS (BOLT-LMM)."
+      "notes": "Foundational linear mixed-model method controlling population structure and relatedness in biobank GWAS (BOLT-LMM).",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC7610519",
       "pmid": "32669681",
       "doi": "10.1038/s41564-020-0770-5",
       "title": "A dynamic nomenclature proposal for SARS-CoV-2 lineages to assist genomic epidemiology.",
-      "authors": "Rambaut A, Holmes EC, O'Toole \u00c1, Hill V, McCrone JT, Ruis C, du Plessis L, Pybus OG.",
+      "authors": "Rambaut A, Holmes EC, O'Toole Á, Hill V, McCrone JT, Ruis C, du Plessis L, Pybus OG.",
       "journal": "Nat Microbiol",
       "year": 2020,
       "citedByCount": 2326,
@@ -1098,7 +1267,9 @@
       "cohort": "B",
       "domain": "Viral Genomics",
       "validation_note": "Rambaut et al. (2020) Nat Microbiol: Pango dynamic nomenclature for SARS-CoV-2 lineages",
-      "validation": "Foundational, universally adopted genomic taxonomy system"
+      "validation": "Foundational, universally adopted genomic taxonomy system",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC7721162",
@@ -1114,7 +1285,9 @@
       "cohort": "B",
       "domain": "Viral Genomics",
       "validation_note": "Turakhia et al. (2020) PLoS Genet: stability of SARS-CoV-2 phylogenies and systematic homoplasy/contamination masking",
-      "validation": "Gold-standard phylogenetic QC benchmark"
+      "validation": "Gold-standard phylogenetic QC benchmark",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "cohort_id": "B11",
@@ -1124,10 +1297,12 @@
       "pmid": "22955987",
       "doi": "10.1101/gr.135350.111",
       "title": "GENCODE: the reference human genome annotation for The ENCODE Project.",
-      "authors": "Harrow J, Frankish A, Gonzalez JM, Tapanari E, Diekhans M, Kokocinski F, Aken BL, Barrell D, Zadissa A, Searle S, Barnes I, Bignell A, Boychenko V, Hunt T, Kay M, Mukherjee G, Rajan J, Despacio-Reyes G, Saunders G, Steward C, Harte R, Lin M, Howald C, Tanzer A, Derrien T, Chrast J, Walters N, Balasubramanian S, Pei B, Tress M, Rodriguez JM, Ezkurdia I, van Baren J, Brent M, Haussler D, Kellis M, Valencia A, Reymond A, Gerstein M, Guig\u00f3 R, Hubbard TJ.",
+      "authors": "Harrow J, Frankish A, Gonzalez JM, Tapanari E, Diekhans M, Kokocinski F, Aken BL, Barrell D, Zadissa A, Searle S, Barnes I, Bignell A, Boychenko V, Hunt T, Kay M, Mukherjee G, Rajan J, Despacio-Reyes G, Saunders G, Steward C, Harte R, Lin M, Howald C, Tanzer A, Derrien T, Chrast J, Walters N, Balasubramanian S, Pei B, Tress M, Rodriguez JM, Ezkurdia I, van Baren J, Brent M, Haussler D, Kellis M, Valencia A, Reymond A, Gerstein M, Guigó R, Hubbard TJ.",
       "journal": "Genome research",
       "year": 2012,
-      "notes": "Foundational variant calling and population-genetic file manipulation suite (GENCODE reference human genome annotation)."
+      "notes": "Foundational variant calling and population-genetic file manipulation suite (GENCODE reference human genome annotation).",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "cohort_id": "B12",
@@ -1140,7 +1315,9 @@
       "authors": "Travaglini KJ, Nabhan AN, Penland L, Sinha R, Gillich A, Sit RV, Chang S, Conley SD, Mori Y, Seita J, Berry GJ, Shrager JB, Metzger RJ, Kuo CS, Neff N, Weissman IL, Quake SR, Krasnow MA.",
       "journal": "Nature",
       "year": 2020,
-      "notes": "Landmark empirical single-cell RNA-sequencing molecular cell atlas of the human lung with spatial and cross-species validation (Travaglini et al. 2020 Nature)."
+      "notes": "Landmark empirical single-cell RNA-sequencing molecular cell atlas of the human lung with spatial and cross-species validation (Travaglini et al. 2020 Nature).",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "cohort_id": "B13",
@@ -1153,13 +1330,15 @@
       "authors": "Yost KE, Satpathy AT, Wells DK, Qi Y, Wang C, Kageyama R, McNamara KL, Granja JM, Sarin KY, Brown RA, Gupta RK, Curtis C, Bucktrout SL, Davis MM, Chang ALS, Chang HY.",
       "journal": "Nature medicine",
       "year": 2019,
-      "notes": "Landmark paired single-cell RNA-seq and TCR-seq clinical discovery demonstrating clonal replacement of tumor-specific T cells following PD-1 blockade (Yost et al. 2019 Nat Med)."
+      "notes": "Landmark paired single-cell RNA-seq and TCR-seq clinical discovery demonstrating clonal replacement of tumor-specific T cells following PD-1 blockade (Yost et al. 2019 Nat Med).",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC10506532",
       "pmid": "37727875",
       "doi": "10.1093/ve/vead055",
-      "title": "Fitness effects of\u00a0mutations to SARS-CoV-2 proteins.",
+      "title": "Fitness effects of mutations to SARS-CoV-2 proteins.",
       "authors": "Bloom JD, Neher RA.",
       "journal": "Virus Evol",
       "year": 2023,
@@ -1169,14 +1348,16 @@
       "cohort": "B",
       "domain": "Viral Evolution",
       "validation_note": "Bloom & Neher (2023) Virus Evol: mutational fitness effects across SARS-CoV-2 proteins from millions of sequences",
-      "validation": "Validated against deep mutational scanning (DMS) benchmarks"
+      "validation": "Validated against deep mutational scanning (DMS) benchmarks",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC5712493",
       "pmid": "28405027",
       "doi": "10.1038/nature22040",
       "title": "Virus genomes reveal factors that spread and sustained the Ebola epidemic.",
-      "authors": "Dudas G, Carvalho LM, Bedford T, Tatem AJ, Baele G, Faria NR, Park DJ, Ladner JT, Arias A, Asogun D, Bielejec F, Caddy SL, Cotten M, D'Ambrozio J, Dellicour S, Di Caro A, Diclaro JW, Duraffour S, Elmore MJ, Fakoli LS, Faye O, Gilbert ML, Gevao SM, Gire S, Gladden-Young A, Gnirke A, Goba A, Grant DS, Haagmans BL, Hiscox JA, Jah U, Kugelman JR, Liu D, Lu J, Malboeuf CM, Mate S, Matthews DA, Matranga CB, Meredith LW, Qu J, Quick J, Pas SD, Phan MVT, Pollakis G, Reusken CB, Sanchez-Lockhart M, Schaffner SF, Schieffelin JS, Sealfon RS, Simon-Loriere E, Smits SL, Stoecker K, Thorne L, Tobin EA, Vandi MA, Watson SJ, West K, Whitmer S, Wiley MR, Winnicki SM, Wohl S, W\u00f6lfel R, Yozwiak NL, Andersen KG, Blyden SO, Bolay F, Carroll MW, Dahn B, Diallo B, Formenty P, Fraser C, Gao GF, Garry RF, Goodfellow I, G\u00fcnther S, Happi CT, Holmes EC, Kargbo B, Ke\u00efta S, Kellam P, Koopmans MPG, Kuhn JH, Loman NJ, Magassouba N, Naidoo D, Nichol ST, Nyenswah T, Palacios G, Pybus OG, Sabeti PC, Sall A, Str\u00f6her U, Wurie I, Suchard MA, Lemey P, Rambaut A.",
+      "authors": "Dudas G, Carvalho LM, Bedford T, Tatem AJ, Baele G, Faria NR, Park DJ, Ladner JT, Arias A, Asogun D, Bielejec F, Caddy SL, Cotten M, D'Ambrozio J, Dellicour S, Di Caro A, Diclaro JW, Duraffour S, Elmore MJ, Fakoli LS, Faye O, Gilbert ML, Gevao SM, Gire S, Gladden-Young A, Gnirke A, Goba A, Grant DS, Haagmans BL, Hiscox JA, Jah U, Kugelman JR, Liu D, Lu J, Malboeuf CM, Mate S, Matthews DA, Matranga CB, Meredith LW, Qu J, Quick J, Pas SD, Phan MVT, Pollakis G, Reusken CB, Sanchez-Lockhart M, Schaffner SF, Schieffelin JS, Sealfon RS, Simon-Loriere E, Smits SL, Stoecker K, Thorne L, Tobin EA, Vandi MA, Watson SJ, West K, Whitmer S, Wiley MR, Winnicki SM, Wohl S, Wölfel R, Yozwiak NL, Andersen KG, Blyden SO, Bolay F, Carroll MW, Dahn B, Diallo B, Formenty P, Fraser C, Gao GF, Garry RF, Goodfellow I, Günther S, Happi CT, Holmes EC, Kargbo B, Keïta S, Kellam P, Koopmans MPG, Kuhn JH, Loman NJ, Magassouba N, Naidoo D, Nichol ST, Nyenswah T, Palacios G, Pybus OG, Sabeti PC, Sall A, Ströher U, Wurie I, Suchard MA, Lemey P, Rambaut A.",
       "journal": "Nature",
       "year": 2017,
       "citedByCount": 343,
@@ -1185,7 +1366,9 @@
       "cohort": "B",
       "domain": "Viral Evolution",
       "validation_note": "Dudas et al. (2017) Nature: West African Ebola epidemic phylodynamics and GLM spatial spread",
-      "validation": "Gold-standard viral phylodynamics benchmark"
+      "validation": "Gold-standard viral phylodynamics benchmark",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC10653788",
@@ -1201,7 +1384,9 @@
       "cohort": "B",
       "domain": "Cancer Microbiome",
       "validation_note": "Gihawi et al. (2023) mBio: forensic reanalysis demonstrating human-read contamination and batch leakage in Poore et al.",
-      "validation": "Validated forensic bioinformatics rebuttal"
+      "validation": "Validated forensic bioinformatics rebuttal",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC6428571",
@@ -1217,7 +1402,9 @@
       "cohort": "B",
       "domain": "Population Genomics",
       "validation_note": "Sohail et al. (2019) eLife: demonstrating uncorrected GWAS stratification in height polygenic adaptation",
-      "validation": "Replicated in sibling/UKB analyses"
+      "validation": "Replicated in sibling/UKB analyses",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC6428572",
@@ -1233,7 +1420,9 @@
       "cohort": "B",
       "domain": "Population Genomics",
       "validation_note": "Berg et al. (2019) eLife: reduced signal for polygenic adaptation of height in UK Biobank",
-      "validation": "Co-published independent validation of GWAS stratification"
+      "validation": "Co-published independent validation of GWAS stratification",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC3395634",
@@ -1249,7 +1438,9 @@
       "cohort": "B",
       "domain": "Molecular Evolution",
       "validation_note": "Murrell et al. (2012) PLoS Genet: MEME mixed effects model for episodic diversifying selection",
-      "validation": "Standard validated selection method with extensive simulation calibration"
+      "validation": "Standard validated selection method with extensive simulation calibration",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC4408417",
@@ -1265,7 +1456,9 @@
       "cohort": "B",
       "domain": "Molecular Evolution",
       "validation_note": "Murrell et al. (2015) MBE: BUSTED gene-wide episodic selection test",
-      "validation": "Standard calibrated likelihood ratio test with null/power simulations"
+      "validation": "Standard calibrated likelihood ratio test with null/power simulations",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "cohort_id": "B21",
@@ -1275,10 +1468,12 @@
       "pmid": "22318601",
       "doi": "10.1038/nature10811",
       "title": "The Drosophila melanogaster Genetic Reference Panel.",
-      "authors": "Mackay TF, Richards S, Stone EA, Barbadilla A, Ayroles JF, Zhu D, Casillas S, Han Y, Magwire MM, Cridland JM, Richardson MF, Anholt RR, Barr\u00f3n M, Bess C, Blankenburg KP, Carbone MA, Castellano D, Chaboub L, Duncan L, Harris Z, Javaid M, Jayaseelan JC, Jhangiani SN, Jordan KW, Lara F, Lawrence F, Lee SL, Librado P, Linheiro RS, Lyman RF, Mackey AJ, Munidasa M, Muzny DM, Nazareth L, Newsham I, Perales L, Pu LL, Qu C, R\u00e0mia M, Reid JG, Rollmann SM, Rozas J, Saada N, Turlapati L, Worley KC, Wu YQ, Yamamoto A, Zhu Y, Bergman CM, Thornton KR, Mittelman D, Gibbs RA.",
+      "authors": "Mackay TF, Richards S, Stone EA, Barbadilla A, Ayroles JF, Zhu D, Casillas S, Han Y, Magwire MM, Cridland JM, Richardson MF, Anholt RR, Barrón M, Bess C, Blankenburg KP, Carbone MA, Castellano D, Chaboub L, Duncan L, Harris Z, Javaid M, Jayaseelan JC, Jhangiani SN, Jordan KW, Lara F, Lawrence F, Lee SL, Librado P, Linheiro RS, Lyman RF, Mackey AJ, Munidasa M, Muzny DM, Nazareth L, Newsham I, Perales L, Pu LL, Qu C, Ràmia M, Reid JG, Rollmann SM, Rozas J, Saada N, Turlapati L, Worley KC, Wu YQ, Yamamoto A, Zhu Y, Bergman CM, Thornton KR, Mittelman D, Gibbs RA.",
       "journal": "Nature",
       "year": 2012,
-      "notes": "Landmark empirical population and evolutionary genomics resource and quantitative trait mapping in the Drosophila melanogaster Genetic Reference Panel (Mackay et al. 2012 Nature)."
+      "notes": "Landmark empirical population and evolutionary genomics resource and quantitative trait mapping in the Drosophila melanogaster Genetic Reference Panel (Mackay et al. 2012 Nature).",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "cohort_id": "B22",
@@ -1291,7 +1486,9 @@
       "authors": "Mack KL, Campbell P, Nachman MW.",
       "journal": "Genome research",
       "year": 2016,
-      "notes": "Empirical evolutionary transcriptomics and allele-specific expression analysis of cis/trans regulatory divergence and speciation in house mice (Mack et al. 2016 Genome Res)."
+      "notes": "Empirical evolutionary transcriptomics and allele-specific expression analysis of cis/trans regulatory divergence and speciation in house mice (Mack et al. 2016 Genome Res).",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC6247931",
@@ -1307,7 +1504,9 @@
       "cohort": "B",
       "domain": "Viral Genomics",
       "validation_note": "Hadfield et al. (2018) Bioinformatics: Nextstrain real-time tracking of pathogen evolution",
-      "validation": "Standard open-source phylodynamic pipeline"
+      "validation": "Standard open-source phylodynamic pipeline",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC4302049",
@@ -1323,7 +1522,9 @@
       "cohort": "B",
       "domain": "Transcriptomics / Stats",
       "validation_note": "Love, Huber & Anders (2014) Genome Biol: DESeq2 moderated fold change and dispersion estimation",
-      "validation": "Heavily benchmarked empirical Bayes differential expression method"
+      "validation": "Heavily benchmarked empirical Bayes differential expression method",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC8922736",
@@ -1339,14 +1540,16 @@
       "cohort": "B",
       "domain": "Transcriptomics / Stats",
       "validation_note": "Li et al. (2022) Genome Biol: rigorous evaluation of false positives in population-scale differential expression",
-      "validation": "Validated simulation + permutation benchmark"
+      "validation": "Validated simulation + permutation benchmark",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC7984229",
       "pmid": "30936547",
       "doi": "10.1038/s41591-019-0406-6",
       "title": "Meta-analysis of fecal metagenomes reveals global microbial signatures that are specific for colorectal cancer.",
-      "authors": "Wirbel J, Pyl PT, Kartal E, Zych K, Kashani A, Milanese A, Fleck JS, Voigt AY, Palleja A, Ponnudurai R, Sunagawa S, Coelho LP, Schrotz-King P, Vogtmann E, Habermann N, Nim\u00e9us E, Thomas AM, Manghi P, Gandini S, Serrano D, Mizutani S, Shiroma H, Shiba S, Shibata T, Yachida S, Yamada T, Waldron L, Naccarati A, Segata N, Sinha R, Ulrich CM, Brenner H, Arumugam M, Bork P, Zeller G.",
+      "authors": "Wirbel J, Pyl PT, Kartal E, Zych K, Kashani A, Milanese A, Fleck JS, Voigt AY, Palleja A, Ponnudurai R, Sunagawa S, Coelho LP, Schrotz-King P, Vogtmann E, Habermann N, Niméus E, Thomas AM, Manghi P, Gandini S, Serrano D, Mizutani S, Shiroma H, Shiba S, Shibata T, Yachida S, Yamada T, Waldron L, Naccarati A, Segata N, Sinha R, Ulrich CM, Brenner H, Arumugam M, Bork P, Zeller G.",
       "journal": "Nat Med",
       "year": 2019,
       "citedByCount": 1107,
@@ -1355,7 +1558,9 @@
       "cohort": "B",
       "domain": "Cancer & Microbiome",
       "validation_note": "Wirbel et al. (2019) Nat Med: cross-cohort meta-analysis of fecal metagenomes in colorectal cancer across 8 studies",
-      "validation": "Replicated leave-one-dataset-out metagenomic benchmark"
+      "validation": "Replicated leave-one-dataset-out metagenomic benchmark",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC9533319",
@@ -1371,14 +1576,16 @@
       "cohort": "B",
       "domain": "Cancer & Microbiome",
       "validation_note": "Thomas et al. (2019) Nat Med: metagenomic analysis of colorectal cancer across 7 international cohorts",
-      "validation": "Back-to-back independent replication with Wirbel et al. (2019)"
+      "validation": "Back-to-back independent replication with Wirbel et al. (2019)",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC4299606",
       "pmid": "25432777",
       "doi": "10.15252/msb.20145645",
       "title": "Potential of fecal microbiota for early-stage detection of colorectal cancer.",
-      "authors": "Zeller G, Tap J, Voigt AY, Sunagawa S, Kultima JR, Costea PI, Amiot A, B\u00f6hm J, Brunetti F, Habermann N, Hercog R, Koch M, Luciani A, Mende DR, Schneider MA, Schrotz-King P, Tournigand C, Tran Van Nhieu J, Yamada T, Zimmermann J, Benes V, Kloor M, Ulrich CM, von Knebel Doeberitz M, Sobhani I, Bork P.",
+      "authors": "Zeller G, Tap J, Voigt AY, Sunagawa S, Kultima JR, Costea PI, Amiot A, Böhm J, Brunetti F, Habermann N, Hercog R, Koch M, Luciani A, Mende DR, Schneider MA, Schrotz-King P, Tournigand C, Tran Van Nhieu J, Yamada T, Zimmermann J, Benes V, Kloor M, Ulrich CM, von Knebel Doeberitz M, Sobhani I, Bork P.",
       "journal": "Mol Syst Biol",
       "year": 2014,
       "citedByCount": 1041,
@@ -1387,7 +1594,9 @@
       "cohort": "B",
       "domain": "Cancer & Microbiome",
       "validation_note": "Zeller et al. (2014) Mol Syst Biol: fecal microbiota metagenomic detection of colorectal cancer validated across French and German cohorts",
-      "validation": "Replicated multi-country metagenomic benchmark"
+      "validation": "Replicated multi-country metagenomic benchmark",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC6707353",
@@ -1403,7 +1612,9 @@
       "cohort": "B",
       "domain": "Cancer & Microbiome",
       "validation_note": "Matson et al. (2018) Science: commensal microbiome associated with anti-PD-1 efficacy in metastatic melanoma with germ-free mouse validation",
-      "validation": "Replicated across independent immunotherapy cohorts"
+      "validation": "Replicated across independent immunotherapy cohorts",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC5827966",
@@ -1419,7 +1630,9 @@
       "cohort": "B",
       "domain": "Cancer & Microbiome",
       "validation_note": "Gopalakrishnan et al. (2018) Science: gut microbiome modulates response to anti-PD-1 immunotherapy in melanoma patients",
-      "validation": "Co-published independent replication of PD-1 microbiome effect"
+      "validation": "Co-published independent replication of PD-1 microbiome effect",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC6697540",
@@ -1435,7 +1648,9 @@
       "cohort": "B",
       "domain": "Cancer & Microbiome",
       "validation_note": "de Goffau et al. (2019) Nature: rigorous negative-control and spike-in metagenomic/16S audit proving human placenta has no microbiome",
-      "validation": "Definitive low-biomass contamination benchmark"
+      "validation": "Definitive low-biomass contamination benchmark",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC4917942",
@@ -1451,7 +1666,9 @@
       "cohort": "B",
       "domain": "Cancer & Microbiome",
       "validation_note": "Lauder et al. (2016) Microbiome: matched air/reagent blank comparison proving placenta samples do not differ from negative controls",
-      "validation": "Validated forensic microbiome control study"
+      "validation": "Validated forensic microbiome control study",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC4228153",
@@ -1467,14 +1684,16 @@
       "cohort": "B",
       "domain": "Cancer & Microbiome",
       "validation_note": "Salter et al. (2014) BMC Biol: serial-dilution benchmark proving reagent and laboratory contamination ('kitome') dominates low-biomass microbiome data",
-      "validation": "Foundational microbiome contamination benchmark"
+      "validation": "Foundational microbiome contamination benchmark",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC11333990",
       "pmid": "36697862",
       "doi": "10.1038/s41586-022-05546-8",
       "title": "Questioning the fetal microbiome illustrates pitfalls of low-biomass microbial studies.",
-      "authors": "Kennedy KM, de Goffau MC, Perez-Mu\u00f1oz ME, Arrieta MC, B\u00e4ckhed F, Bork P, Braun T, Bushman FD, Dore J, de Vos WM, Earl AM, Eisen JA, Elovitz MA, Ganal-Vonarburg SC, G\u00e4nzle MG, Garrett WS, Hall LJ, Hornef MW, Huttenhower C, Konnikova L, Lebeer S, Macpherson AJ, Massey RC, McHardy AC, Koren O, Lawley TD, Ley RE, O'Mahony L, O'Toole PW, Pamer EG, Parkhill J, Raes J, Rattei T, Salonen A, Segal E, Segata N, Shanahan F, Sloboda DM, Smith GCS, Sokol H, Spector TD, Surette MG, Tannock GW, Walker AW, Yassour M, Walter J.",
+      "authors": "Kennedy KM, de Goffau MC, Perez-Muñoz ME, Arrieta MC, Bäckhed F, Bork P, Braun T, Bushman FD, Dore J, de Vos WM, Earl AM, Eisen JA, Elovitz MA, Ganal-Vonarburg SC, Gänzle MG, Garrett WS, Hall LJ, Hornef MW, Huttenhower C, Konnikova L, Lebeer S, Macpherson AJ, Massey RC, McHardy AC, Koren O, Lawley TD, Ley RE, O'Mahony L, O'Toole PW, Pamer EG, Parkhill J, Raes J, Rattei T, Salonen A, Segal E, Segata N, Shanahan F, Sloboda DM, Smith GCS, Sokol H, Spector TD, Surette MG, Tannock GW, Walker AW, Yassour M, Walter J.",
       "journal": "Nature",
       "year": 2023,
       "citedByCount": 317,
@@ -1483,14 +1702,16 @@
       "cohort": "B",
       "domain": "Cancer & Microbiome",
       "validation_note": "Kennedy et al. (2023) Nature: multi-disciplinary forensic reanalysis refuting fetal in-utero microbiome claims",
-      "validation": "Definitive low-biomass forensic benchmark"
+      "validation": "Definitive low-biomass forensic benchmark",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC9110300",
       "pmid": "35534559",
       "doi": "10.1038/s41588-022-01062-7",
       "title": "Within-sibship genome-wide association analyses decrease bias in estimates of direct genetic effects.",
-      "authors": "Howe LJ, Nivard MG, Morris TT, Hansen AF, Rasheed H, Cho Y, Chittoor G, Ahlskog R, Lind PA, Palviainen T, van der Zee MD, Cheesman R, Mangino M, Wang Y, Li S, Klaric L, Ratliff SM, Bielak LF, Nygaard M, Giannelis A, Willoughby EA, Reynolds CA, Balbona JV, Andreassen OA, Ask H, Baras A, Bauer CR, Boomsma DI, Campbell A, Campbell H, Chen Z, Christofidou P, Corfield E, Dahm CC, Dokuru DR, Evans LM, de Geus EJC, Giddaluru S, Gordon SD, Harden KP, Hill WD, Hughes A, Kerr SM, Kim Y, Kweon H, Latvala A, Lawlor DA, Li L, Lin K, Magnus P, Magnusson PKE, Mallard TT, Martikainen P, Mills MC, Nj\u00f8lstad PR, Overton JD, Pedersen NL, Porteous DJ, Reid J, Silventoinen K, Southey MC, Stoltenberg C, Tucker-Drob EM, Wright MJ, Social Science Genetic Association Consortium, Within Family Consortium, Hewitt JK, Keller MC, Stallings MC, Lee JJ, Christensen K, Kardia SLR, Peyser PA, Smith JA, Wilson JF, Hopper JL, H\u00e4gg S, Spector TD, Pingault JB, Plomin R, Havdahl A, Bartels M, Martin NG, Oskarsson S, Justice AE, Millwood IY, Hveem K, Naess \u00d8, Willer CJ, \u00c5svold BO, Koellinger PD, Kaprio J, Medland SE, Walters RG, Benjamin DJ, Turley P, Evans DM, Davey Smith G, Hayward C, Brumpton B, Hemani G, Davies NM.",
+      "authors": "Howe LJ, Nivard MG, Morris TT, Hansen AF, Rasheed H, Cho Y, Chittoor G, Ahlskog R, Lind PA, Palviainen T, van der Zee MD, Cheesman R, Mangino M, Wang Y, Li S, Klaric L, Ratliff SM, Bielak LF, Nygaard M, Giannelis A, Willoughby EA, Reynolds CA, Balbona JV, Andreassen OA, Ask H, Baras A, Bauer CR, Boomsma DI, Campbell A, Campbell H, Chen Z, Christofidou P, Corfield E, Dahm CC, Dokuru DR, Evans LM, de Geus EJC, Giddaluru S, Gordon SD, Harden KP, Hill WD, Hughes A, Kerr SM, Kim Y, Kweon H, Latvala A, Lawlor DA, Li L, Lin K, Magnus P, Magnusson PKE, Mallard TT, Martikainen P, Mills MC, Njølstad PR, Overton JD, Pedersen NL, Porteous DJ, Reid J, Silventoinen K, Southey MC, Stoltenberg C, Tucker-Drob EM, Wright MJ, Social Science Genetic Association Consortium, Within Family Consortium, Hewitt JK, Keller MC, Stallings MC, Lee JJ, Christensen K, Kardia SLR, Peyser PA, Smith JA, Wilson JF, Hopper JL, Hägg S, Spector TD, Pingault JB, Plomin R, Havdahl A, Bartels M, Martin NG, Oskarsson S, Justice AE, Millwood IY, Hveem K, Naess Ø, Willer CJ, Åsvold BO, Koellinger PD, Kaprio J, Medland SE, Walters RG, Benjamin DJ, Turley P, Evans DM, Davey Smith G, Hayward C, Brumpton B, Hemani G, Davies NM.",
       "journal": "Nat Genet",
       "year": 2022,
       "citedByCount": 356,
@@ -1499,14 +1720,16 @@
       "cohort": "B",
       "domain": "Statistical Genetics",
       "validation_note": "Howe et al. (2022) Nat Genet: within-sibship GWAS across 178,086 sibling pairs separating direct genetic effects from stratification and dynastic confounding",
-      "validation": "Gold-standard family-based GWAS benchmark"
+      "validation": "Gold-standard family-based GWAS benchmark",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC9605867",
       "pmid": "36224396",
       "doi": "10.1038/s41586-022-05275-y",
       "title": "A saturated map of common genetic variants associated with human height.",
-      "authors": "Yengo L, Vedantam S, Marouli E, Sidorenko J, Bartell E, Sakaue S, Graff M, Eliasen AU, Jiang Y, Raghavan S, Miao J, Arias JD, Graham SE, Mukamel RE, Spracklen CN, Yin X, Chen SH, Ferreira T, Highland HH, Ji Y, Karaderi T, Lin K, L\u00fcll K, Malden DE, Medina-Gomez C, Machado M, Moore A, R\u00fceger S, Sim X, Vrieze S, Ahluwalia TS, Akiyama M, Allison MA, Alvarez M, Andersen MK, Ani A, Appadurai V, Arbeeva L, Bhaskar S, Bielak LF, Bollepalli S, Bonnycastle LL, Bork-Jensen J, Bradfield JP, Bradford Y, Braund PS, Brody JA, Burgdorf KS, Cade BE, Cai H, Cai Q, Campbell A, Ca\u00f1adas-Garre M, Catamo E, Chai JF, Chai X, Chang LC, Chang YC, Chen CH, Chesi A, Choi SH, Chung RH, Cocca M, Concas MP, Couture C, Cuellar-Partida G, Danning R, Daw EW, Degenhard F, Delgado GE, Delitala A, Demirkan A, Deng X, Devineni P, Dietl A, Dimitriou M, Dimitrov L, Dorajoo R, Ekici AB, Engmann JE, Fairhurst-Hunter Z, Farmaki AE, Faul JD, Fernandez-Lopez JC, Forer L, Francescatto M, Freitag-Wolf S, Fuchsberger C, Galesloot TE, Gao Y, Gao Z, Geller F, Giannakopoulou O, Giulianini F, Gjesing AP, Goel A, Gordon SD, Gorski M, Grove J, Guo X, Gustafsson S, Haessler J, Hansen TF, Havulinna AS, Haworth SJ, He J, Heard-Costa N, Hebbar P, Hindy G, Ho YA, Hofer E, Holliday E, Horn K, Hornsby WE, Hottenga JJ, Huang H, Huang J, Huerta-Chagoya A, Huffman JE, Hung YJ, Huo S, Hwang MY, Iha H, Ikeda DD, Isono M, Jackson AU, J\u00e4ger S, Jansen IE, Johansson I, Jonas JB, Jonsson A, J\u00f8rgensen T, Kalafati IP, Kanai M, Kanoni S, K\u00e5rhus LL, Kasturiratne A, Katsuya T, Kawaguchi T, Kember RL, Kentistou KA, Kim HN, Kim YJ, Kleber ME, Knol MJ, Kurbasic A, Lauzon M, Le P, Lea R, Lee JY, Leonard HL, Li SA, Li X, Li X, Liang J, Lin H, Lin SY, Liu J, Liu X, Lo KS, Long J, Lores-Motta L, Luan J, Lyssenko V, Lyytik\u00e4inen LP, Mahajan A, Mamakou V, Mangino M, Manichaikul A, Marten J, Mattheisen M, Mavarani L, McDaid AF, Meidtner K, Melendez TL, Mercader JM, Milaneschi Y, Miller JE, Millwood IY, Mishra PP, Mitchell RE, M\u00f8llehave LT, Morgan A, Mucha S, Munz M, Nakatochi M, Nelson CP, Nethander M, Nho CW, Nielsen AA, Nolte IM, Nongmaithem SS, Noordam R, Ntalla I, Nutile T, Pandit A, Christofidou P, P\u00e4rna K, Pauper M, Petersen ERB, Petersen LV, Pitk\u00e4nen N, Pola\u0161ek O, Poveda A, Preuss MH, Pyarajan S, Raffield LM, Rakugi H, Ramirez J, Rasheed A, Raven D, Rayner NW, Riveros C, Rohde R, Ruggiero D, Ruotsalainen SE, Ryan KA, Sabater-Lleal M, Saxena R, Scholz M, Sendamarai A, Shen B, Shi J, Shin JH, Sidore C, Sitlani CM, Slieker RC, Smit RAJ, Smith AV, Smith JA, Smyth LJ, Southam L, Steinthorsdottir V, Sun L, Takeuchi F, Tallapragada DSP, Taylor KD, Tayo BO, Tcheandjieu C, Terzikhan N, Tesolin P, Teumer A, Theusch E, Thompson DJ, Thorleifsson G, Timmers PRHJ, Trompet S, Turman C, Vaccargiu S, van der Laan SW, van der Most PJ, van Klinken JB, van Setten J, Verma SS, Verweij N, Veturi Y, Wang CA, Wang C, Wang L, Wang Z, Warren HR, Bin Wei W, Wickremasinghe AR, Wielscher M, Wiggins KL, Winsvold BS, Wong A, Wu Y, Wuttke M, Xia R, Xie T, Yamamoto K, Yang J, Yao J, Young H, Yousri NA, Yu L, Zeng L, Zhang W, Zhang X, Zhao JH, Zhao W, Zhou W, Zimmermann ME, Zoledziewska M, Adair LS, Adams HHH, Aguilar-Salinas CA, Al-Mulla F, Arnett DK, Asselbergs FW, \u00c5svold BO, Attia J, Banas B, Bandinelli S, Bennett DA, Bergler T, Bharadwaj D, Biino G, Bisgaard H, Boerwinkle E, B\u00f6ger CA, B\u00f8nnelykke K, Boomsma DI, B\u00f8rglum AD, Borja JB, Bouchard C, Bowden DW, Brandslund I, Brumpton B, Buring JE, Caulfield MJ, Chambers JC, Chandak GR, Chanock SJ, Chaturvedi N, Chen YI, Chen Z, Cheng CY, Christophersen IE, Ciullo M, Cole JW, Collins FS, Cooper RS, Cruz M, Cucca F, Cupples LA, Cutler MJ, Damrauer SM, Dantoft TM, de Borst GJ, de Groot LCPGM, De Jager PL, de Kleijn DPV, Janaka de Silva H, Dedoussis GV, den Hollander AI, Du S, Easton DF, Elders PJM, Eliassen AH, Ellinor PT, Elmst\u00e5hl S, Erdmann J, Evans MK, Fatkin D, Feenstra B, Feitosa MF, Ferrucci L, Ford I, Fornage M, Franke A, Franks PW, Freedman BI, Gasparini P, Gieger C, Girotto G, Goddard ME, Golightly YM, Gonzalez-Villalpando C, Gordon-Larsen P, Grallert H, Grant SFA, Grarup N, Griffiths L, Gudnason V, Haiman C, Hakonarson H, Hansen T, Hartman CA, Hattersley AT, Hayward C, Heckbert SR, Heng CK, Hengstenberg C, Hewitt AW, Hishigaki H, Hoyng CB, Huang PL, Huang W, Hunt SC, Hveem K, Hypp\u00f6nen E, Iacono WG, Ichihara S, Ikram MA, Isasi CR, Jackson RD, Jarvelin MR, Jin ZB, J\u00f6ckel KH, Joshi PK, Jousilahti P, Jukema JW, K\u00e4h\u00f6nen M, Kamatani Y, Kang KD, Kaprio J, Kardia SLR, Karpe F, Kato N, Kee F, Kessler T, Khera AV, Khor CC, Kiemeney LALM, Kim BJ, Kim EK, Kim HL, Kirchhof P, Kivimaki M, Koh WP, Koistinen HA, Kolovou GD, Kooner JS, Kooperberg C, K\u00f6ttgen A, Kovacs P, Kraaijeveld A, Kraft P, Krauss RM, Kumari M, Kutalik Z, Laakso M, Lange LA, Langenberg C, Launer LJ, Le Marchand L, Lee H, Lee NR, Lehtim\u00e4ki T, Li H, Li L, Lieb W, Lin X, Lind L, Linneberg A, Liu CT, Liu J, Loeffler M, London B, Lubitz SA, Lye SJ, Mackey DA, M\u00e4gi R, Magnusson PKE, Marcus GM, Vidal PM, Martin NG, M\u00e4rz W, Matsuda F, McGarrah RW, McGue M, McKnight AJ, Medland SE, Mellstr\u00f6m D, Metspalu A, Mitchell BD, Mitchell P, Mook-Kanamori DO, Morris AD, Mucci LA, Munroe PB, Nalls MA, Nazarian S, Nelson AE, Neville MJ, Newton-Cheh C, Nielsen CS, N\u00f6then MM, Ohlsson C, Oldehinkel AJ, Orozco L, Pahkala K, Pajukanta P, Palmer CNA, Parra EJ, Pattaro C, Pedersen O, Pennell CE, Penninx BWJH, Perusse L, Peters A, Peyser PA, Porteous DJ, Posthuma D, Power C, Pramstaller PP, Province MA, Qi Q, Qu J, Rader DJ, Raitakari OT, Ralhan S, Rallidis LS, Rao DC, Redline S, Reilly DF, Reiner AP, Rhee SY, Ridker PM, Rienstra M, Ripatti S, Ritchie MD, Roden DM, Rosendaal FR, Rotter JI, Rudan I, Rutters F, Sabanayagam C, Saleheen D, Salomaa V, Samani NJ, Sanghera DK, Sattar N, Schmidt B, Schmidt H, Schmidt R, Schulze MB, Schunkert H, Scott LJ, Scott RJ, Sever P, Shiroma EJ, Shoemaker MB, Shu XO, Simonsick EM, Sims M, Singh JR, Singleton AB, Sinner MF, Smith JG, Snieder H, Spector TD, Stampfer MJ, Stark KJ, Strachan DP, 't Hart LM, Tabara Y, Tang H, Tardif JC, Thanaraj TA, Timpson NJ, T\u00f6njes A, Tremblay A, Tuomi T, Tuomilehto J, Tusi\u00e9-Luna MT, Uitterlinden AG, van Dam RM, van der Harst P, Van der Velde N, van Duijn CM, van Schoor NM, Vitart V, V\u00f6lker U, Vollenweider P, V\u00f6lzke H, Wacher-Rodarte NH, Walker M, Wang YX, Wareham NJ, Watanabe RM, Watkins H, Weir DR, Werge TM, Widen E, Wilkens LR, Willemsen G, Willett WC, Wilson JF, Wong TY, Woo JT, Wright AF, Wu JY, Xu H, Yajnik CS, Yokota M, Yuan JM, Zeggini E, Zemel BS, Zheng W, Zhu X, Zmuda JM, Zonderman AB, Zwart JA, 23andMe Research Team, VA Million Veteran Program, DiscovEHR (DiscovEHR and MyCode Community Health Initiative), eMERGE (Electronic Medical Records and Genomics Network), Lifelines Cohort Study, PRACTICAL Consortium, Understanding Society Scientific Group, Chasman DI, Cho YS, Heid IM, McCarthy MI, Ng MCY, O'Donnell CJ, Rivadeneira F, Thorsteinsdottir U, Sun YV, Tai ES, Boehnke M, Deloukas P, Justice AE, Lindgren CM, Loos RJF, Mohlke KL, North KE, Stefansson K, Walters RG, Winkler TW, Young KL, Loh PR, Yang J, Esko T, Assimes TL, Auton A, Abecasis GR, Willer CJ, Locke AE, Berndt SI, Lettre G, Frayling TM, Okada Y, Wood AR, Visscher PM, Hirschhorn JN.",
+      "authors": "Yengo L, Vedantam S, Marouli E, Sidorenko J, Bartell E, Sakaue S, Graff M, Eliasen AU, Jiang Y, Raghavan S, Miao J, Arias JD, Graham SE, Mukamel RE, Spracklen CN, Yin X, Chen SH, Ferreira T, Highland HH, Ji Y, Karaderi T, Lin K, Lüll K, Malden DE, Medina-Gomez C, Machado M, Moore A, Rüeger S, Sim X, Vrieze S, Ahluwalia TS, Akiyama M, Allison MA, Alvarez M, Andersen MK, Ani A, Appadurai V, Arbeeva L, Bhaskar S, Bielak LF, Bollepalli S, Bonnycastle LL, Bork-Jensen J, Bradfield JP, Bradford Y, Braund PS, Brody JA, Burgdorf KS, Cade BE, Cai H, Cai Q, Campbell A, Cañadas-Garre M, Catamo E, Chai JF, Chai X, Chang LC, Chang YC, Chen CH, Chesi A, Choi SH, Chung RH, Cocca M, Concas MP, Couture C, Cuellar-Partida G, Danning R, Daw EW, Degenhard F, Delgado GE, Delitala A, Demirkan A, Deng X, Devineni P, Dietl A, Dimitriou M, Dimitrov L, Dorajoo R, Ekici AB, Engmann JE, Fairhurst-Hunter Z, Farmaki AE, Faul JD, Fernandez-Lopez JC, Forer L, Francescatto M, Freitag-Wolf S, Fuchsberger C, Galesloot TE, Gao Y, Gao Z, Geller F, Giannakopoulou O, Giulianini F, Gjesing AP, Goel A, Gordon SD, Gorski M, Grove J, Guo X, Gustafsson S, Haessler J, Hansen TF, Havulinna AS, Haworth SJ, He J, Heard-Costa N, Hebbar P, Hindy G, Ho YA, Hofer E, Holliday E, Horn K, Hornsby WE, Hottenga JJ, Huang H, Huang J, Huerta-Chagoya A, Huffman JE, Hung YJ, Huo S, Hwang MY, Iha H, Ikeda DD, Isono M, Jackson AU, Jäger S, Jansen IE, Johansson I, Jonas JB, Jonsson A, Jørgensen T, Kalafati IP, Kanai M, Kanoni S, Kårhus LL, Kasturiratne A, Katsuya T, Kawaguchi T, Kember RL, Kentistou KA, Kim HN, Kim YJ, Kleber ME, Knol MJ, Kurbasic A, Lauzon M, Le P, Lea R, Lee JY, Leonard HL, Li SA, Li X, Li X, Liang J, Lin H, Lin SY, Liu J, Liu X, Lo KS, Long J, Lores-Motta L, Luan J, Lyssenko V, Lyytikäinen LP, Mahajan A, Mamakou V, Mangino M, Manichaikul A, Marten J, Mattheisen M, Mavarani L, McDaid AF, Meidtner K, Melendez TL, Mercader JM, Milaneschi Y, Miller JE, Millwood IY, Mishra PP, Mitchell RE, Møllehave LT, Morgan A, Mucha S, Munz M, Nakatochi M, Nelson CP, Nethander M, Nho CW, Nielsen AA, Nolte IM, Nongmaithem SS, Noordam R, Ntalla I, Nutile T, Pandit A, Christofidou P, Pärna K, Pauper M, Petersen ERB, Petersen LV, Pitkänen N, Polašek O, Poveda A, Preuss MH, Pyarajan S, Raffield LM, Rakugi H, Ramirez J, Rasheed A, Raven D, Rayner NW, Riveros C, Rohde R, Ruggiero D, Ruotsalainen SE, Ryan KA, Sabater-Lleal M, Saxena R, Scholz M, Sendamarai A, Shen B, Shi J, Shin JH, Sidore C, Sitlani CM, Slieker RC, Smit RAJ, Smith AV, Smith JA, Smyth LJ, Southam L, Steinthorsdottir V, Sun L, Takeuchi F, Tallapragada DSP, Taylor KD, Tayo BO, Tcheandjieu C, Terzikhan N, Tesolin P, Teumer A, Theusch E, Thompson DJ, Thorleifsson G, Timmers PRHJ, Trompet S, Turman C, Vaccargiu S, van der Laan SW, van der Most PJ, van Klinken JB, van Setten J, Verma SS, Verweij N, Veturi Y, Wang CA, Wang C, Wang L, Wang Z, Warren HR, Bin Wei W, Wickremasinghe AR, Wielscher M, Wiggins KL, Winsvold BS, Wong A, Wu Y, Wuttke M, Xia R, Xie T, Yamamoto K, Yang J, Yao J, Young H, Yousri NA, Yu L, Zeng L, Zhang W, Zhang X, Zhao JH, Zhao W, Zhou W, Zimmermann ME, Zoledziewska M, Adair LS, Adams HHH, Aguilar-Salinas CA, Al-Mulla F, Arnett DK, Asselbergs FW, Åsvold BO, Attia J, Banas B, Bandinelli S, Bennett DA, Bergler T, Bharadwaj D, Biino G, Bisgaard H, Boerwinkle E, Böger CA, Bønnelykke K, Boomsma DI, Børglum AD, Borja JB, Bouchard C, Bowden DW, Brandslund I, Brumpton B, Buring JE, Caulfield MJ, Chambers JC, Chandak GR, Chanock SJ, Chaturvedi N, Chen YI, Chen Z, Cheng CY, Christophersen IE, Ciullo M, Cole JW, Collins FS, Cooper RS, Cruz M, Cucca F, Cupples LA, Cutler MJ, Damrauer SM, Dantoft TM, de Borst GJ, de Groot LCPGM, De Jager PL, de Kleijn DPV, Janaka de Silva H, Dedoussis GV, den Hollander AI, Du S, Easton DF, Elders PJM, Eliassen AH, Ellinor PT, Elmståhl S, Erdmann J, Evans MK, Fatkin D, Feenstra B, Feitosa MF, Ferrucci L, Ford I, Fornage M, Franke A, Franks PW, Freedman BI, Gasparini P, Gieger C, Girotto G, Goddard ME, Golightly YM, Gonzalez-Villalpando C, Gordon-Larsen P, Grallert H, Grant SFA, Grarup N, Griffiths L, Gudnason V, Haiman C, Hakonarson H, Hansen T, Hartman CA, Hattersley AT, Hayward C, Heckbert SR, Heng CK, Hengstenberg C, Hewitt AW, Hishigaki H, Hoyng CB, Huang PL, Huang W, Hunt SC, Hveem K, Hyppönen E, Iacono WG, Ichihara S, Ikram MA, Isasi CR, Jackson RD, Jarvelin MR, Jin ZB, Jöckel KH, Joshi PK, Jousilahti P, Jukema JW, Kähönen M, Kamatani Y, Kang KD, Kaprio J, Kardia SLR, Karpe F, Kato N, Kee F, Kessler T, Khera AV, Khor CC, Kiemeney LALM, Kim BJ, Kim EK, Kim HL, Kirchhof P, Kivimaki M, Koh WP, Koistinen HA, Kolovou GD, Kooner JS, Kooperberg C, Köttgen A, Kovacs P, Kraaijeveld A, Kraft P, Krauss RM, Kumari M, Kutalik Z, Laakso M, Lange LA, Langenberg C, Launer LJ, Le Marchand L, Lee H, Lee NR, Lehtimäki T, Li H, Li L, Lieb W, Lin X, Lind L, Linneberg A, Liu CT, Liu J, Loeffler M, London B, Lubitz SA, Lye SJ, Mackey DA, Mägi R, Magnusson PKE, Marcus GM, Vidal PM, Martin NG, März W, Matsuda F, McGarrah RW, McGue M, McKnight AJ, Medland SE, Mellström D, Metspalu A, Mitchell BD, Mitchell P, Mook-Kanamori DO, Morris AD, Mucci LA, Munroe PB, Nalls MA, Nazarian S, Nelson AE, Neville MJ, Newton-Cheh C, Nielsen CS, Nöthen MM, Ohlsson C, Oldehinkel AJ, Orozco L, Pahkala K, Pajukanta P, Palmer CNA, Parra EJ, Pattaro C, Pedersen O, Pennell CE, Penninx BWJH, Perusse L, Peters A, Peyser PA, Porteous DJ, Posthuma D, Power C, Pramstaller PP, Province MA, Qi Q, Qu J, Rader DJ, Raitakari OT, Ralhan S, Rallidis LS, Rao DC, Redline S, Reilly DF, Reiner AP, Rhee SY, Ridker PM, Rienstra M, Ripatti S, Ritchie MD, Roden DM, Rosendaal FR, Rotter JI, Rudan I, Rutters F, Sabanayagam C, Saleheen D, Salomaa V, Samani NJ, Sanghera DK, Sattar N, Schmidt B, Schmidt H, Schmidt R, Schulze MB, Schunkert H, Scott LJ, Scott RJ, Sever P, Shiroma EJ, Shoemaker MB, Shu XO, Simonsick EM, Sims M, Singh JR, Singleton AB, Sinner MF, Smith JG, Snieder H, Spector TD, Stampfer MJ, Stark KJ, Strachan DP, 't Hart LM, Tabara Y, Tang H, Tardif JC, Thanaraj TA, Timpson NJ, Tönjes A, Tremblay A, Tuomi T, Tuomilehto J, Tusié-Luna MT, Uitterlinden AG, van Dam RM, van der Harst P, Van der Velde N, van Duijn CM, van Schoor NM, Vitart V, Völker U, Vollenweider P, Völzke H, Wacher-Rodarte NH, Walker M, Wang YX, Wareham NJ, Watanabe RM, Watkins H, Weir DR, Werge TM, Widen E, Wilkens LR, Willemsen G, Willett WC, Wilson JF, Wong TY, Woo JT, Wright AF, Wu JY, Xu H, Yajnik CS, Yokota M, Yuan JM, Zeggini E, Zemel BS, Zheng W, Zhu X, Zmuda JM, Zonderman AB, Zwart JA, 23andMe Research Team, VA Million Veteran Program, DiscovEHR (DiscovEHR and MyCode Community Health Initiative), eMERGE (Electronic Medical Records and Genomics Network), Lifelines Cohort Study, PRACTICAL Consortium, Understanding Society Scientific Group, Chasman DI, Cho YS, Heid IM, McCarthy MI, Ng MCY, O'Donnell CJ, Rivadeneira F, Thorsteinsdottir U, Sun YV, Tai ES, Boehnke M, Deloukas P, Justice AE, Lindgren CM, Loos RJF, Mohlke KL, North KE, Stefansson K, Walters RG, Winkler TW, Young KL, Loh PR, Yang J, Esko T, Assimes TL, Auton A, Abecasis GR, Willer CJ, Locke AE, Berndt SI, Lettre G, Frayling TM, Okada Y, Wood AR, Visscher PM, Hirschhorn JN.",
       "journal": "Nature",
       "year": 2022,
       "citedByCount": 820,
@@ -1515,14 +1738,16 @@
       "cohort": "B",
       "domain": "Statistical Genetics",
       "validation_note": "Yengo et al. (2022) Nature: saturated map of common genetic variants associated with human height in 5.4M individuals with within-family replication",
-      "validation": "Definitive large-scale GWAS benchmark"
+      "validation": "Definitive large-scale GWAS benchmark",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC4918750",
       "pmid": "26595274",
       "doi": "10.1038/nature16152",
       "title": "Genome-wide patterns of selection in 230 ancient Eurasians.",
-      "authors": "Mathieson I, Lazaridis I, Rohland N, Mallick S, Patterson N, Roodenberg SA, Harney E, Stewardson K, Fernandes D, Novak M, Sirak K, Gamba C, Jones ER, Llamas B, Dryomov S, Pickrell J, Arsuaga JL, de Castro JM, Carbonell E, Gerritsen F, Khokhlov A, Kuznetsov P, Lozano M, Meller H, Mochalov O, Moiseyev V, Guerra MA, Roodenberg J, Verg\u00e8s JM, Krause J, Cooper A, Alt KW, Brown D, Anthony D, Lalueza-Fox C, Haak W, Pinhasi R, Reich D.",
+      "authors": "Mathieson I, Lazaridis I, Rohland N, Mallick S, Patterson N, Roodenberg SA, Harney E, Stewardson K, Fernandes D, Novak M, Sirak K, Gamba C, Jones ER, Llamas B, Dryomov S, Pickrell J, Arsuaga JL, de Castro JM, Carbonell E, Gerritsen F, Khokhlov A, Kuznetsov P, Lozano M, Meller H, Mochalov O, Moiseyev V, Guerra MA, Roodenberg J, Vergès JM, Krause J, Cooper A, Alt KW, Brown D, Anthony D, Lalueza-Fox C, Haak W, Pinhasi R, Reich D.",
       "journal": "Nature",
       "year": 2015,
       "citedByCount": 1065,
@@ -1531,7 +1756,9 @@
       "cohort": "B",
       "domain": "Population Genomics",
       "validation_note": "Mathieson et al. (2015) Nature: direct ancient-DNA time-series measurement of selection in 230 ancient Eurasians",
-      "validation": "Replicated across subsequent ancient genomics studies"
+      "validation": "Replicated across subsequent ancient genomics studies",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC6128408",
@@ -1547,7 +1774,9 @@
       "cohort": "B",
       "domain": "Statistical Genetics",
       "validation_note": "Khera et al. (2018) Nat Genet: genome-wide polygenic scores for common diseases validated out-of-sample in UK Biobank",
-      "validation": "Replicated across biobanks worldwide"
+      "validation": "Replicated across biobanks worldwide",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC4495769",
@@ -1563,14 +1792,16 @@
       "cohort": "B",
       "domain": "Statistical Genetics",
       "validation_note": "Bulik-Sullivan et al. (2015) Nat Genet: LD Score regression (LDSC) distinguishing confounding/stratification from polygenicity in GWAS",
-      "validation": "Universally validated statistical genetics benchmark"
+      "validation": "Universally validated statistical genetics benchmark",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC4636487",
       "pmid": "26457759",
       "doi": "10.1038/nm.3967",
       "title": "The consensus molecular subtypes of colorectal cancer.",
-      "authors": "Guinney J, Dienstmann R, Wang X, de Reyni\u00e8s A, Schlicker A, Soneson C, Marisa L, Roepman P, Nyamundanda G, Angelino P, Bot BM, Morris JS, Simon IM, Gerster S, Fessler E, De Sousa E Melo F, Missiaglia E, Ramay H, Barras D, Homicsko K, Maru D, Manyam GC, Broom B, Boige V, Perez-Villamil B, Laderas T, Salazar R, Gray JW, Hanahan D, Tabernero J, Bernards R, Friend SH, Laurent-Puig P, Medema JP, Sadanandam A, Wessels L, Delorenzi M, Kopetz S, Vermeulen L, Tejpar S.",
+      "authors": "Guinney J, Dienstmann R, Wang X, de Reyniès A, Schlicker A, Soneson C, Marisa L, Roepman P, Nyamundanda G, Angelino P, Bot BM, Morris JS, Simon IM, Gerster S, Fessler E, De Sousa E Melo F, Missiaglia E, Ramay H, Barras D, Homicsko K, Maru D, Manyam GC, Broom B, Boige V, Perez-Villamil B, Laderas T, Salazar R, Gray JW, Hanahan D, Tabernero J, Bernards R, Friend SH, Laurent-Puig P, Medema JP, Sadanandam A, Wessels L, Delorenzi M, Kopetz S, Vermeulen L, Tejpar S.",
       "journal": "Nat Med",
       "year": 2015,
       "citedByCount": 4236,
@@ -1579,14 +1810,16 @@
       "cohort": "B",
       "domain": "Transcriptomics & CompBio",
       "validation_note": "Guinney et al. (2015) Nat Med: Consensus Molecular Subtypes (CMS1-4) of colorectal cancer across 18 datasets and 4,151 patients",
-      "validation": "Standard replicated cancer transcriptomic taxonomy"
+      "validation": "Standard replicated cancer transcriptomic taxonomy",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC4944528",
       "pmid": "27124452",
       "doi": "10.1126/science.aad0501",
       "title": "Dissecting the multicellular ecosystem of metastatic melanoma by single-cell RNA-seq.",
-      "authors": "Tirosh I, Izar B, Prakadan SM, Wadsworth MH, Treacy D, Trombetta JJ, Rotem A, Rodman C, Lian C, Murphy G, Fallahi-Sichani M, Dutton-Regester K, Lin JR, Cohen O, Shah P, Lu D, Genshaft AS, Hughes TK, Ziegler CG, Kazer SW, Gaillard A, Kolb KE, Villani AC, Johannessen CM, Andreev AY, Van Allen EM, Bertagnolli M, Sorger PK, Sullivan RJ, Flaherty KT, Frederick DT, Jan\u00e9-Valbuena J, Yoon CH, Rozenblatt-Rosen O, Shalek AK, Regev A, Garraway LA.",
+      "authors": "Tirosh I, Izar B, Prakadan SM, Wadsworth MH, Treacy D, Trombetta JJ, Rotem A, Rodman C, Lian C, Murphy G, Fallahi-Sichani M, Dutton-Regester K, Lin JR, Cohen O, Shah P, Lu D, Genshaft AS, Hughes TK, Ziegler CG, Kazer SW, Gaillard A, Kolb KE, Villani AC, Johannessen CM, Andreev AY, Van Allen EM, Bertagnolli M, Sorger PK, Sullivan RJ, Flaherty KT, Frederick DT, Jané-Valbuena J, Yoon CH, Rozenblatt-Rosen O, Shalek AK, Regev A, Garraway LA.",
       "journal": "Science",
       "year": 2016,
       "citedByCount": 4552,
@@ -1595,7 +1828,9 @@
       "cohort": "B",
       "domain": "Transcriptomics & CompBio",
       "validation_note": "Tirosh et al. (2016) Science: single-cell RNA-seq dissection of metastatic melanoma ecosystem across 19 patients with orthogonal validation",
-      "validation": "Foundational replicated cancer scRNA-seq study"
+      "validation": "Foundational replicated cancer scRNA-seq study",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC5878932",
@@ -1611,14 +1846,16 @@
       "cohort": "B",
       "domain": "Transcriptomics & CompBio",
       "validation_note": "Puram et al. (2017) Cell: single-cell transcriptomic analysis of primary and metastatic head and neck cancer ecosystems",
-      "validation": "Replicated across HNSCC cohorts"
+      "validation": "Replicated across HNSCC cohorts",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC4878611",
       "pmid": "27022035",
       "doi": "10.1261/rna.053959.115",
       "title": "How many biological replicates are needed in an RNA-seq experiment and which differential expression tool should you use?",
-      "authors": "Schurch NJ, Schofield P, Gierli\u0144ski M, Cole C, Sherstnev A, Singh V, Wrobel N, Gharbi K, Simpson GG, Owen-Hughes T, Blaxter M, Barton GJ.",
+      "authors": "Schurch NJ, Schofield P, Gierliński M, Cole C, Sherstnev A, Singh V, Wrobel N, Gharbi K, Simpson GG, Owen-Hughes T, Blaxter M, Barton GJ.",
       "journal": "RNA",
       "year": 2016,
       "citedByCount": 669,
@@ -1627,7 +1864,9 @@
       "cohort": "B",
       "domain": "Transcriptomics & CompBio",
       "validation_note": "Schurch et al. (2016) RNA: 48-biological-replicate empirical RNA-seq experiment benchmarking differential expression false positives and power",
-      "validation": "Gold-standard empirical RNA-seq benchmark"
+      "validation": "Gold-standard empirical RNA-seq benchmark",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC8479118",
@@ -1643,7 +1882,9 @@
       "cohort": "B",
       "domain": "Transcriptomics & CompBio",
       "validation_note": "Squair et al. (2021) Nat Commun: empirical and simulation benchmark exposing pseudoreplication false discoveries in single-cell differential expression",
-      "validation": "Definitive scRNA-seq statistical benchmark"
+      "validation": "Definitive scRNA-seq statistical benchmark",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC7854630",
@@ -1659,7 +1900,9 @@
       "cohort": "B",
       "domain": "Transcriptomics & CompBio",
       "validation_note": "Zimmerman et al. (2021) Nat Commun: empirical demonstration and mixed-model solution for pseudoreplication bias in single-cell studies",
-      "validation": "Co-published independent scRNA-seq statistical validation"
+      "validation": "Co-published independent scRNA-seq statistical validation",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC4431643",
@@ -1675,7 +1918,9 @@
       "cohort": "B",
       "domain": "Viral Evolution",
       "validation_note": "Gire et al. (2014) Science: genomic surveillance of 2014 Ebola virus origin and transmission in West Africa",
-      "validation": "Foundational viral genomic epidemiology study"
+      "validation": "Foundational viral genomic epidemiology study",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC4499780",
@@ -1691,14 +1936,16 @@
       "cohort": "B",
       "domain": "Viral Evolution",
       "validation_note": "Bedford et al. (2015) Nature: global circulation patterns of seasonal influenza viruses integrated with antigenic cartography",
-      "validation": "Replicated phylodynamic benchmark"
+      "validation": "Replicated phylodynamic benchmark",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC5536180",
       "pmid": "28538723",
       "doi": "10.1038/nature22400",
       "title": "Genomic epidemiology reveals multiple introductions of Zika virus into the United States.",
-      "authors": "Grubaugh ND, Ladner JT, Kraemer MUG, Dudas G, Tan AL, Gangavarapu K, Wiley MR, White S, Th\u00e9z\u00e9 J, Magnani DM, Prieto K, Reyes D, Bingham AM, Paul LM, Robles-Sikisaka R, Oliveira G, Pronty D, Barcellona CM, Metsky HC, Baniecki ML, Barnes KG, Chak B, Freije CA, Gladden-Young A, Gnirke A, Luo C, MacInnis B, Matranga CB, Park DJ, Qu J, Schaffner SF, Tomkins-Tinch C, West KL, Winnicki SM, Wohl S, Yozwiak NL, Quick J, Fauver JR, Khan K, Brent SE, Reiner RC, Lichtenberger PN, Ricciardi MJ, Bailey VK, Watkins DI, Cone MR, Kopp EW, Hogan KN, Cannons AC, Jean R, Monaghan AJ, Garry RF, Loman NJ, Faria NR, Porcelli MC, Vasquez C, Nagle ER, Cummings DAT, Stanek D, Rambaut A, Sanchez-Lockhart M, Sabeti PC, Gillis LD, Michael SF, Bedford T, Pybus OG, Isern S, Palacios G, Andersen KG.",
+      "authors": "Grubaugh ND, Ladner JT, Kraemer MUG, Dudas G, Tan AL, Gangavarapu K, Wiley MR, White S, Thézé J, Magnani DM, Prieto K, Reyes D, Bingham AM, Paul LM, Robles-Sikisaka R, Oliveira G, Pronty D, Barcellona CM, Metsky HC, Baniecki ML, Barnes KG, Chak B, Freije CA, Gladden-Young A, Gnirke A, Luo C, MacInnis B, Matranga CB, Park DJ, Qu J, Schaffner SF, Tomkins-Tinch C, West KL, Winnicki SM, Wohl S, Yozwiak NL, Quick J, Fauver JR, Khan K, Brent SE, Reiner RC, Lichtenberger PN, Ricciardi MJ, Bailey VK, Watkins DI, Cone MR, Kopp EW, Hogan KN, Cannons AC, Jean R, Monaghan AJ, Garry RF, Loman NJ, Faria NR, Porcelli MC, Vasquez C, Nagle ER, Cummings DAT, Stanek D, Rambaut A, Sanchez-Lockhart M, Sabeti PC, Gillis LD, Michael SF, Bedford T, Pybus OG, Isern S, Palacios G, Andersen KG.",
       "journal": "Nature",
       "year": 2017,
       "citedByCount": 275,
@@ -1707,7 +1954,9 @@
       "cohort": "B",
       "domain": "Viral Evolution",
       "validation_note": "Grubaugh et al. (2017) Nature: genomic epidemiology of multiple Zika virus introductions into Florida",
-      "validation": "Validated outbreak genomic epidemiology study"
+      "validation": "Validated outbreak genomic epidemiology study",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC4869911",
@@ -1723,7 +1972,9 @@
       "cohort": "B",
       "domain": "Molecular Evolution",
       "validation_note": "Enard et al. (2016) eLife: empirical demonstration that viruses are a dominant driver of protein adaptation in mammals controlling for genomic confounders",
-      "validation": "Replicated evolutionary genomics study"
+      "validation": "Replicated evolutionary genomics study",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     },
     {
       "pmcid": "PMC3106319",
@@ -1739,7 +1990,9 @@
       "cohort": "B",
       "domain": "Molecular Evolution",
       "validation_note": "Markova-Raina & Petrov (2011) Genome Res: empirical benchmark demonstrating high sensitivity to aligner errors and false positives in branch-site positive selection",
-      "validation": "Definitive molecular evolution QC benchmark"
+      "validation": "Definitive molecular evolution QC benchmark",
+      "selection_method": "llm_agent_nominated_v1",
+      "audit_status": "sound_control"
     }
   ],
   "cohort_c": [
@@ -1752,11 +2005,13 @@
       "pmid": "39003741",
       "doi": "10.1016/j.celrep.2024.114479",
       "title": "Multiple transatlantic incursions of highly pathogenic avian influenza clade 2.3.4.4b A(H5N5) virus into North America and spillover to mammals.",
-      "authors": "Erdelyan CNG, Kandeil A, Signore AV, Jones MEB, Vogel P, Andreev K, B\u00f8e CA, Gjerset B, Alkie TN, Yason C, Hisanaga T, Sullivan D, Lung O, Bourque L, Ayilara I, Pama L, Jeevan T, Franks J, Jones JC, Seiler JP, Miller L, Mubareka S, Webby RJ, Berhane Y.",
+      "authors": "Erdelyan CNG, Kandeil A, Signore AV, Jones MEB, Vogel P, Andreev K, Bøe CA, Gjerset B, Alkie TN, Yason C, Hisanaga T, Sullivan D, Lung O, Bourque L, Ayilara I, Pama L, Jeevan T, Franks J, Jones JC, Seiler JP, Miller L, Mubareka S, Webby RJ, Berhane Y.",
       "journal": "Cell Rep",
       "year": 2024,
       "citedByCount": 40,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C02",
@@ -1771,7 +2026,9 @@
       "journal": "Nat Microbiol",
       "year": 2025,
       "citedByCount": 49,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C03",
@@ -1782,11 +2039,13 @@
       "pmid": "33686914",
       "doi": "10.1080/22221751.2021.1899057",
       "title": "Viral evolution sustains a dengue outbreak of enhanced severity.",
-      "authors": "Inizan C, Minier M, Prot M, O'Connor O, Forfait C, Laumond S, Marois I, Biron A, Gourinat AC, Goujart MA, Descloux E, Sakuntabhai A, Tarantola A, Simon-Lori\u00e8re E, Dupont-Rouzeyrol M.",
+      "authors": "Inizan C, Minier M, Prot M, O'Connor O, Forfait C, Laumond S, Marois I, Biron A, Gourinat AC, Goujart MA, Descloux E, Sakuntabhai A, Tarantola A, Simon-Lorière E, Dupont-Rouzeyrol M.",
       "journal": "Emerg Microbes Infect",
       "year": 2021,
       "citedByCount": 15,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C04",
@@ -1801,7 +2060,9 @@
       "journal": "Emerg Infect Dis",
       "year": 2025,
       "citedByCount": 14,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C05",
@@ -1816,7 +2077,9 @@
       "journal": "Viruses",
       "year": 2024,
       "citedByCount": 0,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C06",
@@ -1831,7 +2094,9 @@
       "journal": "Elife",
       "year": 2020,
       "citedByCount": 42,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C07",
@@ -1846,7 +2111,9 @@
       "journal": "Virus Evol",
       "year": 2022,
       "citedByCount": 68,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C08",
@@ -1857,11 +2124,13 @@
       "pmid": "38452217",
       "doi": "10.1093/nar/gkae168",
       "title": "Blastocrithidia nonstop mitochondrial genome and its expression are remarkably insulated from nuclear codon reassignment.",
-      "authors": "Afonin DA, Gerasimov ES, \u0160kodov\u00e1-Sver\u00e1kov\u00e1 I, Z\u00e1honov\u00e1 K, Gahura O, Albanaz ATS, My\u0161kov\u00e1 E, Bykova A, Paris Z, Luke\u0161 J, Opperdoes FR, Horv\u00e1th A, Zimmer SL, Yurchenko V.",
+      "authors": "Afonin DA, Gerasimov ES, Škodová-Sveráková I, Záhonová K, Gahura O, Albanaz ATS, Myšková E, Bykova A, Paris Z, Lukeš J, Opperdoes FR, Horváth A, Zimmer SL, Yurchenko V.",
       "journal": "Nucleic Acids Res",
       "year": 2024,
       "citedByCount": 11,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C09",
@@ -1876,7 +2145,9 @@
       "journal": "Genes (Basel)",
       "year": 2024,
       "citedByCount": 6,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C10",
@@ -1891,7 +2162,9 @@
       "journal": "Front Bioinform",
       "year": 2024,
       "citedByCount": 0,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C11",
@@ -1906,7 +2179,9 @@
       "journal": "Front Microbiol",
       "year": 2024,
       "citedByCount": 47,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C12",
@@ -1921,7 +2196,9 @@
       "journal": "Microorganisms",
       "year": 2019,
       "citedByCount": 36,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C13",
@@ -1936,7 +2213,9 @@
       "journal": "Infect Drug Resist",
       "year": 2022,
       "citedByCount": 9,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C14",
@@ -1951,7 +2230,9 @@
       "journal": "Front Cell Infect Microbiol",
       "year": 2022,
       "citedByCount": 21,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C15",
@@ -1961,12 +2242,14 @@
       "pmcid": "PMC12354945",
       "pmid": "40742099",
       "doi": "10.1158/2767-9764.crc-25-0022",
-      "title": "Gut Microbiome Profiling in E\u03bc-TCL1 Mice Reveals Intestinal Changes and a Dysbiotic Signature Specific to Chronic Lymphocytic Leukemia.",
+      "title": "Gut Microbiome Profiling in Eμ-TCL1 Mice Reveals Intestinal Changes and a Dysbiotic Signature Specific to Chronic Lymphocytic Leukemia.",
       "authors": "Skupa SA, Cooper KM, Smith AL, Drengler EM, Eiken AP, Schmitz E, Waldron GM, Mathew G, Primeaux M, Dhawan P, Talmon GA, D'Angelo CR, El-Gamal D.",
       "journal": "Cancer Res Commun",
       "year": 2025,
       "citedByCount": 3,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C16",
@@ -1981,7 +2264,9 @@
       "journal": "N Engl J Med",
       "year": 2025,
       "citedByCount": 66,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C17",
@@ -1996,7 +2281,9 @@
       "journal": "Nat Commun",
       "year": 2025,
       "citedByCount": 26,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C18",
@@ -2011,7 +2298,9 @@
       "journal": "Plant Genome",
       "year": 2025,
       "citedByCount": 6,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C19",
@@ -2026,7 +2315,9 @@
       "journal": "Front Plant Sci",
       "year": 2024,
       "citedByCount": 7,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C20",
@@ -2041,7 +2332,9 @@
       "journal": "Int J Chron Obstruct Pulmon Dis",
       "year": 2025,
       "citedByCount": 1,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C21",
@@ -2056,7 +2349,9 @@
       "journal": "J Transl Med",
       "year": 2024,
       "citedByCount": 39,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C22",
@@ -2071,7 +2366,9 @@
       "journal": "Adv Sci (Weinh)",
       "year": 2025,
       "citedByCount": 5,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C23",
@@ -2086,7 +2383,9 @@
       "journal": "Bioinform Adv",
       "year": 2023,
       "citedByCount": 7,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C24",
@@ -2101,7 +2400,9 @@
       "journal": "Front Cell Dev Biol",
       "year": 2025,
       "citedByCount": 1,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C25",
@@ -2116,7 +2417,9 @@
       "journal": "Front Cell Dev Biol",
       "year": 2025,
       "citedByCount": 2,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C26",
@@ -2131,7 +2434,9 @@
       "journal": "Proc Natl Acad Sci U S A",
       "year": 2020,
       "citedByCount": 175,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C27",
@@ -2146,7 +2451,9 @@
       "journal": "Nat Commun",
       "year": 2021,
       "citedByCount": 106,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C28",
@@ -2161,7 +2468,9 @@
       "journal": "BMJ Open",
       "year": 2020,
       "citedByCount": 32,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C29",
@@ -2176,7 +2485,9 @@
       "journal": "JAMA Netw Open",
       "year": 2021,
       "citedByCount": 28,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C30",
@@ -2187,11 +2498,13 @@
       "pmid": "33229462",
       "doi": "10.1126/scitranslmed.abe2555",
       "title": "Genomic epidemiology of superspreading events in Austria reveals mutational dynamics and transmission properties of SARS-CoV-2.",
-      "authors": "Popa A, Genger JW, Nicholson MD, Penz T, Schmid D, Aberle SW, Agerer B, Lercher A, Endler L, Cola\u00e7o H, Smyth M, Schuster M, Grau ML, Mart\u00ednez-Jim\u00e9nez F, Pich O, Borena W, Pawelka E, Keszei Z, Senekowitsch M, Laine J, Aberle JH, Redlberger-Fritz M, Karolyi M, Zoufaly A, Maritschnik S, Borkovec M, Hufnagl P, Nairz M, Weiss G, Wolfinger MT, von Laer D, Superti-Furga G, Lopez-Bigas N, Puchhammer-St\u00f6ckl E, Allerberger F, Michor F, Bock C, Bergthaler A.",
+      "authors": "Popa A, Genger JW, Nicholson MD, Penz T, Schmid D, Aberle SW, Agerer B, Lercher A, Endler L, Colaço H, Smyth M, Schuster M, Grau ML, Martínez-Jiménez F, Pich O, Borena W, Pawelka E, Keszei Z, Senekowitsch M, Laine J, Aberle JH, Redlberger-Fritz M, Karolyi M, Zoufaly A, Maritschnik S, Borkovec M, Hufnagl P, Nairz M, Weiss G, Wolfinger MT, von Laer D, Superti-Furga G, Lopez-Bigas N, Puchhammer-Stöckl E, Allerberger F, Michor F, Bock C, Bergthaler A.",
       "journal": "Sci Transl Med",
       "year": 2020,
       "citedByCount": 213,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C31",
@@ -2206,7 +2519,9 @@
       "journal": "Sci Rep",
       "year": 2023,
       "citedByCount": 5,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C32",
@@ -2221,7 +2536,9 @@
       "journal": "Virus Evol",
       "year": 2020,
       "citedByCount": 7,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C33",
@@ -2232,11 +2549,13 @@
       "pmid": "31718580",
       "doi": "10.1186/s12879-019-4566-2",
       "title": "Genomic epidemiology supports multiple introductions and cryptic transmission of Zika virus in Colombia.",
-      "authors": "Black A, Moncla LH, Laiton-Donato K, Potter B, Pardo L, Rico A, Tovar C, Rojas DP, Longini IM, Halloran ME, Pel\u00e1ez-Carvajal D, Ram\u00edrez JD, Mercado-Reyes M, Bedford T.",
+      "authors": "Black A, Moncla LH, Laiton-Donato K, Potter B, Pardo L, Rico A, Tovar C, Rojas DP, Longini IM, Halloran ME, Peláez-Carvajal D, Ramírez JD, Mercado-Reyes M, Bedford T.",
       "journal": "BMC Infect Dis",
       "year": 2019,
       "citedByCount": 15,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C34",
@@ -2251,7 +2570,9 @@
       "journal": "Viruses",
       "year": 2022,
       "citedByCount": 18,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C35",
@@ -2261,12 +2582,14 @@
       "pmcid": "PMC10617345",
       "pmid": "37877537",
       "doi": "10.3201/eid2911.230362",
-      "title": "Micro\u2012Global Positioning Systems for Identifying Nightly Opportunities for Marburg Virus Spillover to Humans by Egyptian Rousette Bats.",
+      "title": "Micro‒Global Positioning Systems for Identifying Nightly Opportunities for Marburg Virus Spillover to Humans by Egyptian Rousette Bats.",
       "authors": "Amman BR, Schuh AJ, Akurut G, Kamugisha K, Namanya D, Sealy TK, Graziano JC, Enyel E, Wright EA, Balinandi S, Lutwama JJ, Kading RC, Atimnedi P, Towner JS.",
       "journal": "Emerg Infect Dis",
       "year": 2023,
       "citedByCount": 13,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C36",
@@ -2281,7 +2604,9 @@
       "journal": "Geohealth",
       "year": 2025,
       "citedByCount": 0,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C37",
@@ -2296,7 +2621,9 @@
       "journal": "J Glob Infect Dis",
       "year": 2021,
       "citedByCount": 2,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C38",
@@ -2311,7 +2638,9 @@
       "journal": "New Microbes New Infect",
       "year": 2024,
       "citedByCount": 2,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C39",
@@ -2326,7 +2655,9 @@
       "journal": "BMC Public Health",
       "year": 2025,
       "citedByCount": 2,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C40",
@@ -2341,7 +2672,9 @@
       "journal": "mSphere",
       "year": 2023,
       "citedByCount": 2,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C41",
@@ -2356,7 +2689,9 @@
       "journal": "PLoS Pathog",
       "year": 2023,
       "citedByCount": 35,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C42",
@@ -2371,7 +2706,9 @@
       "journal": "Nat Commun",
       "year": 2022,
       "citedByCount": 43,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C43",
@@ -2386,7 +2723,9 @@
       "journal": "Cell Host Microbe",
       "year": 2023,
       "citedByCount": 69,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C44",
@@ -2401,7 +2740,9 @@
       "journal": "Plant Biotechnol J",
       "year": 2023,
       "citedByCount": 27,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C45",
@@ -2416,7 +2757,9 @@
       "journal": "BMC Genomics",
       "year": 2024,
       "citedByCount": 29,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C46",
@@ -2427,11 +2770,13 @@
       "pmid": "39800686",
       "doi": "10.1186/s12915-024-02091-w",
       "title": "Adaptive evolution of stress response genes in parasites aligns with host niche diversity.",
-      "authors": "Cruz-Laufer AJ, Vanhove MPM, Bachmann L, Barson M, Bassirou H, Bitja Nyom AR, Geraerts M, Hahn C, Huyse T, Kasembele GK, Njom S, Resl P, Smeets K, Kmentov\u00e1 N.",
+      "authors": "Cruz-Laufer AJ, Vanhove MPM, Bachmann L, Barson M, Bassirou H, Bitja Nyom AR, Geraerts M, Hahn C, Huyse T, Kasembele GK, Njom S, Resl P, Smeets K, Kmentová N.",
       "journal": "BMC Biol",
       "year": 2025,
       "citedByCount": 6,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C47",
@@ -2442,11 +2787,13 @@
       "pmid": "39834162",
       "doi": "10.1093/molbev/msaf016",
       "title": "Positive Selection on Mammalian Immune Genes-Effects of Gene Function and Selective Constraint.",
-      "authors": "Nandakumar M, Lundberg M, Carlsson F, R\u00e5berg L.",
+      "authors": "Nandakumar M, Lundberg M, Carlsson F, Råberg L.",
       "journal": "Mol Biol Evol",
       "year": 2025,
       "citedByCount": 9,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C48",
@@ -2461,7 +2808,9 @@
       "journal": "Gigascience",
       "year": 2025,
       "citedByCount": 6,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C49",
@@ -2476,7 +2825,9 @@
       "journal": "BMC Plant Biol",
       "year": 2024,
       "citedByCount": 5,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C50",
@@ -2491,7 +2842,9 @@
       "journal": "iScience",
       "year": 2023,
       "citedByCount": 19,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C51",
@@ -2506,7 +2859,9 @@
       "journal": "Proc Natl Acad Sci U S A",
       "year": 2025,
       "citedByCount": 4,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C52",
@@ -2521,7 +2876,9 @@
       "journal": "Microorganisms",
       "year": 2025,
       "citedByCount": 0,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C53",
@@ -2532,11 +2889,13 @@
       "pmid": "39161601",
       "doi": "10.3389/fmicb.2024.1412318",
       "title": "Impact of the chemical modification of tRNAs anticodon loop on the variability and evolution of codon usage in proteobacteria.",
-      "authors": "Delgado S, Armijo \u00c1, Bravo V, Orellana O, Salazar JC, Katz A.",
+      "authors": "Delgado S, Armijo Á, Bravo V, Orellana O, Salazar JC, Katz A.",
       "journal": "Front Microbiol",
       "year": 2024,
       "citedByCount": 2,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C54",
@@ -2551,7 +2910,9 @@
       "journal": "Animals (Basel)",
       "year": 2025,
       "citedByCount": 1,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C55",
@@ -2566,7 +2927,9 @@
       "journal": "Genes (Basel)",
       "year": 2025,
       "citedByCount": 0,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C56",
@@ -2581,7 +2944,9 @@
       "journal": "Gut Microbes",
       "year": 2024,
       "citedByCount": 27,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C57",
@@ -2596,7 +2961,9 @@
       "journal": "Microbiome",
       "year": 2024,
       "citedByCount": 69,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C58",
@@ -2607,11 +2974,13 @@
       "pmid": "39085233",
       "doi": "10.1038/s41522-024-00538-0",
       "title": "Gut microbiota dysbiosis is associated with altered tryptophan metabolism and dysregulated inflammatory response in COVID-19.",
-      "authors": "Essex M, Millet Pascual-Leone B, L\u00f6ber U, Kuhring M, Zhang B, Br\u00fcning U, Fritsche-Guenther R, Krzanowski M, Fiocca Vernengo F, Brumhard S, R\u00f6wekamp I, Anna Bielecka A, Lesker TR, Wyler E, Landthaler M, Mantei A, Meisel C, Caesar S, Thibeault C, Corman VM, Marko L, Suttorp N, Strowig T, Kurth F, Sander LE, Li Y, Kirwan JA, Forslund SK, Opitz B.",
+      "authors": "Essex M, Millet Pascual-Leone B, Löber U, Kuhring M, Zhang B, Brüning U, Fritsche-Guenther R, Krzanowski M, Fiocca Vernengo F, Brumhard S, Röwekamp I, Anna Bielecka A, Lesker TR, Wyler E, Landthaler M, Mantei A, Meisel C, Caesar S, Thibeault C, Corman VM, Marko L, Suttorp N, Strowig T, Kurth F, Sander LE, Li Y, Kirwan JA, Forslund SK, Opitz B.",
       "journal": "NPJ Biofilms Microbiomes",
       "year": 2024,
       "citedByCount": 32,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C59",
@@ -2626,7 +2995,9 @@
       "journal": "Transl Psychiatry",
       "year": 2024,
       "citedByCount": 61,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C60",
@@ -2641,7 +3012,9 @@
       "journal": "Curr Microbiol",
       "year": 2023,
       "citedByCount": 25,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C61",
@@ -2656,7 +3029,9 @@
       "journal": "Respir Res",
       "year": 2024,
       "citedByCount": 7,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C62",
@@ -2667,11 +3042,13 @@
       "pmid": "39846546",
       "doi": "10.3390/jox15010014",
       "title": "Impact of Ex Vivo Bisphenol A Exposure on Gut Microbiota Dysbiosis and Its Association with Childhood Obesity.",
-      "authors": "Luque G, Ortiz P, Torres-S\u00e1nchez A, Ruiz-Rodr\u00edguez A, L\u00f3pez-Moreno A, Aguilera M.",
+      "authors": "Luque G, Ortiz P, Torres-Sánchez A, Ruiz-Rodríguez A, López-Moreno A, Aguilera M.",
       "journal": "J Xenobiot",
       "year": 2025,
       "citedByCount": 5,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C63",
@@ -2686,7 +3063,9 @@
       "journal": "Gut Microbes",
       "year": 2025,
       "citedByCount": 10,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C64",
@@ -2701,7 +3080,9 @@
       "journal": "Microbiol Spectr",
       "year": 2024,
       "citedByCount": 11,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C65",
@@ -2716,7 +3097,9 @@
       "journal": "Sci Rep",
       "year": 2025,
       "citedByCount": 5,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C66",
@@ -2731,7 +3114,9 @@
       "journal": "Bioinformation",
       "year": 2025,
       "citedByCount": 0,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C67",
@@ -2746,7 +3131,9 @@
       "journal": "Comput Struct Biotechnol J",
       "year": 2025,
       "citedByCount": 2,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C68",
@@ -2761,7 +3148,9 @@
       "journal": "BMC Vet Res",
       "year": 2025,
       "citedByCount": 0,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C69",
@@ -2776,7 +3165,9 @@
       "journal": "Front Microbiol",
       "year": 2025,
       "citedByCount": 4,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C70",
@@ -2791,7 +3182,9 @@
       "journal": "Biology (Basel)",
       "year": 2025,
       "citedByCount": 0,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C71",
@@ -2806,7 +3199,9 @@
       "journal": "Eur Heart J",
       "year": 2024,
       "citedByCount": 71,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C72",
@@ -2821,7 +3216,9 @@
       "journal": "Commun Biol",
       "year": 2024,
       "citedByCount": 35,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C73",
@@ -2832,11 +3229,13 @@
       "pmid": "39218908",
       "doi": "10.1186/s40246-024-00664-y",
       "title": "Polygenic risk score portability for common diseases across genetically diverse populations.",
-      "authors": "Moreno-Grau S, Vernekar M, Lopez-Pineda A, Mas-Montserrat D, Barrab\u00e9s M, Quinto-Cort\u00e9s CD, Moatamed B, Lee MTM, Yu Z, Numakura K, Matsuda Y, Wall JD, Ioannidis AG, Katsanis N, Takano T, Bustamante CD.",
+      "authors": "Moreno-Grau S, Vernekar M, Lopez-Pineda A, Mas-Montserrat D, Barrabés M, Quinto-Cortés CD, Moatamed B, Lee MTM, Yu Z, Numakura K, Matsuda Y, Wall JD, Ioannidis AG, Katsanis N, Takano T, Bustamante CD.",
       "journal": "Hum Genomics",
       "year": 2024,
       "citedByCount": 36,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C74",
@@ -2851,7 +3250,9 @@
       "journal": "PLoS One",
       "year": 2024,
       "citedByCount": 167,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C75",
@@ -2866,7 +3267,9 @@
       "journal": "J Cell Mol Med",
       "year": 2024,
       "citedByCount": 7,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C76",
@@ -2881,7 +3284,9 @@
       "journal": "BMC Plant Biol",
       "year": 2025,
       "citedByCount": 11,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C77",
@@ -2896,7 +3301,9 @@
       "journal": "Animals (Basel)",
       "year": 2025,
       "citedByCount": 6,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C78",
@@ -2911,7 +3318,9 @@
       "journal": "Genet Sel Evol",
       "year": 2025,
       "citedByCount": 5,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C79",
@@ -2926,7 +3335,9 @@
       "journal": "Commun Biol",
       "year": 2025,
       "citedByCount": 7,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C80",
@@ -2941,7 +3352,9 @@
       "journal": "Sci Rep",
       "year": 2024,
       "citedByCount": 1,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C81",
@@ -2956,7 +3369,9 @@
       "journal": "Cardiovasc Diabetol",
       "year": 2025,
       "citedByCount": 1,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C82",
@@ -2971,7 +3386,9 @@
       "journal": "Front Plant Sci",
       "year": 2024,
       "citedByCount": 4,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C83",
@@ -2986,7 +3403,9 @@
       "journal": "Front Med (Lausanne)",
       "year": 2024,
       "citedByCount": 4,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C84",
@@ -3001,7 +3420,9 @@
       "journal": "Asian Pac J Cancer Prev",
       "year": 2025,
       "citedByCount": 0,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C85",
@@ -3016,7 +3437,9 @@
       "journal": "BMC Public Health",
       "year": 2025,
       "citedByCount": 0,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C86",
@@ -3031,7 +3454,9 @@
       "journal": "J Cell Mol Med",
       "year": 2024,
       "citedByCount": 36,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C87",
@@ -3046,7 +3471,9 @@
       "journal": "Brief Bioinform",
       "year": 2024,
       "citedByCount": 27,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C88",
@@ -3061,7 +3488,9 @@
       "journal": "Nat Commun",
       "year": 2025,
       "citedByCount": 36,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C89",
@@ -3076,7 +3505,9 @@
       "journal": "Cardiovasc Diabetol",
       "year": 2025,
       "citedByCount": 9,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C90",
@@ -3091,7 +3522,9 @@
       "journal": "Genome Biol",
       "year": 2025,
       "citedByCount": 17,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C91",
@@ -3106,7 +3539,9 @@
       "journal": "Int J Mol Sci",
       "year": 2025,
       "citedByCount": 5,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C92",
@@ -3121,7 +3556,9 @@
       "journal": "Front Immunol",
       "year": 2025,
       "citedByCount": 8,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C93",
@@ -3136,7 +3573,9 @@
       "journal": "Front Immunol",
       "year": 2024,
       "citedByCount": 8,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C94",
@@ -3151,7 +3590,9 @@
       "journal": "Front Immunol",
       "year": 2025,
       "citedByCount": 4,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C95",
@@ -3166,7 +3607,9 @@
       "journal": "Biomol Biomed",
       "year": 2025,
       "citedByCount": 1,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C96",
@@ -3181,7 +3624,9 @@
       "journal": "Biology (Basel)",
       "year": 2025,
       "citedByCount": 0,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C97",
@@ -3196,7 +3641,9 @@
       "journal": "Front Immunol",
       "year": 2025,
       "citedByCount": 1,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C98",
@@ -3211,7 +3658,9 @@
       "journal": "Cancer Immunol Immunother",
       "year": 2024,
       "citedByCount": 2,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C99",
@@ -3226,7 +3675,9 @@
       "journal": "Sci Rep",
       "year": 2025,
       "citedByCount": 2,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     },
     {
       "cohort_id": "C100",
@@ -3241,7 +3692,9 @@
       "journal": "Commun Biol",
       "year": 2025,
       "citedByCount": 2,
-      "isOpenAccess": "Y"
+      "isOpenAccess": "Y",
+      "selection_method": "programmatic_epmc_stratified",
+      "audit_status": "random_everyday"
     }
   ]
 }

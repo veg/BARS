@@ -212,6 +212,7 @@ def main():
         ("Strict GIANT-Consortium Exclusion (Excl A11, A23, A24; N_A=47)", [x for x in a_all_ids if x not in {"A11", "A23", "A24"}], b_all_ids, c_all_ids),
         ("Pilot-5 Upstream/Congruence Exclusion (Excl A07,A11,A19,A24,A25; N_A=45)", [x for x in a_all_ids if x not in {"A07", "A11", "A19", "A24", "A25"}], b_all_ids, c_all_ids),
         ("Broad-6 Upstream/Congruence Exclusion (Excl A07,A11,A19,A23,A24,A25; N_A=44)", [x for x in a_all_ids if x not in {"A07", "A11", "A19", "A23", "A24", "A25"}], b_all_ids, c_all_ids),
+        ("Audited Internal-Flaw Primary Studies (Excl 7 Upstream + 3 Agent Mis-Pulls; N_A=40)", [x for x in a_all_ids if x not in {"A07", "A11", "A19", "A23", "A24", "A25", "A30", "A35", "A36", "A42"}], b_all_ids, c_all_ids),
         ("Excl 5 Peer-Review-Sweep Retractions (Excl A44-A47, A50; N_A=45)", [x for x in a_all_ids if x not in {"A44", "A45", "A46", "A47", "A50"}], b_all_ids, c_all_ids),
     ]
 

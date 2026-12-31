@@ -1,6 +1,8 @@
-# Anonymous Manuscript ID: TIME_ANON_0814
+# PMC7648763 ([YEAR])
+**Title:** Alternative splicing landscape of the neural transcriptome in a cytoplasmic-predominant Pten expression murine model of autism-like Behavior.
+**Authors:** Thacker S, Sefyi M, Eng C.
+**Journal:** Transl Psychiatry ([YEAR]) | **PMID:** 33159038
 
-*(All identifying metadata, author names, journal titles, DOIs, and publication/citation calendar years have been scrubbed for temporally blinded review.)*
 
 ## Abstract
 
@@ -33,7 +35,7 @@ The cortical transcriptome of 6-week-old Pten m3m4 mice ( GSE59318 ) shares sign
 
 ## Analysis of alternative splicing patterns from RNA-sequencing data
 
-We took two approaches to analyze AS in the Pten m3m4 mouse brain. The first relied on our previously published Cuffdiff pipeline that returned a differential transcript expression analysis that was unpublished in our study of the Pten m3m4 neural transcriptome, including both the 2-week (P14) and 6-week (P40) time points 14 . However, to obtain exon-level resolution, we performed Multivariate Analysis of Transcript Splicing for replicates (rMATS version 4.0.2) to robustly and flexibly detect differential alternative splicing events (ASEs). We applied rMATS 4.0.2 on bam files from all genotypes of Pten m3m4 neural transcriptome and then subsequently filtered the output by significance ( p ), false discovery rate (FDR), and change in PSI (delta PSI or ΔΨ) values for various subsequent analyses. All ΔΨ values for ASEs from pairwise comparisons are reported with the second listed genotype as the PSI value subtracted from the PSI value of the first listed PSI value (e.g., MUT vs. WT → MUT – WT = ΔΨ). All of our scripts are located on our GitHub page ( [GITHUB_REPO_REDACTED] ).
+We took two approaches to analyze AS in the Pten m3m4 mouse brain. The first relied on our previously published Cuffdiff pipeline that returned a differential transcript expression analysis that was unpublished in our study of the Pten m3m4 neural transcriptome, including both the 2-week (P14) and 6-week (P40) time points 14 . However, to obtain exon-level resolution, we performed Multivariate Analysis of Transcript Splicing for replicates (rMATS version 4.0.2) to robustly and flexibly detect differential alternative splicing events (ASEs). We applied rMATS 4.0.2 on bam files from all genotypes of Pten m3m4 neural transcriptome and then subsequently filtered the output by significance ( p ), false discovery rate (FDR), and change in PSI (delta PSI or ΔΨ) values for various subsequent analyses. All ΔΨ values for ASEs from pairwise comparisons are reported with the second listed genotype as the PSI value subtracted from the PSI value of the first listed PSI value (e.g., MUT vs. WT → MUT – WT = ΔΨ). All of our scripts are located on our GitHub page ( [CODE_REPO_REDACTED] ).
 
 
 ## Gene enrichment and pathway analysis
@@ -131,5 +133,31 @@ Another change in the transcriptional landscape with a clear molecular correlate
 Together, these data illustrate the importance of Pten to the landscape of AS in the brain and to the regulation of AS, presumptively leading to ASD (Supplementary Fig. 3 ). Pten disruption that affects both nuclear localization and protein stability is able to induce changes in AS that affect a couple hundred genes, genes that are important to PTEN and neuron biology. Moreover, there is an important shift toward RI in the mutant brain, especially earlier in development, that likely affects the expression of the genes exhibiting RI. The fact this shift is more prominent early on suggests it may exert more developmental influence over the model’s phenotypes. The multitude of levels at which Pten engages with players important to the regulation of AS suggests a complex and subtle yet critical role for Pten. Use of a single model and single organism provides limited insight into how Pten dysfunction specifically influences ASEs and how these changes in the landscape of AS affect ASD phenotypes, but this study demonstrates a clear regulatory role for Pten in AS mechanisms in the brain and suggests that the changes in the AS landscape are relevant to PTEN-ASD phenotypes.
 
 
+## Supplementary information
+
+Supplementary Information
+
+We thank Dr Ritika Jaini, Dr Hyunpil Lee, and Nicholas Sarn for helpful discussions. We deeply appreciated Qi Yu’s technical assistance with mouse husbandry. This study was supported, in part, by the Ambrose Monell Foundation. CE is the Sondra J. and Stephen R. Hardis endowed Chair of Cancer Genomic Medicine at the Cleveland Clinic, and is an ACS Clinical Research Professor.
+
+
+## Conflict of interest
+
+The authors declare that they have no conflict of interest. All faculty of the Cleveland Clinic including CE declare industry relationships in the public domain: https://my.clevelandclinic.org/staff/6757-charis-eng#industry-content
+
+
+## Footnotes
+
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+
+
+## Supplementary information
+
+Supplementary Information accompanies this paper at (10.1038/s41398-020-01068-x).
+
+
 ## Associated Data
 
+
+## Supplementary Materials
+
+Supplementary Information

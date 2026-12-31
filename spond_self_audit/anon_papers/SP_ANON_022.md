@@ -4,26 +4,8 @@
 
 ## Abstract & Main Text
 
-## Joel O Wertheim
 
-
-## Daniel K W Chu
-
-
-## Joseph S M Peiris
-
-
-## Sergei L [AUTHOR]
-
-
-## Leo L M Poon
-
-Address correspondence to Joel O. Wertheim, [EMAIL_REDACTED] , or Leo L. M. Poon, [EMAIL_REDACTED] .
-
-Corresponding author.
-
-Received 2012 Nov 27; Accepted 2013 Apr 8.
-
+[FRONT_MATTER_AUTHORS_AFFILIATIONS_REDACTED]
 
 ## Abstract
 
@@ -32,7 +14,7 @@ Coronaviruses are found in a diverse array of bat and bird species, which are be
 
 ## INTRODUCTION
 
-Coronaviruses (family Coronaviridae , subfamily Coronavirinae ) are important pathogens of birds and mammals. Coronaviruses are positive-sense RNA viruses and are currently classified into four genera: Alphacoronavirus , Betacoronavirus , Gammacoronavirus , and Deltacoronavirus ( 1 ). Alphacoronaviruses and betacoronaviruses are found exclusively in mammals, whereas gammacoronaviruses and deltacoronaviruses primarily infect birds. The identification of severe acute respiratory syndrome (SARS) coronavirus in 2003 ( 2 ) prompted an intensive search for novel coronaviruses, resulting in the detection of a number of novel coronaviruses in humans, domesticated animals, and wildlife ( 3 – 7 ). Interestingly, surveillance of coronaviruses in wild animals has led to the discovery of the greatest diversity of coronaviruses in bat and avian species, which suggests that these animals are the natural reservoirs of the viruses ( 8 – 10 ). Indeed, phylogenetic studies of bat and avian coronaviruses suggest an ancient relationship with possible codivergence and coevolution with their hosts. Conversely, many coronaviruses found in bats and other mammals diverged near the tips of coronavirus phylogeny, suggesting that these viruses were the result of recent cross-species transmission events ( 9 , 11 ).
+Coronaviruses (family Coronaviridae , subfamily Coronavirinae ) are important pathogens of birds and mammals. Coronaviruses are positive-sense RNA viruses and are currently classified into four genera: Alphacoronavirus , Betacoronavirus , Gammacoronavirus , and Deltacoronavirus ( 1 ). Alphacoronaviruses and betacoronaviruses are found exclusively in mammals, whereas gammacoronaviruses and deltacoronaviruses primarily infect birds. The identification of severe acute respiratory syndrome (SARS) coronavirus in [YEAR] ( 2 ) prompted an intensive search for novel coronaviruses, resulting in the detection of a number of novel coronaviruses in humans, domesticated animals, and wildlife ( 3 – 7 ). Interestingly, surveillance of coronaviruses in wild animals has led to the discovery of the greatest diversity of coronaviruses in bat and avian species, which suggests that these animals are the natural reservoirs of the viruses ( 8 – 10 ). Indeed, phylogenetic studies of bat and avian coronaviruses suggest an ancient relationship with possible codivergence and coevolution with their hosts. Conversely, many coronaviruses found in bats and other mammals diverged near the tips of coronavirus phylogeny, suggesting that these viruses were the result of recent cross-species transmission events ( 9 , 11 ).
 
 Molecular clock analysis based on the RNA-dependent RNA polymerase (RdRp) genomic region suggests a time of most recent common ancestor (tMRCA) for the four coronavirus genera of around 10,100 years ago, with a mean rate of 1.3 × 10 −4 nucleotide substitutions per site per year ( 10 ). This tMRCA estimate is difficult to reconcile with a hypothetical ancient, coevolutionary relationship between coronaviruses and their bat or bird hosts ( 12 , 13 ). Moreover, a group of genetically related, yet distinct, alphacoronaviruses have been detected in different mouse-eared bats ( Myotis spp.) on multiple continents. However, these bat species do not migrate long distances, with few traveling farther than hundreds of miles to overwinter sites (Gary F. McCracken, personal communication). Yet, the tMRCA of Alphacoronavirus is estimated to be around 200 or 4,400 years ago, on the basis of analyses of helicase ( 9 ) and RdRp ( 10 ), respectively. The limited interaction among these bat populations suggests a more ancient evolutionary association with alphacoronaviruses (i.e., codivergence or coevolution), which is incompatible with the relatively young viral tMRCAs. Notably, coronaviruses have a unique proofreading mechanism for viral RNA replication ( 3 , 14 ); because of the exoribonuclease activity of viral nonstructural protein 14 (Nsp14), the mutation rate of coronaviruses has been found to be similar to that of single-stranded DNA viruses (∼1 × 10 −5 to 1 × 10 −6 mutation per site per replication) and well below those measured in other RNA viruses (∼1 × 10 −3 to 1 × 10 −5 mutation per site per replication) ( 15 , 16 ). For these reasons, we speculate that there is a substantial underestimation of the length of the natural evolutionary history of coronaviruses.
 
@@ -50,39 +32,39 @@ Coronavirus sequences analyzed in this study
 
 | Genus and virus name | Host species | Strain | Accession no. | Sampling yr |
 | Alphacoronavirus |  |  |  |  |
-| Bat coronavirus 1A a | Miniopterus magnater | AFCD62 | EU420138 | 2005 |
-| Bat coronavirus 1B a | Miniopterus pusillus | AFCD307 | EU420137 | 2006 |
-| Bat coronavirus HKU2 | Rhinolophus sinicus | HKU2/GD/430/2006 | EF203064 | 2006 |
-| Bat coronavirus HKU8 | Miniopterus pusillus | AFCD77 | EU420139 | 2005 |
-| Feline coronavirus b | Felis catus | UU2 | FJ938060 | 1993 |
-| Feline coronavirus b | Felis catus | UU54 | JN183883 | 2010 |
-| Human coronavirus NL63 | Homo sapiens | NL63/DEN/2009/14 | JQ765564 | 2009 |
-| Human coronavirus NL63 | Homo sapiens | NL63/DEN/2005/1876 | JQ765575 | 2005 |
-| Porcine epidemic diarrhea virus | Sus scrofa | CH/FJND-3 | JQ282909 | 2011 |
-| Porcine epidemic diarrhea virus | Sus scrofa | CH/S | JN547228 | 1986 |
-| Transmissible gastroenteritis virus b | Sus scrofa | H16 | FJ755618 | 1973 |
-| Transmissible gastroenteritis virus b | Sus scrofa | Purdue | DQ811789 | 1952 |
+| Bat coronavirus 1A a | Miniopterus magnater | AFCD62 | EU420138 | [YEAR] |
+| Bat coronavirus 1B a | Miniopterus pusillus | AFCD307 | EU420137 | [YEAR] |
+| Bat coronavirus HKU2 | Rhinolophus sinicus | HKU2/GD/430/[YEAR] | EF203064 | [YEAR] |
+| Bat coronavirus HKU8 | Miniopterus pusillus | AFCD77 | EU420139 | [YEAR] |
+| Feline coronavirus b | Felis catus | UU2 | FJ938060 | [YEAR] |
+| Feline coronavirus b | Felis catus | UU54 | JN183883 | [YEAR] |
+| Human coronavirus NL63 | Homo sapiens | NL63/DEN/[YEAR]/14 | JQ765564 | [YEAR] |
+| Human coronavirus NL63 | Homo sapiens | NL63/DEN/[YEAR]/1876 | JQ765575 | [YEAR] |
+| Porcine epidemic diarrhea virus | Sus scrofa | CH/FJND-3 | JQ282909 | [YEAR] |
+| Porcine epidemic diarrhea virus | Sus scrofa | CH/S | JN547228 | [YEAR] |
+| Transmissible gastroenteritis virus b | Sus scrofa | H16 | FJ755618 | [YEAR] |
+| Transmissible gastroenteritis virus b | Sus scrofa | Purdue | DQ811789 | [YEAR] |
 | Betacoronavirus |  |  |  |  |
-| Bat coronavirus HKU5 | Pipistrellus abramus | TT07f | EF065512 | 2006 |
-| Bat coronavirus HKU9 | Rousettus leschenaulti | 10-1 | HM211100 | 2006 |
-| Bat coronavirus/133/2005 | Tylonycteris pachypus | BtCoV/133/2005 | DQ648794 | 2005 |
-| Bat SARS coronavirus c | Rhinolophus pearsoni | Rp3 | DQ071615 | 2004 |
-| Bovine coronavirus d | Bos taurus | DB2 | DQ811784 | 1983 |
-| Bovine coronavirus d | Bos taurus | E-AH187-TC | FJ938064 | 2000 |
-| Civet SARS coronavirus c | Paguma larvata | SZ3 | AY304486 | 2003 |
-| Human coronavirus HKU1 | Homo sapiens | Caen1 | HM034837 | 2005 |
-| Human coronavirus OC43 d | Homo sapiens | HK04-02 | JN129835 | 2004 |
-| Human SARS coronavirus c | Homo sapiens | HKU-39849 isolate UOB | JQ316196 | 2003 |
-| Mouse hepatitis virus | Mus musculus | MHV-MI | AB551247 | 1994 |
-| Mouse hepatitis virus RA59/R13 | Mus musculus | RA59/R13 | FJ647218 | 2006 |
-| Sammbar deer coronavirus | Cervus unicolor | US/OH-WD388-TC | FJ425188 | 1994 |
+| Bat coronavirus HKU5 | Pipistrellus abramus | TT07f | EF065512 | [YEAR] |
+| Bat coronavirus HKU9 | Rousettus leschenaulti | 10-1 | HM211100 | [YEAR] |
+| Bat coronavirus/133/[YEAR] | Tylonycteris pachypus | BtCoV/133/[YEAR] | DQ648794 | [YEAR] |
+| Bat SARS coronavirus c | Rhinolophus pearsoni | Rp3 | DQ071615 | [YEAR] |
+| Bovine coronavirus d | Bos taurus | DB2 | DQ811784 | [YEAR] |
+| Bovine coronavirus d | Bos taurus | E-AH187-TC | FJ938064 | [YEAR] |
+| Civet SARS coronavirus c | Paguma larvata | SZ3 | AY304486 | [YEAR] |
+| Human coronavirus HKU1 | Homo sapiens | Caen1 | HM034837 | [YEAR] |
+| Human coronavirus OC43 d | Homo sapiens | HK04-02 | JN129835 | [YEAR] |
+| Human SARS coronavirus c | Homo sapiens | HKU-39849 isolate UOB | JQ316196 | [YEAR] |
+| Mouse hepatitis virus | Mus musculus | MHV-MI | AB551247 | [YEAR] |
+| Mouse hepatitis virus RA59/R13 | Mus musculus | RA59/R13 | FJ647218 | [YEAR] |
+| Sammbar deer coronavirus | Cervus unicolor | US/OH-WD388-TC | FJ425188 | [YEAR] |
 | Gammacoronavirus |  |  |  |  |
-| Duck coronavirus | Duck f | DK/CH/HN/ZZ2004 | JF705860 | 2004 |
-| Infectious bronchitis virus e | Gallus gallus | Holte | GU393336 | 1954 |
-| Infectious bronchitis virus e | Gallus gallus | ck/CH/LHLJ/100902 | JF828980 | 2010 |
-| Infectious bronchitis virus e | Gallus gallus | Conn46 | FJ904719 | 1991 |
-| Infectious bronchitis virus e | Gallus gallus | Mass41 | FJ904721 | 1972 |
-| Infectious bronchitis virus e | Gallus gallus | Massachusetts | GQ504724 | 1941 |
+| Duck coronavirus | Duck f | DK/CH/HN/ZZ2004 | JF705860 | [YEAR] |
+| Infectious bronchitis virus e | Gallus gallus | Holte | GU393336 | [YEAR] |
+| Infectious bronchitis virus e | Gallus gallus | ck/CH/LHLJ/100902 | JF828980 | [YEAR] |
+| Infectious bronchitis virus e | Gallus gallus | Conn46 | FJ904719 | [YEAR] |
+| Infectious bronchitis virus e | Gallus gallus | Mass41 | FJ904721 | [YEAR] |
+| Infectious bronchitis virus e | Gallus gallus | Massachusetts | GQ504724 | [YEAR] |
 Viruses are classified as a single species ( Miniopterus bat coronavirus 1 ).
 
 Viruses are classified as a single species ( Alphacoronavirus 1 ).
@@ -182,6 +164,6 @@ This work was supported in part by a National Institutes of Health training fell
 
 ## Footnotes
 
-Published ahead of print 17 April 2013
+Published ahead of print 17 April [YEAR]
 
 Articles from [JOURNAL REDACTED] are provided here courtesy of American Society for Microbiology (ASM)

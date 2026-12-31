@@ -1,0 +1,3422 @@
+{
+  "description": "Canonical journal-name normalization, publisher grouping, and strict megajournal classification (addressing Avasthi 2026, doi:10.5281/zenodo.24026815). Nature Communications and specialist BMC series journals are classified as strict_megajournal=false (with bmc_series=true flagged separately).",
+  "entries": {
+    "acta biochim biophys sin (shanghai)": {
+      "bmc_series": false,
+      "canonical_journal": "Acta Biochim Biophys Sin (Shanghai)",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "acta myol": {
+      "bmc_series": false,
+      "canonical_journal": "Acta Myol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "adv genet (hoboken)": {
+      "bmc_series": false,
+      "canonical_journal": "Adv Genet (Hoboken)",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "adv sci (weinh)": {
+      "bmc_series": false,
+      "canonical_journal": "Adv Sci (Weinh)",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "adv virol": {
+      "bmc_series": false,
+      "canonical_journal": "Adv Virol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "advanced techniques in diagnostic microbiology": {
+      "bmc_series": false,
+      "canonical_journal": "Advanced Techniques in Diagnostic Microbiology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "afr health sci": {
+      "bmc_series": false,
+      "canonical_journal": "Afr Health Sci",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "aging (albany ny)": {
+      "bmc_series": false,
+      "canonical_journal": "Aging (Albany NY)",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "aids (london, england)": {
+      "bmc_series": false,
+      "canonical_journal": "AIDS (London, England)",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "aids res ther": {
+      "bmc_series": false,
+      "canonical_journal": "AIDS Res Ther",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "aids research and human retroviruses": {
+      "bmc_series": false,
+      "canonical_journal": "AIDS research and human retroviruses",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "allergy asthma clin immunol": {
+      "bmc_series": false,
+      "canonical_journal": "Allergy Asthma Clin Immunol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "alpha psychiatry": {
+      "bmc_series": false,
+      "canonical_journal": "Alpha Psychiatry",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "am j clin nutr": {
+      "bmc_series": false,
+      "canonical_journal": "Am J Clin Nutr",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "am j hum genet": {
+      "bmc_series": false,
+      "canonical_journal": "Am J Hum Genet",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "ambio": {
+      "bmc_series": false,
+      "canonical_journal": "Ambio",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "anim biosci": {
+      "bmc_series": false,
+      "canonical_journal": "Anim Biosci",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "animals (basel)": {
+      "bmc_series": false,
+      "canonical_journal": "Animals (Basel)",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "ann lab med": {
+      "bmc_series": false,
+      "canonical_journal": "Ann Lab Med",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "ann med": {
+      "bmc_series": false,
+      "canonical_journal": "Ann Med",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "antib ther": {
+      "bmc_series": false,
+      "canonical_journal": "Antib Ther",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "antiviral res": {
+      "bmc_series": false,
+      "canonical_journal": "Antiviral Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "arch anim breed": {
+      "bmc_series": false,
+      "canonical_journal": "Arch Anim Breed",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "arch virol": {
+      "bmc_series": false,
+      "canonical_journal": "Arch Virol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "arthritis res": {
+      "bmc_series": false,
+      "canonical_journal": "Arthritis Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "arthritis res ther": {
+      "bmc_series": false,
+      "canonical_journal": "Arthritis Res Ther",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "asian j androl": {
+      "bmc_series": false,
+      "canonical_journal": "Asian J Androl",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "asian pac j cancer prev": {
+      "bmc_series": false,
+      "canonical_journal": "Asian Pac J Cancer Prev",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "balkan j med genet": {
+      "bmc_series": false,
+      "canonical_journal": "Balkan J Med Genet",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "behav brain funct": {
+      "bmc_series": false,
+      "canonical_journal": "Behav Brain Funct",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bio protoc": {
+      "bmc_series": false,
+      "canonical_journal": "Bio Protoc",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "biochem biophys res commun": {
+      "bmc_series": false,
+      "canonical_journal": "Biochem Biophys Res Commun",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "biochim biophys acta": {
+      "bmc_series": false,
+      "canonical_journal": "Biochim Biophys Acta",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "biodivers data j": {
+      "bmc_series": false,
+      "canonical_journal": "Biodivers Data J",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bioinform adv": {
+      "bmc_series": false,
+      "canonical_journal": "Bioinform Adv",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bioinform biol insights": {
+      "bmc_series": false,
+      "canonical_journal": "Bioinform Biol Insights",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bioinformatics": {
+      "bmc_series": false,
+      "canonical_journal": "Bioinformatics",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bioinformatics (oxford, england)": {
+      "bmc_series": false,
+      "canonical_journal": "Bioinformatics (Oxford, England)",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bioinformation": {
+      "bmc_series": false,
+      "canonical_journal": "Bioinformation",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "biol direct": {
+      "bmc_series": false,
+      "canonical_journal": "Biol Direct",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "biol lett": {
+      "bmc_series": false,
+      "canonical_journal": "Biol Lett",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "biology (basel)": {
+      "bmc_series": false,
+      "canonical_journal": "Biology (Basel)",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "biomed res int": {
+      "bmc_series": false,
+      "canonical_journal": "Biomed Res Int",
+      "publisher_group": "Other Commercial Megajournal",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "biomedicines": {
+      "bmc_series": false,
+      "canonical_journal": "Biomedicines",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "biomol biomed": {
+      "bmc_series": false,
+      "canonical_journal": "Biomol Biomed",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "biomolecules": {
+      "bmc_series": false,
+      "canonical_journal": "Biomolecules",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "biorxiv": {
+      "bmc_series": false,
+      "canonical_journal": "bioRxiv",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "biorxiv / mol biol evol": {
+      "bmc_series": false,
+      "canonical_journal": "bioRxiv / Mol Biol Evol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "biosci hypotheses": {
+      "bmc_series": false,
+      "canonical_journal": "Biosci Hypotheses",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "biotechniques": {
+      "bmc_series": false,
+      "canonical_journal": "BioTechniques",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc biochem": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Biochem",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc bioinformatics": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Bioinformatics",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc biol": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Biology",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc biology": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Biology",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc biotechnol": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Biotechnol",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc cancer": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Cancer",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc chem": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Chem",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc complement med ther": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Complement Med Ther",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc dev biol": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Dev Biol",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc endocr disord": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Endocr Disord",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc evol biol": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Evol Biol",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc gastroenterol": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Gastroenterol",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc genet": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Genet",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc genom data": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Genom Data",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc genomics": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Genomics",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc immunol": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Immunol",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc infect dis": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Infect Dis",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc med": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Med",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc med genet": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Med Genet",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc med genomics": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Med Genomics",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc med imaging": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Med Imaging",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc microbiol": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Microbiology",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc microbiology": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Microbiology",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc mol biol": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Mol Biol",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc neurol": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Neurol",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc neurosci": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Neurosci",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc plant biol": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Plant Biol",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc pregnancy childbirth": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Pregnancy Childbirth",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc proc": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Proc",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc psychiatry": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Psychiatry",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc public health": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Public Health",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc res notes": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Res Notes",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmc vet res": {
+      "bmc_series": true,
+      "canonical_journal": "BMC Vet Res",
+      "publisher_group": "BMC",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmj case rep": {
+      "bmc_series": false,
+      "canonical_journal": "BMJ Case Rep",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmj glob health": {
+      "bmc_series": false,
+      "canonical_journal": "BMJ Global Health",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmj global health": {
+      "bmc_series": false,
+      "canonical_journal": "BMJ Global Health",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bmj open": {
+      "bmc_series": false,
+      "canonical_journal": "BMJ Open",
+      "publisher_group": "Other Commercial Megajournal",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "br j anaesth": {
+      "bmc_series": false,
+      "canonical_journal": "Br J Anaesth",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "br j cancer": {
+      "bmc_series": false,
+      "canonical_journal": "British Journal of Cancer",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "brain behav": {
+      "bmc_series": false,
+      "canonical_journal": "Brain Behav",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "brain topogr": {
+      "bmc_series": false,
+      "canonical_journal": "Brain Topogr",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "breast cancer res": {
+      "bmc_series": false,
+      "canonical_journal": "Breast Cancer Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "breast cancer res treat": {
+      "bmc_series": false,
+      "canonical_journal": "Breast Cancer Res Treat",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "brief bioinform": {
+      "bmc_series": false,
+      "canonical_journal": "Brief Bioinform",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "british journal of cancer": {
+      "bmc_series": false,
+      "canonical_journal": "British Journal of Cancer",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "bull world health organ": {
+      "bmc_series": false,
+      "canonical_journal": "Bull World Health Organ",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "cancer immunol immunother": {
+      "bmc_series": false,
+      "canonical_journal": "Cancer Immunol Immunother",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "cancer res commun": {
+      "bmc_series": false,
+      "canonical_journal": "Cancer Res Commun",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "cancer sci": {
+      "bmc_series": false,
+      "canonical_journal": "Cancer Sci",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "cancers (basel)": {
+      "bmc_series": false,
+      "canonical_journal": "Cancers (Basel)",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "canine and feline infectious diseases": {
+      "bmc_series": false,
+      "canonical_journal": "Canine and Feline Infectious Diseases",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "cardiovasc diabetol": {
+      "bmc_series": false,
+      "canonical_journal": "Cardiovasc Diabetol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "cell": {
+      "bmc_series": false,
+      "canonical_journal": "Cell",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "cell biol int rep (2010)": {
+      "bmc_series": false,
+      "canonical_journal": "Cell Biol Int Rep (2010)",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "cell death discov": {
+      "bmc_series": false,
+      "canonical_journal": "Cell Death Discov",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "cell genomics": {
+      "bmc_series": false,
+      "canonical_journal": "Cell genomics",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "cell host & microbe": {
+      "bmc_series": false,
+      "canonical_journal": "Cell host & microbe",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "cell host microbe": {
+      "bmc_series": false,
+      "canonical_journal": "Cell Host Microbe",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "cell mol biol lett": {
+      "bmc_series": false,
+      "canonical_journal": "Cell Mol Biol Lett",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "cell mol life sci": {
+      "bmc_series": false,
+      "canonical_journal": "Cell Mol Life Sci",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "cell rep": {
+      "bmc_series": false,
+      "canonical_journal": "Cell Rep",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "cell rep methods": {
+      "bmc_series": false,
+      "canonical_journal": "Cell Rep Methods",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "cell stress & chaperones": {
+      "bmc_series": false,
+      "canonical_journal": "Cell stress & chaperones",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "cell systems": {
+      "bmc_series": false,
+      "canonical_journal": "Cell systems",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "chem biol": {
+      "bmc_series": false,
+      "canonical_journal": "Chem Biol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "chem biol drug des": {
+      "bmc_series": false,
+      "canonical_journal": "Chem Biol Drug Des",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "chemistryopen": {
+      "bmc_series": false,
+      "canonical_journal": "ChemistryOpen",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "chin herb med": {
+      "bmc_series": false,
+      "canonical_journal": "Chin Herb Med",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "chin med": {
+      "bmc_series": false,
+      "canonical_journal": "Chin Med",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "chin med j (engl)": {
+      "bmc_series": false,
+      "canonical_journal": "Chin Med J (Engl)",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "clin dev immunol": {
+      "bmc_series": false,
+      "canonical_journal": "Clin Dev Immunol",
+      "publisher_group": "Other Commercial Megajournal",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "clin microbiol newsl": {
+      "bmc_series": false,
+      "canonical_journal": "Clin Microbiol Newsl",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "clinical infectious diseases : an official publication of the infectious diseases society of america": {
+      "bmc_series": false,
+      "canonical_journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "cns neurosci ther": {
+      "bmc_series": false,
+      "canonical_journal": "CNS Neurosci Ther",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "commun biol": {
+      "bmc_series": false,
+      "canonical_journal": "Commun Biol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "comp cytogenet": {
+      "bmc_series": false,
+      "canonical_journal": "Comp Cytogenet",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "comput math methods med": {
+      "bmc_series": false,
+      "canonical_journal": "Comput Math Methods Med",
+      "publisher_group": "Other Commercial Megajournal",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "comput struct biotechnol j": {
+      "bmc_series": false,
+      "canonical_journal": "Comput Struct Biotechnol J",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "concurrency and computation : practice & experience": {
+      "bmc_series": false,
+      "canonical_journal": "Concurrency and computation : practice & experience",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "crit care": {
+      "bmc_series": false,
+      "canonical_journal": "Crit Care",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "curr issues mol biol": {
+      "bmc_series": false,
+      "canonical_journal": "Curr Issues Mol Biol",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "curr microbiol": {
+      "bmc_series": false,
+      "canonical_journal": "Curr Microbiol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "curr opin virol": {
+      "bmc_series": false,
+      "canonical_journal": "Curr Opin Virol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "curr res struct biol": {
+      "bmc_series": false,
+      "canonical_journal": "Curr Res Struct Biol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "current protocols in bioinformatics": {
+      "bmc_series": false,
+      "canonical_journal": "Current protocols in bioinformatics",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "current protocols in molecular biology": {
+      "bmc_series": false,
+      "canonical_journal": "Current protocols in molecular biology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "database (oxford)": {
+      "bmc_series": false,
+      "canonical_journal": "Database (Oxford)",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "database : the journal of biological databases and curation": {
+      "bmc_series": false,
+      "canonical_journal": "Database : the journal of biological databases and curation",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "depress anxiety": {
+      "bmc_series": false,
+      "canonical_journal": "Depress Anxiety",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "dev immunol": {
+      "bmc_series": false,
+      "canonical_journal": "Dev Immunol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "diabetes": {
+      "bmc_series": false,
+      "canonical_journal": "Diabetes",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "diabetes care": {
+      "bmc_series": false,
+      "canonical_journal": "Diabetes Care",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "dis markers": {
+      "bmc_series": false,
+      "canonical_journal": "Dis Markers",
+      "publisher_group": "Other Commercial Megajournal",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "discov oncol": {
+      "bmc_series": false,
+      "canonical_journal": "Discov Oncol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "ebiomedicine": {
+      "bmc_series": false,
+      "canonical_journal": "EBioMedicine",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "ecol evol": {
+      "bmc_series": false,
+      "canonical_journal": "Ecol Evol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "elife": {
+      "bmc_series": false,
+      "canonical_journal": "eLife",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "embo j": {
+      "bmc_series": false,
+      "canonical_journal": "EMBO J",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "embo mol med": {
+      "bmc_series": false,
+      "canonical_journal": "EMBO Mol Med",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "emerg infect dis": {
+      "bmc_series": false,
+      "canonical_journal": "Emerg Infect Dis",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "emerg microbes infect": {
+      "bmc_series": false,
+      "canonical_journal": "Emerg Microbes Infect",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "emerging and reemerging viral pathogens": {
+      "bmc_series": false,
+      "canonical_journal": "Emerging and Reemerging Viral Pathogens",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "emerging infectious diseases": {
+      "bmc_series": false,
+      "canonical_journal": "Emerging infectious diseases",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "encyclopedia of cell biology": {
+      "bmc_series": false,
+      "canonical_journal": "Encyclopedia of Cell Biology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "encyclopedia of the neurological sciences": {
+      "bmc_series": false,
+      "canonical_journal": "Encyclopedia of the Neurological Sciences",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "encyclopedia of virology": {
+      "bmc_series": false,
+      "canonical_journal": "Encyclopedia of Virology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "environ chem lett": {
+      "bmc_series": false,
+      "canonical_journal": "Environ Chem Lett",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "environ health perspect": {
+      "bmc_series": false,
+      "canonical_journal": "Environmental Health Perspectives",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "environ microbiome": {
+      "bmc_series": false,
+      "canonical_journal": "Environ Microbiome",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "environmental health perspectives": {
+      "bmc_series": false,
+      "canonical_journal": "Environmental Health Perspectives",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "environmental research": {
+      "bmc_series": false,
+      "canonical_journal": "Environmental research",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "epidemics": {
+      "bmc_series": false,
+      "canonical_journal": "Epidemics",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "epigenetics": {
+      "bmc_series": false,
+      "canonical_journal": "Epigenetics",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "epigenetics chromatin": {
+      "bmc_series": false,
+      "canonical_journal": "Epigenetics Chromatin",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "epilepsia": {
+      "bmc_series": false,
+      "canonical_journal": "Epilepsia",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "eur arch psychiatry clin neurosci": {
+      "bmc_series": false,
+      "canonical_journal": "Eur Arch Psychiatry Clin Neurosci",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "eur heart j": {
+      "bmc_series": false,
+      "canonical_journal": "Eur Heart J",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "eur j epidemiol": {
+      "bmc_series": false,
+      "canonical_journal": "Eur J Epidemiol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "eur j med res": {
+      "bmc_series": false,
+      "canonical_journal": "Eur J Med Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "eur j pharmacol": {
+      "bmc_series": false,
+      "canonical_journal": "Eur J Pharmacol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "evol bioinform online": {
+      "bmc_series": false,
+      "canonical_journal": "Evol Bioinform Online",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "evol lett": {
+      "bmc_series": false,
+      "canonical_journal": "Evol Lett",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "evolution; international journal of organic evolution": {
+      "bmc_series": false,
+      "canonical_journal": "Evolution; international journal of organic evolution",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "exp ther med": {
+      "bmc_series": false,
+      "canonical_journal": "Exp Ther Med",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "f1000res": {
+      "bmc_series": false,
+      "canonical_journal": "F1000Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "febs lett": {
+      "bmc_series": false,
+      "canonical_journal": "FEBS Lett",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "fenner's veterinary virology": {
+      "bmc_series": false,
+      "canonical_journal": "Fenner's Veterinary Virology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "food environ virol": {
+      "bmc_series": false,
+      "canonical_journal": "Food Environ Virol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "food nutr res": {
+      "bmc_series": false,
+      "canonical_journal": "Food Nutr Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "front bioinform": {
+      "bmc_series": false,
+      "canonical_journal": "Frontiers in Bioinformatics",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "front cardiovasc med": {
+      "bmc_series": false,
+      "canonical_journal": "Front Cardiovasc Med",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "front cell dev biol": {
+      "bmc_series": false,
+      "canonical_journal": "Front Cell Dev Biol",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "front cell infect microbiol": {
+      "bmc_series": false,
+      "canonical_journal": "Front Cell Infect Microbiol",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "front chem": {
+      "bmc_series": false,
+      "canonical_journal": "Front Chem",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "front genet": {
+      "bmc_series": false,
+      "canonical_journal": "Front Genet",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "front immunol": {
+      "bmc_series": false,
+      "canonical_journal": "Frontiers in Immunology",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "front med (lausanne)": {
+      "bmc_series": false,
+      "canonical_journal": "Front Med (Lausanne)",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "front microbiol": {
+      "bmc_series": false,
+      "canonical_journal": "Frontiers in Microbiology",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "front mol biosci": {
+      "bmc_series": false,
+      "canonical_journal": "Front Mol Biosci",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "front neurosci": {
+      "bmc_series": false,
+      "canonical_journal": "Frontiers in Neuroscience",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "front nutr": {
+      "bmc_series": false,
+      "canonical_journal": "Front Nutr",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "front oncol": {
+      "bmc_series": false,
+      "canonical_journal": "Front Oncol",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "front ophthalmol (lausanne)": {
+      "bmc_series": false,
+      "canonical_journal": "Front Ophthalmol (Lausanne)",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "front pharmacol": {
+      "bmc_series": false,
+      "canonical_journal": "Front Pharmacol",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "front plant sci": {
+      "bmc_series": false,
+      "canonical_journal": "Front Plant Sci",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "front psychiatry": {
+      "bmc_series": false,
+      "canonical_journal": "Front Psychiatry",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "front public health": {
+      "bmc_series": false,
+      "canonical_journal": "Front Public Health",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "front vet sci": {
+      "bmc_series": false,
+      "canonical_journal": "Front Vet Sci",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "frontiers in bioinformatics": {
+      "bmc_series": false,
+      "canonical_journal": "Frontiers in Bioinformatics",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "frontiers in immunology": {
+      "bmc_series": false,
+      "canonical_journal": "Frontiers in Immunology",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "frontiers in microbiology": {
+      "bmc_series": false,
+      "canonical_journal": "Frontiers in Microbiology",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "frontiers in neuroscience": {
+      "bmc_series": false,
+      "canonical_journal": "Frontiers in Neuroscience",
+      "publisher_group": "Frontiers",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "g3 (bethesda)": {
+      "bmc_series": false,
+      "canonical_journal": "G3 (Bethesda)",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "g3 (bethesda, md.)": {
+      "bmc_series": false,
+      "canonical_journal": "G3 (Bethesda, Md.)",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "gene": {
+      "bmc_series": false,
+      "canonical_journal": "Gene",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "gene expression systems": {
+      "bmc_series": false,
+      "canonical_journal": "Gene Expression Systems",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "gene rep": {
+      "bmc_series": false,
+      "canonical_journal": "Gene Rep",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "genes (basel)": {
+      "bmc_series": false,
+      "canonical_journal": "Genes (Basel)",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "genes cells": {
+      "bmc_series": false,
+      "canonical_journal": "Genes Cells",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "genes immun": {
+      "bmc_series": false,
+      "canonical_journal": "Genes Immun",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "genet mol biol": {
+      "bmc_series": false,
+      "canonical_journal": "Genet Mol Biol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "genet sel evol": {
+      "bmc_series": false,
+      "canonical_journal": "Genetics Selection Evolution",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "genetics": {
+      "bmc_series": false,
+      "canonical_journal": "Genetics",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "genetics and evolution of infectious disease": {
+      "bmc_series": false,
+      "canonical_journal": "Genetics and Evolution of Infectious Disease",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "genetics, selection, evolution : gse": {
+      "bmc_series": false,
+      "canonical_journal": "Genetics Selection Evolution",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "genome biol": {
+      "bmc_series": false,
+      "canonical_journal": "Genome Biol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "genome biol evol": {
+      "bmc_series": false,
+      "canonical_journal": "Genome Biol Evol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "genome biology": {
+      "bmc_series": false,
+      "canonical_journal": "Genome Biology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "genome biology and evolution": {
+      "bmc_series": false,
+      "canonical_journal": "Genome Biology and Evolution",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "genome res": {
+      "bmc_series": false,
+      "canonical_journal": "Genome Research",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "genome research": {
+      "bmc_series": false,
+      "canonical_journal": "Genome Research",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "genomics proteomics bioinformatics": {
+      "bmc_series": false,
+      "canonical_journal": "Genomics Proteomics Bioinformatics",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "geobiology": {
+      "bmc_series": false,
+      "canonical_journal": "Geobiology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "geohealth": {
+      "bmc_series": false,
+      "canonical_journal": "Geohealth",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "gigascience": {
+      "bmc_series": false,
+      "canonical_journal": "Gigascience",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "gut microbes": {
+      "bmc_series": false,
+      "canonical_journal": "Gut Microbes",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "health sci rep": {
+      "bmc_series": false,
+      "canonical_journal": "Health Sci Rep",
+      "publisher_group": "Other Commercial Megajournal",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "heliyon": {
+      "bmc_series": false,
+      "canonical_journal": "Heliyon",
+      "publisher_group": "Other Commercial Megajournal",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "hereditas": {
+      "bmc_series": false,
+      "canonical_journal": "Hereditas",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "heredity (edinb)": {
+      "bmc_series": false,
+      "canonical_journal": "Heredity (Edinb)",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "hum brain mapp": {
+      "bmc_series": false,
+      "canonical_journal": "Hum Brain Mapp",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "hum genomics": {
+      "bmc_series": false,
+      "canonical_journal": "Hum Genomics",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "hum mutat": {
+      "bmc_series": false,
+      "canonical_journal": "Hum Mutat",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "ima fungus": {
+      "bmc_series": false,
+      "canonical_journal": "IMA Fungus",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "imaging neurosci (camb)": {
+      "bmc_series": false,
+      "canonical_journal": "Imaging Neurosci (Camb)",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "immunity": {
+      "bmc_series": false,
+      "canonical_journal": "Immunity",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "immunogenetics": {
+      "bmc_series": false,
+      "canonical_journal": "Immunogenetics",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "immunology": {
+      "bmc_series": false,
+      "canonical_journal": "Immunology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "indian j virol": {
+      "bmc_series": false,
+      "canonical_journal": "Indian J Virol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "infect drug resist": {
+      "bmc_series": false,
+      "canonical_journal": "Infect Drug Resist",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "infect genet evol": {
+      "bmc_series": false,
+      "canonical_journal": "Infection, Genetics and Evolution",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "infection, genetics and evolution : journal of molecular epidemiology and evolutionary genetics in infectious diseases": {
+      "bmc_series": false,
+      "canonical_journal": "Infection, Genetics and Evolution",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "influenza other respir viruses": {
+      "bmc_series": false,
+      "canonical_journal": "Influenza Other Respir Viruses",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "inform med unlocked": {
+      "bmc_series": false,
+      "canonical_journal": "Inform Med Unlocked",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "insects": {
+      "bmc_series": false,
+      "canonical_journal": "Insects",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "int congr ser": {
+      "bmc_series": false,
+      "canonical_journal": "Int Congr Ser",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "int j antimicrob agents": {
+      "bmc_series": false,
+      "canonical_journal": "Int J Antimicrob Agents",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "int j bipolar disord": {
+      "bmc_series": false,
+      "canonical_journal": "Int J Bipolar Disord",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "int j chron obstruct pulmon dis": {
+      "bmc_series": false,
+      "canonical_journal": "Int J Chron Obstruct Pulmon Dis",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "int j clin pract": {
+      "bmc_series": false,
+      "canonical_journal": "Int J Clin Pract",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "int j endocrinol": {
+      "bmc_series": false,
+      "canonical_journal": "Int J Endocrinol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "int j environ res public health": {
+      "bmc_series": false,
+      "canonical_journal": "Int J Environ Res Public Health",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "int j exp diabetes res": {
+      "bmc_series": false,
+      "canonical_journal": "Int J Exp Diabetes Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "int j infect dis": {
+      "bmc_series": false,
+      "canonical_journal": "Int J Infect Dis",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "int j mol cell med": {
+      "bmc_series": false,
+      "canonical_journal": "Int J Mol Cell Med",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "int j mol sci": {
+      "bmc_series": false,
+      "canonical_journal": "Int J Mol Sci",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "int j womens health": {
+      "bmc_series": false,
+      "canonical_journal": "Int J Womens Health",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "international journal of molecular sciences": {
+      "bmc_series": false,
+      "canonical_journal": "International journal of molecular sciences",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "invest ophthalmol vis sci": {
+      "bmc_series": false,
+      "canonical_journal": "Invest Ophthalmol Vis Sci",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "iran j psychiatry": {
+      "bmc_series": false,
+      "canonical_journal": "Iran J Psychiatry",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "iscience": {
+      "bmc_series": false,
+      "canonical_journal": "iScience",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j adv res": {
+      "bmc_series": false,
+      "canonical_journal": "J Adv Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j biol chem": {
+      "bmc_series": false,
+      "canonical_journal": "J Biol Chem",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j biomed biotechnol": {
+      "bmc_series": false,
+      "canonical_journal": "J Biomed Biotechnol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j biomed sci": {
+      "bmc_series": false,
+      "canonical_journal": "J Biomed Sci",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j cachexia sarcopenia muscle": {
+      "bmc_series": false,
+      "canonical_journal": "J Cachexia Sarcopenia Muscle",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j cell biol": {
+      "bmc_series": false,
+      "canonical_journal": "J Cell Biol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j cell mol med": {
+      "bmc_series": false,
+      "canonical_journal": "J Cell Mol Med",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j chem theory comput": {
+      "bmc_series": false,
+      "canonical_journal": "J Chem Theory Comput",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j cheminform": {
+      "bmc_series": false,
+      "canonical_journal": "J Cheminform",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j clin virol": {
+      "bmc_series": false,
+      "canonical_journal": "J Clin Virol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j cosmet dermatol": {
+      "bmc_series": false,
+      "canonical_journal": "J Cosmet Dermatol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j enzyme inhib med chem": {
+      "bmc_series": false,
+      "canonical_journal": "J Enzyme Inhib Med Chem",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j epidemiol": {
+      "bmc_series": false,
+      "canonical_journal": "J Epidemiol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j exp bot": {
+      "bmc_series": false,
+      "canonical_journal": "J Exp Bot",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j exp med": {
+      "bmc_series": false,
+      "canonical_journal": "J Exp Med",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j gen physiol": {
+      "bmc_series": false,
+      "canonical_journal": "J Gen Physiol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j gen virol": {
+      "bmc_series": false,
+      "canonical_journal": "J Gen Virol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j genet eng biotechnol": {
+      "bmc_series": false,
+      "canonical_journal": "J Genet Eng Biotechnol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j glob infect dis": {
+      "bmc_series": false,
+      "canonical_journal": "J Glob Infect Dis",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j hum genet": {
+      "bmc_series": false,
+      "canonical_journal": "J Hum Genet",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j immunol res": {
+      "bmc_series": false,
+      "canonical_journal": "J Immunol Res",
+      "publisher_group": "Other Commercial Megajournal",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "j infect": {
+      "bmc_series": false,
+      "canonical_journal": "J Infect",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j infect public health": {
+      "bmc_series": false,
+      "canonical_journal": "J Infect Public Health",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j inflamm res": {
+      "bmc_series": false,
+      "canonical_journal": "J Inflamm Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j insect sci": {
+      "bmc_series": false,
+      "canonical_journal": "J Insect Sci",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j korean med sci": {
+      "bmc_series": false,
+      "canonical_journal": "J Korean Med Sci",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j med life": {
+      "bmc_series": false,
+      "canonical_journal": "J Med Life",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j med virol": {
+      "bmc_series": false,
+      "canonical_journal": "J Med Virol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j mol biol": {
+      "bmc_series": false,
+      "canonical_journal": "J Mol Biol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j mol evol": {
+      "bmc_series": false,
+      "canonical_journal": "J Mol Evol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j mol med (berl)": {
+      "bmc_series": false,
+      "canonical_journal": "J Mol Med (Berl)",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j mol model": {
+      "bmc_series": false,
+      "canonical_journal": "J Mol Model",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j multidiscip healthc": {
+      "bmc_series": false,
+      "canonical_journal": "J Multidiscip Healthc",
+      "publisher_group": "Other Commercial Megajournal",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "j negat results biomed": {
+      "bmc_series": false,
+      "canonical_journal": "J Negat Results Biomed",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j neuroeng rehabil": {
+      "bmc_series": false,
+      "canonical_journal": "J Neuroeng Rehabil",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j neurooncol": {
+      "bmc_series": false,
+      "canonical_journal": "J Neurooncol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j ovarian res": {
+      "bmc_series": false,
+      "canonical_journal": "J Ovarian Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j pain res": {
+      "bmc_series": false,
+      "canonical_journal": "J Pain Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j pediatr": {
+      "bmc_series": false,
+      "canonical_journal": "J Pediatr",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j pers med": {
+      "bmc_series": false,
+      "canonical_journal": "J Pers Med",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "j reprod infertil": {
+      "bmc_series": false,
+      "canonical_journal": "J Reprod Infertil",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j transl med": {
+      "bmc_series": false,
+      "canonical_journal": "J Transl Med",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j venom res": {
+      "bmc_series": false,
+      "canonical_journal": "J Venom Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j virol": {
+      "bmc_series": false,
+      "canonical_journal": "J Virol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j virol methods": {
+      "bmc_series": false,
+      "canonical_journal": "J Virol Methods",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j virus erad": {
+      "bmc_series": false,
+      "canonical_journal": "J Virus Erad",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "j xenobiot": {
+      "bmc_series": false,
+      "canonical_journal": "J Xenobiot",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "jama netw open": {
+      "bmc_series": false,
+      "canonical_journal": "JAMA Netw Open",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "jmir form res": {
+      "bmc_series": false,
+      "canonical_journal": "JMIR Form Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "jmirx med": {
+      "bmc_series": false,
+      "canonical_journal": "JMIRx Med",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "journal of acquired immune deficiency syndromes (1999)": {
+      "bmc_series": false,
+      "canonical_journal": "Journal of acquired immune deficiency syndromes (1999)",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "journal of clinical microbiology": {
+      "bmc_series": false,
+      "canonical_journal": "Journal of clinical microbiology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "journal of clinical virology : the official publication of the pan american society for clinical virology": {
+      "bmc_series": false,
+      "canonical_journal": "Journal of clinical virology : the official publication of the Pan American Society for Clinical Virology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "journal of virology": {
+      "bmc_series": false,
+      "canonical_journal": "Journal of virology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "jpn j cancer res": {
+      "bmc_series": false,
+      "canonical_journal": "Jpn J Cancer Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "korean j intern med": {
+      "bmc_series": false,
+      "canonical_journal": "Korean J Intern Med",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "lab invest": {
+      "bmc_series": false,
+      "canonical_journal": "Lab Invest",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "life (basel)": {
+      "bmc_series": false,
+      "canonical_journal": "Life (Basel)",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "lipids health dis": {
+      "bmc_series": false,
+      "canonical_journal": "Lipids Health Dis",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "malar j": {
+      "bmc_series": false,
+      "canonical_journal": "Malar J",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "mandell, douglas, and bennett's principles and practice of infectious diseases": {
+      "bmc_series": false,
+      "canonical_journal": "Mandell, Douglas, and Bennett's Principles and Practice of Infectious Diseases",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "mar drugs": {
+      "bmc_series": false,
+      "canonical_journal": "Mar Drugs",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "mbio": {
+      "bmc_series": false,
+      "canonical_journal": "mBio",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "med hypotheses": {
+      "bmc_series": false,
+      "canonical_journal": "Med Hypotheses",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "med sci monit": {
+      "bmc_series": false,
+      "canonical_journal": "Med Sci Monit",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "mediators inflamm": {
+      "bmc_series": false,
+      "canonical_journal": "Mediators Inflamm",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "medicine (baltimore)": {
+      "bmc_series": false,
+      "canonical_journal": "Medicine (Baltimore)",
+      "publisher_group": "Other Commercial Megajournal",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "methods in molecular biology (clifton, n.j.)": {
+      "bmc_series": false,
+      "canonical_journal": "Methods in molecular biology (Clifton, N.J.)",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "methods mol biol": {
+      "bmc_series": false,
+      "canonical_journal": "Methods Mol Biol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "microb cell fact": {
+      "bmc_series": false,
+      "canonical_journal": "Microb Cell Fact",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "microb genom": {
+      "bmc_series": false,
+      "canonical_journal": "Microb Genom",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "microb pathog": {
+      "bmc_series": false,
+      "canonical_journal": "Microb Pathog",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "microbiol spectr": {
+      "bmc_series": false,
+      "canonical_journal": "Microbiol Spectr",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "microbiology spectrum": {
+      "bmc_series": false,
+      "canonical_journal": "Microbiology spectrum",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "microbiologyopen": {
+      "bmc_series": false,
+      "canonical_journal": "Microbiologyopen",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "microbiome": {
+      "bmc_series": false,
+      "canonical_journal": "Microbiome",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "microorganisms": {
+      "bmc_series": false,
+      "canonical_journal": "Microorganisms",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "mitochondrial dna b resour": {
+      "bmc_series": false,
+      "canonical_journal": "Mitochondrial DNA B Resour",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "mol biol evol": {
+      "bmc_series": false,
+      "canonical_journal": "Molecular Biology and Evolution",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "mol breed": {
+      "bmc_series": false,
+      "canonical_journal": "Mol Breed",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "mol cancer": {
+      "bmc_series": false,
+      "canonical_journal": "Mol Cancer",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "mol genet genomic med": {
+      "bmc_series": false,
+      "canonical_journal": "Mol Genet Genomic Med",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "mol microbiol": {
+      "bmc_series": false,
+      "canonical_journal": "Mol Microbiol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "mol syst biol": {
+      "bmc_series": false,
+      "canonical_journal": "Mol Syst Biol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "mol vis": {
+      "bmc_series": false,
+      "canonical_journal": "Mol Vis",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "molecular biology and evolution": {
+      "bmc_series": false,
+      "canonical_journal": "Molecular Biology and Evolution",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "molecular diagnostics": {
+      "bmc_series": false,
+      "canonical_journal": "Molecular Diagnostics",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "molecules": {
+      "bmc_series": false,
+      "canonical_journal": "Molecules",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "msphere": {
+      "bmc_series": false,
+      "canonical_journal": "mSphere",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "msystems": {
+      "bmc_series": false,
+      "canonical_journal": "mSystems",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "mycology": {
+      "bmc_series": false,
+      "canonical_journal": "Mycology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "n engl j med": {
+      "bmc_series": false,
+      "canonical_journal": "N Engl J Med",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nanosensors for smart cities": {
+      "bmc_series": false,
+      "canonical_journal": "Nanosensors for Smart Cities",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nar genomics and bioinformatics": {
+      "bmc_series": false,
+      "canonical_journal": "NAR genomics and bioinformatics",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nat commun": {
+      "bmc_series": false,
+      "canonical_journal": "Nature Communications",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nat genet": {
+      "bmc_series": false,
+      "canonical_journal": "Nature Genetics",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nat immunol": {
+      "bmc_series": false,
+      "canonical_journal": "Nature Immunology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nat mach intell": {
+      "bmc_series": false,
+      "canonical_journal": "Nat Mach Intell",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nat med": {
+      "bmc_series": false,
+      "canonical_journal": "Nat Med",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nat methods": {
+      "bmc_series": false,
+      "canonical_journal": "Nat Methods",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nat microbiol": {
+      "bmc_series": false,
+      "canonical_journal": "Nat Microbiol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nat sci sleep": {
+      "bmc_series": false,
+      "canonical_journal": "Nat Sci Sleep",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "natl sci rev": {
+      "bmc_series": false,
+      "canonical_journal": "Natl Sci Rev",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nature": {
+      "bmc_series": false,
+      "canonical_journal": "Nature",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nature biotechnology": {
+      "bmc_series": false,
+      "canonical_journal": "Nature biotechnology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nature cell biology": {
+      "bmc_series": false,
+      "canonical_journal": "Nature cell biology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nature communications": {
+      "bmc_series": false,
+      "canonical_journal": "Nature Communications",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nature medicine": {
+      "bmc_series": false,
+      "canonical_journal": "Nature Medicine",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nature methods": {
+      "bmc_series": false,
+      "canonical_journal": "Nature methods",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nature reviews. genetics": {
+      "bmc_series": false,
+      "canonical_journal": "Nature reviews. Genetics",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nature structural & molecular biology": {
+      "bmc_series": false,
+      "canonical_journal": "Nature structural & molecular biology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "neuroimage": {
+      "bmc_series": false,
+      "canonical_journal": "Neuroimage",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "neuroimage clin": {
+      "bmc_series": false,
+      "canonical_journal": "Neuroimage Clin",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "neuroimage rep": {
+      "bmc_series": false,
+      "canonical_journal": "Neuroimage Rep",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "new microbes new infect": {
+      "bmc_series": false,
+      "canonical_journal": "New Microbes New Infect",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "new phytol": {
+      "bmc_series": false,
+      "canonical_journal": "New Phytol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "npj biofilms microbiomes": {
+      "bmc_series": false,
+      "canonical_journal": "NPJ Biofilms Microbiomes",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "npj genom med": {
+      "bmc_series": false,
+      "canonical_journal": "NPJ Genom Med",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "npj parkinsons dis": {
+      "bmc_series": false,
+      "canonical_journal": "NPJ Parkinsons Dis",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nucl recept": {
+      "bmc_series": false,
+      "canonical_journal": "Nucl Recept",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nucleic acids res": {
+      "bmc_series": false,
+      "canonical_journal": "Nucleic Acids Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nucleic acids research": {
+      "bmc_series": false,
+      "canonical_journal": "Nucleic acids research",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "nutrients": {
+      "bmc_series": false,
+      "canonical_journal": "Nutrients",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "onco targets ther": {
+      "bmc_series": false,
+      "canonical_journal": "Onco Targets Ther",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "oncogenesis": {
+      "bmc_series": false,
+      "canonical_journal": "Oncogenesis",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "open forum infectious diseases": {
+      "bmc_series": false,
+      "canonical_journal": "Open forum infectious diseases",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "paediatr child health": {
+      "bmc_series": false,
+      "canonical_journal": "Paediatr Child Health",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "parasit vectors": {
+      "bmc_series": false,
+      "canonical_journal": "Parasit Vectors",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "parasites & vectors": {
+      "bmc_series": false,
+      "canonical_journal": "Parasites & vectors",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "parasitol res": {
+      "bmc_series": false,
+      "canonical_journal": "Parasitol Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "pathogens": {
+      "bmc_series": false,
+      "canonical_journal": "Pathogens",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "peerj": {
+      "bmc_series": false,
+      "canonical_journal": "PeerJ",
+      "publisher_group": "PeerJ",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "pharmaceuticals (basel)": {
+      "bmc_series": false,
+      "canonical_journal": "Pharmaceuticals (Basel)",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "pharmaceutics": {
+      "bmc_series": false,
+      "canonical_journal": "Pharmaceutics",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "philos trans r soc lond b biol sci": {
+      "bmc_series": false,
+      "canonical_journal": "Philos Trans R Soc Lond B Biol Sci",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "philosophical transactions of the royal society of london. series b, biological sciences": {
+      "bmc_series": false,
+      "canonical_journal": "Philosophical transactions of the Royal Society of London. Series B, Biological sciences",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plant biotechnol j": {
+      "bmc_series": false,
+      "canonical_journal": "Plant Biotechnol J",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plant cell": {
+      "bmc_series": false,
+      "canonical_journal": "Plant Cell",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plant divers": {
+      "bmc_series": false,
+      "canonical_journal": "Plant Divers",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plant genome": {
+      "bmc_series": false,
+      "canonical_journal": "Plant Genome",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plant j": {
+      "bmc_series": false,
+      "canonical_journal": "Plant J",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plants (basel)": {
+      "bmc_series": false,
+      "canonical_journal": "Plants (Basel)",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "plos biol": {
+      "bmc_series": false,
+      "canonical_journal": "PLOS Biology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plos biology": {
+      "bmc_series": false,
+      "canonical_journal": "PLOS Biology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plos comput biol": {
+      "bmc_series": false,
+      "canonical_journal": "PLOS Computational Biology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plos computational biology": {
+      "bmc_series": false,
+      "canonical_journal": "PLOS Computational Biology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plos curr": {
+      "bmc_series": false,
+      "canonical_journal": "PLoS Curr",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plos genet": {
+      "bmc_series": false,
+      "canonical_journal": "PLOS Genetics",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plos genetics": {
+      "bmc_series": false,
+      "canonical_journal": "PLOS Genetics",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plos glob public health": {
+      "bmc_series": false,
+      "canonical_journal": "PLOS Glob Public Health",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plos med": {
+      "bmc_series": false,
+      "canonical_journal": "PLOS Medicine",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plos medicine": {
+      "bmc_series": false,
+      "canonical_journal": "PLOS Medicine",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plos negl trop dis": {
+      "bmc_series": false,
+      "canonical_journal": "PLOS Neglected Tropical Diseases",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plos neglected tropical diseases": {
+      "bmc_series": false,
+      "canonical_journal": "PLOS Neglected Tropical Diseases",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plos one": {
+      "bmc_series": false,
+      "canonical_journal": "PLOS ONE",
+      "publisher_group": "PLOS ONE",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "plos pathog": {
+      "bmc_series": false,
+      "canonical_journal": "PLOS Pathogens",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "plos pathogens": {
+      "bmc_series": false,
+      "canonical_journal": "PLOS Pathogens",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "pnas nexus": {
+      "bmc_series": false,
+      "canonical_journal": "PNAS Nexus",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "poult sci": {
+      "bmc_series": false,
+      "canonical_journal": "Poult Sci",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "preprint / working manuscript draft": {
+      "bmc_series": false,
+      "canonical_journal": "Preprint / Working Manuscript Draft",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "proc biol sci": {
+      "bmc_series": false,
+      "canonical_journal": "Proc Biol Sci",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "proc natl acad sci u s a": {
+      "bmc_series": false,
+      "canonical_journal": "PNAS",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "proceedings of the national academy of sciences of the united states of america": {
+      "bmc_series": false,
+      "canonical_journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "proceedings. biological sciences": {
+      "bmc_series": false,
+      "canonical_journal": "Proceedings. Biological sciences",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "protein cell": {
+      "bmc_series": false,
+      "canonical_journal": "Protein Cell",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "psychiatry investig": {
+      "bmc_series": false,
+      "canonical_journal": "Psychiatry Investig",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "psychol med": {
+      "bmc_series": false,
+      "canonical_journal": "Psychol Med",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "psychophysiology": {
+      "bmc_series": false,
+      "canonical_journal": "Psychophysiology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "r soc open sci": {
+      "bmc_series": false,
+      "canonical_journal": "R Soc Open Sci",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "reference module in biomedical sciences": {
+      "bmc_series": false,
+      "canonical_journal": "Reference Module in Biomedical Sciences",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "reprod biol endocrinol": {
+      "bmc_series": false,
+      "canonical_journal": "Reprod Biol Endocrinol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "reprod fertil": {
+      "bmc_series": false,
+      "canonical_journal": "Reprod Fertil",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "respir res": {
+      "bmc_series": false,
+      "canonical_journal": "Respir Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "retrovirology": {
+      "bmc_series": false,
+      "canonical_journal": "Retrovirology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "rev assoc med bras (1992)": {
+      "bmc_series": false,
+      "canonical_journal": "Rev Assoc Med Bras (1992)",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "rna": {
+      "bmc_series": false,
+      "canonical_journal": "RNA",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "rna biology": {
+      "bmc_series": false,
+      "canonical_journal": "RNA biology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "rsc adv": {
+      "bmc_series": false,
+      "canonical_journal": "RSC Adv",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "sci adv": {
+      "bmc_series": false,
+      "canonical_journal": "Sci Adv",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "sci data": {
+      "bmc_series": false,
+      "canonical_journal": "Sci Data",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "sci rep": {
+      "bmc_series": false,
+      "canonical_journal": "Scientific Reports",
+      "publisher_group": "Scientific Reports",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "sci total environ": {
+      "bmc_series": false,
+      "canonical_journal": "Sci Total Environ",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "sci transl med": {
+      "bmc_series": false,
+      "canonical_journal": "Sci Transl Med",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "science": {
+      "bmc_series": false,
+      "canonical_journal": "Science",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "science (new york, n.y.)": {
+      "bmc_series": false,
+      "canonical_journal": "Science (New York, N.Y.)",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "science advances": {
+      "bmc_series": false,
+      "canonical_journal": "Science advances",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "science translational medicine": {
+      "bmc_series": false,
+      "canonical_journal": "Science translational medicine",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "scientific data": {
+      "bmc_series": false,
+      "canonical_journal": "Scientific data",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "scientific reports": {
+      "bmc_series": false,
+      "canonical_journal": "Scientific Reports",
+      "publisher_group": "Scientific Reports",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "semin pediatr infect dis": {
+      "bmc_series": false,
+      "canonical_journal": "Semin Pediatr Infect Dis",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "skelet muscle": {
+      "bmc_series": false,
+      "canonical_journal": "Skelet Muscle",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "small methods": {
+      "bmc_series": false,
+      "canonical_journal": "Small Methods",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "summit on translational bioinformatics": {
+      "bmc_series": false,
+      "canonical_journal": "Summit on translational bioinformatics",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "the journal of infectious diseases": {
+      "bmc_series": false,
+      "canonical_journal": "The Journal of infectious diseases",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "the korean journal of internal medicine": {
+      "bmc_series": false,
+      "canonical_journal": "The Korean Journal of Internal Medicine",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "the new england journal of medicine": {
+      "bmc_series": false,
+      "canonical_journal": "The New England journal of medicine",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "the open aids journal": {
+      "bmc_series": false,
+      "canonical_journal": "The open AIDS journal",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "the role of animals in emerging viral diseases": {
+      "bmc_series": false,
+      "canonical_journal": "The Role of Animals in Emerging Viral Diseases",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "theor appl genet": {
+      "bmc_series": false,
+      "canonical_journal": "Theor Appl Genet",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "ther adv musculoskelet dis": {
+      "bmc_series": false,
+      "canonical_journal": "Ther Adv Musculoskelet Dis",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "theranostics": {
+      "bmc_series": false,
+      "canonical_journal": "Theranostics",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "transbound emerg dis": {
+      "bmc_series": false,
+      "canonical_journal": "Transbound Emerg Dis",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "transl oncol": {
+      "bmc_series": false,
+      "canonical_journal": "Transl Oncol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "transl psychiatry": {
+      "bmc_series": false,
+      "canonical_journal": "Transl Psychiatry",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "translational psychiatry": {
+      "bmc_series": false,
+      "canonical_journal": "Translational psychiatry",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "tumori": {
+      "bmc_series": false,
+      "canonical_journal": "Tumori",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "tumour virus res": {
+      "bmc_series": false,
+      "canonical_journal": "Tumour Virus Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "vaccine": {
+      "bmc_series": false,
+      "canonical_journal": "Vaccine",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "vaccines (basel)": {
+      "bmc_series": false,
+      "canonical_journal": "Vaccines (Basel)",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "vet immunol immunopathol": {
+      "bmc_series": false,
+      "canonical_journal": "Vet Immunol Immunopathol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "vet microbiol": {
+      "bmc_series": false,
+      "canonical_journal": "Vet Microbiol",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "vet sci": {
+      "bmc_series": false,
+      "canonical_journal": "Vet Sci",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "viral ecology": {
+      "bmc_series": false,
+      "canonical_journal": "Viral Ecology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "viral genome replication": {
+      "bmc_series": false,
+      "canonical_journal": "Viral Genome Replication",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "virol j": {
+      "bmc_series": false,
+      "canonical_journal": "Virol J",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "virology": {
+      "bmc_series": false,
+      "canonical_journal": "Virology",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "virulence": {
+      "bmc_series": false,
+      "canonical_journal": "Virulence",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "virus as populations": {
+      "bmc_series": false,
+      "canonical_journal": "Virus as Populations",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "virus evol": {
+      "bmc_series": false,
+      "canonical_journal": "Virus Evolution",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "virus evolution": {
+      "bmc_series": false,
+      "canonical_journal": "Virus Evolution",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "virus genes": {
+      "bmc_series": false,
+      "canonical_journal": "Virus Genes",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "virus res": {
+      "bmc_series": false,
+      "canonical_journal": "Virus Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "viruses": {
+      "bmc_series": false,
+      "canonical_journal": "Viruses",
+      "publisher_group": "MDPI",
+      "strict_megajournal": true,
+      "venue_tier": "Megajournal"
+    },
+    "wellcome open res": {
+      "bmc_series": false,
+      "canonical_journal": "Wellcome Open Res",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "yeast": {
+      "bmc_series": false,
+      "canonical_journal": "Yeast",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "yonsei med j": {
+      "bmc_series": false,
+      "canonical_journal": "Yonsei Med J",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    },
+    "zookeys": {
+      "bmc_series": false,
+      "canonical_journal": "Zookeys",
+      "publisher_group": "Selective / Society / Academic",
+      "strict_megajournal": false,
+      "venue_tier": "Selective / Established"
+    }
+  },
+  "schema_version": 1
+}

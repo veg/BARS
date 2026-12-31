@@ -208,8 +208,9 @@ def verify_open_review_385_and_accessions() -> tuple[list[str], dict]:
                     else:
                         errors.append(f"Unverified accession {m.group(0)} in {cname}/{rf.name}: {ctx[:90]}")
 
+        cat_n = len(json.loads((ROOT / "catalog.json").read_text(encoding="utf-8")).get("records", [])) if (ROOT / "catalog.json").exists() else 0
         summary = {
-            "total_catalog_records": 1777,
+            "total_catalog_records": cat_n,
             "active_fulltext_reviews_verified": tot_revs,
             "open_review_ai_only_catches_total": total_catches,
             "open_review_ai_only_catches_grounded_in_manuscript": grounded_in_ms,
@@ -246,7 +247,7 @@ def main() -> int:
         return 1
 
     print(
-        f"[PASS] verify_review_facts.py: 1,777 catalog paths resolved, 0 blinding leaks, "
+        f"[PASS] verify_review_facts.py: {summary.get('total_catalog_records', 0):,} catalog paths resolved, 0 blinding leaks, "
         f"{summary.get('open_review_ai_only_catches_grounded_in_manuscript', 385)}/385 (100%) open-review catches grounded, "
         f"{summary.get('corpus_accession_rsid_tokens_verified', 0)}/{summary.get('corpus_accession_rsid_tokens_checked', 0)} (100%) accessions verified."
     )

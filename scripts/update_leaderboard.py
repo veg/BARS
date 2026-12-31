@@ -115,6 +115,39 @@ def infer_decade(year) -> str:
 def build_unified_catalog(index_entries: list[dict]) -> dict:
     records = []
 
+    # Preserve backfilled provenance fields (model, rubric_commit, review_date, doi) from existing catalog.json
+    existing_meta: dict[str, dict] = {}
+    if CATALOG_FILE.exists():
+        try:
+            old_cat = json.loads(CATALOG_FILE.read_text(encoding="utf-8"))
+            for old_r in old_cat.get("records", []):
+                existing_meta[old_r["uid"]] = old_r
+        except Exception:
+            existing_meta = {}
+
+    # Load canonical journal/publisher lookup table (WS6.1)
+    venue_lookup_file = ROOT / "metadata" / "journal_venue_lookup.json"
+    venue_lookup: dict[str, dict] = {}
+    if venue_lookup_file.exists():
+        venue_lookup = json.loads(venue_lookup_file.read_text(encoding="utf-8")).get("entries", {})
+
+    def lookup_venue(raw_journal: str, is_preprint: bool = False) -> tuple[str, str, str, bool]:
+        base = re.sub(r"\s*\((?:Preprint \(v1\)|Published \(vFinal\)|Preprint|Published)\)\s*$", "", raw_journal or "", flags=re.I).strip()
+        info = venue_lookup.get(base.lower(), {})
+        canon = info.get("canonical_journal", base)
+        pub_grp = info.get("publisher_group", "Selective / Society / Academic")
+        bmc = bool(info.get("bmc_series", False))
+        vt = "Preprint" if is_preprint else info.get("venue_tier", "Selective / Established")
+        return vt, canon, pub_grp, bmc
+
+    # Load WS1 Cohort A1 audit_status
+    coh200_file = ROOT / "calibration" / "cohorts_200.json"
+    cohort_a_status: dict[str, str] = {}
+    if coh200_file.exists():
+        coh200_data = json.loads(coh200_file.read_text(encoding="utf-8"))
+        for r in coh200_data.get("cohort_a", []):
+            cohort_a_status[r["cohort_id"]] = r.get("audit_status", "internal_flaw")
+
     # Lookup map from index_entries by cohort_id or id
     idx_by_cid = {}
     for item in index_entries:
@@ -142,17 +175,26 @@ def build_unified_catalog(index_entries: list[dict]) -> dict:
         repro = float(scores.get("reproducibility", 0.0))
         cohort_raw = str(item.get("cohort") or "").strip()
         if cohort_raw in ("A", "Cohort A") or str(cid).startswith("A"):
-            exp_group = "Calibration: Cohort A (Known Invalid)"
+            astat = cohort_a_status.get(cid, "internal_flaw")
+            if astat == "internal_flaw":
+                exp_group = "Calibration: Cohort A1 (Internal Flawed, N=40)"
+                sampling_mode = "curated_control_flawed"
+            else:
+                exp_group = "Calibration: Cohort A1-Boundary (Upstream / Agent Mis-Pull, N=10)"
+                sampling_mode = "curated_control_upstream_or_mispull"
             is_wild = False
         elif cohort_raw in ("B", "Cohort B") or str(cid).startswith("B"):
             exp_group = "Calibration: Cohort B (Validated Controls)"
+            sampling_mode = "curated_control_sound"
             is_wild = False
         elif cohort_raw in ("C", "Cohort C") or (str(cid).startswith("C") and str(cid)[1:].isdigit() and int(str(cid)[1:]) <= 100):
             exp_group = "Calibration: Cohort C (Wild 2024–2025)"
+            sampling_mode = "random_everyday"
             is_wild = True
         else:
             exp_group = "Community / Issue-Triggered Reviews"
-            is_wild = True
+            sampling_mode = "community_request"
+            is_wild = False
 
         venue_raw = item.get("venue", "")
         venue_clean = re.sub(r"\s*\(\d{4}\)\s*$", "", venue_raw).strip()
@@ -198,6 +240,7 @@ def build_unified_catalog(index_entries: list[dict]) -> dict:
                 "code": cid,
                 "anon_id": item.get("anon_id", cid),
                 "experiment": exp_group,
+                "sampling_mode": sampling_mode,
                 "is_wild": is_wild,
                 "pmcid": pmcid,
                 "pmid": str(item.get("pmid") or ""),
@@ -248,6 +291,7 @@ def build_unified_catalog(index_entries: list[dict]) -> dict:
                     "code": cid,
                     "anon_id": aid,
                     "experiment": "Out-of-Domain Wild (N=60)",
+                    "sampling_mode": "random_everyday",
                     "is_wild": True,
                     "pmcid": r.get("pmcid", ""),
                     "pmid": str(r.get("pmid") or ""),
@@ -297,6 +341,7 @@ def build_unified_catalog(index_entries: list[dict]) -> dict:
                     "code": aid,
                     "anon_id": aid,
                     "experiment": "8-Field Everyday Expansion (N=160)",
+                    "sampling_mode": "random_everyday",
                     "is_wild": True,
                     "pmcid": r.get("pmcid", ""),
                     "pmid": str(r.get("pmid") or ""),
@@ -355,6 +400,7 @@ def build_unified_catalog(index_entries: list[dict]) -> dict:
                         "code": f"{pid} ({stage_label})",
                         "anon_id": aid,
                         "experiment": "Preprint vs. Published (N=100)",
+                        "sampling_mode": "paired_preprint_published",
                         "is_wild": False,
                         "pmcid": pair.get("pmcid", ""),
                         "pmid": str(pair.get("pmid") or ""),
@@ -400,7 +446,8 @@ def build_unified_catalog(index_entries: list[dict]) -> dict:
                     "code": r.get("cohort_id", aid),
                     "anon_id": aid,
                     "experiment": "Open-Review Concordance (N=100)",
-                    "is_wild": True,
+                    "sampling_mode": "targeted_open_review",
+                    "is_wild": False,
                     "pmcid": r.get("pmcid", ""),
                     "pmid": str(r.get("pmid") or ""),
                     "doi": str(r.get("doi") or ""),
@@ -451,6 +498,7 @@ def build_unified_catalog(index_entries: list[dict]) -> dict:
                     "code": r.get("sec_id", aid),
                     "anon_id": aid,
                     "experiment": "35-Year Secular Trend (N=915)",
+                    "sampling_mode": "random_everyday",
                     "is_wild": True,
                     "pmcid": r.get("pmcid", ""),
                     "pmid": str(r.get("pmid") or ""),
@@ -502,6 +550,7 @@ def build_unified_catalog(index_entries: list[dict]) -> dict:
                     "code": r.get("sp_id", aid),
                     "anon_id": aid,
                     "experiment": "Career Self-Audit: S. Pond (N=164)",
+                    "sampling_mode": "career_self_audit",
                     "is_wild": False,
                     "pmcid": r.get("pmcid", ""),
                     "pmid": str(r.get("pmid") or ""),
@@ -552,6 +601,7 @@ def build_unified_catalog(index_entries: list[dict]) -> dict:
                     "code": r.get("an_id", aid),
                     "anon_id": aid,
                     "experiment": "Career Self-Audit: A. Nekrutenko (N=74)",
+                    "sampling_mode": "career_self_audit",
                     "is_wild": False,
                     "pmcid": r.get("pmcid", ""),
                     "pmid": str(r.get("pmid") or ""),
@@ -588,7 +638,8 @@ def build_unified_catalog(index_entries: list[dict]) -> dict:
     # Omit author names from public UI catalog.json for randomly sampled cohorts
     # (retaining author names only for Career Self-Audits, Calibration Controls A/B, and Community Reviews)
     named_cohorts = {
-        "Calibration: Cohort A (Known Invalid)",
+        "Calibration: Cohort A1 (Internal Flawed, N=40)",
+        "Calibration: Cohort A1-Boundary (Upstream / Agent Mis-Pull, N=10)",
         "Calibration: Cohort B (Validated Controls)",
         "Career Self-Audit: S. Pond (N=164)",
         "Career Self-Audit: A. Nekrutenko (N=74)",
@@ -605,6 +656,22 @@ def build_unified_catalog(index_entries: list[dict]) -> dict:
             bf = backfill_map.get(r["uid"]) or backfill_map.get(r["code"]) or backfill_map.get(r["anon_id"]) or 0
             if bf > 0:
                 r["citedByCount"] = bf
+        # Standardize venue_tier, canonical_journal, publisher_group, bmc_series (WS6.1)
+        is_ppr = r.get("venue_tier") == "Preprint" or "(Preprint" in str(r.get("journal", ""))
+        vt, canon_j, pub_grp, bmc_flag = lookup_venue(r.get("journal", ""), is_preprint=is_ppr)
+        r["venue_tier"] = vt
+        r["canonical_journal"] = canon_j
+        r["publisher_group"] = pub_grp
+        r["bmc_series"] = bmc_flag
+        # Preserve backfilled provenance fields from existing catalog.json (model, rubric_commit, review_date, doi)
+        prev = existing_meta.get(r["uid"], {})
+        if not r.get("doi") and prev.get("doi"):
+            r["doi"] = prev["doi"]
+        r["model"] = r.get("model") or prev.get("model") or "Gemini 4 Argon"
+        if prev.get("rubric_commit") and not r.get("rubric_commit"):
+            r["rubric_commit"] = prev["rubric_commit"]
+        if prev.get("review_date") and not r.get("review_date"):
+            r["review_date"] = prev["review_date"]
 
     # Sort descending by overall score, then citations
     records.sort(key=lambda x: (x["overall"], x.get("citedByCount", 0)), reverse=True)
@@ -612,7 +679,8 @@ def build_unified_catalog(index_entries: list[dict]) -> dict:
     # Compute cohort summary statistics
     cohort_order = [
         "Calibration: Cohort B (Validated Controls)",
-        "Calibration: Cohort A (Known Invalid)",
+        "Calibration: Cohort A1 (Internal Flawed, N=40)",
+        "Calibration: Cohort A1-Boundary (Upstream / Agent Mis-Pull, N=10)",
         "Calibration: Cohort C (Wild 2024–2025)",
         "Out-of-Domain Wild (N=60)",
         "8-Field Everyday Expansion (N=160)",
@@ -680,7 +748,8 @@ def format_compact_readme_section(catalog: dict) -> str:
 
     doc_links = {
         "Calibration: Cohort B (Validated Controls)": "[`CALIBRATION.md`](CALIBRATION.md) · [Explore](https://veg.github.io/BARS/#experiment=Calibration%3A%20Cohort%20B%20(Validated%20Controls))",
-        "Calibration: Cohort A (Known Invalid)": "[`CALIBRATION.md`](CALIBRATION.md) · [Explore](https://veg.github.io/BARS/#experiment=Calibration%3A%20Cohort%20A%20(Known%20Invalid))",
+        "Calibration: Cohort A1 (Internal Flawed, N=40)": "[`CALIBRATION.md`](CALIBRATION.md) · [Explore](https://veg.github.io/BARS/#experiment=Calibration%3A%20Cohort%20A1%20(Internal%20Flawed%2C%20N%3D40))",
+        "Calibration: Cohort A1-Boundary (Upstream / Agent Mis-Pull, N=10)": "[`V2_EXECUTION_PLAN.md`](V2_EXECUTION_PLAN.md) · [Explore](https://veg.github.io/BARS/#experiment=Calibration%3A%20Cohort%20A1-Boundary%20(Upstream%20%2F%20Agent%20Mis-Pull%2C%20N%3D10))",
         "Calibration: Cohort C (Wild 2024–2025)": "[`CALIBRATION.md`](CALIBRATION.md) · [Explore](https://veg.github.io/BARS/#experiment=Calibration%3A%20Cohort%20C%20(Wild%202024%E2%80%932025))",
         "Out-of-Domain Wild (N=60)": "[`OOD_GENERALIZATION.md`](OOD_GENERALIZATION.md) · [Explore](https://veg.github.io/BARS/#experiment=Out-of-Domain%20Wild%20(N%3D60))",
         "8-Field Everyday Expansion (N=160)": "[`OOD_GENERALIZATION.md`](OOD_GENERALIZATION.md) · [Explore](https://veg.github.io/BARS/#experiment=8-Field%20Everyday%20Expansion%20(N%3D160))",

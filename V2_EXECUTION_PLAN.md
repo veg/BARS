@@ -25,7 +25,8 @@
 | **WS4** | Clean from-scratch re-runs of 75 URL-affected reviews & recognition metrics | Z. Hensel (PubPeer `#3`/`#5`, bioRxiv `Y76oOPlMEfGW9pvJ1jTCGg`, Dec 2026) | `archive/v1_posthoc_url_75/`, 75 fresh `Neon` re-runs, `"header-de-identified"` terminology, Discussion agent-failure guardrail |
 | **WS5** | Consequentiality stratification of 385 open-review AI-only catches | Z. Hensel (Dec 2026) | 3-tier severity table + stratified `n = 50` human audit in Experiment 4 & Table S3 |
 | **WS6** | `catalog.json` hygiene, ISSN venue mapping & era-stratified analyses | P. Avasthi ([`doi:10.5281/zenodo.24026815`](https://doi.org/10.5281/zenodo.24026815)) | Patched `update_leaderboard.py` (CI green), `sampling_mode`, `metadata/journal_venue_lookup.json`, era-stratified Fig. 6 & Tables S4/S6 |
-| **WS7** | Public thread closure, `MANUSCRIPT_META_V2` blinded gate & release | All correspondents; GitHub Issues `#27–#36` | PubPeer/bioRxiv replies, Issue closures, blinded BARS v2 self-audit on compiled PDFs, bioRxiv v2 upload |
+| **WS7** | Forensic AI-auditing vs. epistemic peer-review framing | Public policy context (Dec 2026 NIH/ORI & automated fraud sweeps) | Dedicated Introduction + Discussion contrast in `main.tex` separating BARS from fraud-hunting sweeps |
+| **WS8** | Public thread closure, `MANUSCRIPT_META_V2` blinded gate & release | All correspondents; GitHub Issues `#27–#36` | PubPeer/bioRxiv replies, Issue closures, blinded BARS v2 self-audit on compiled PDFs, bioRxiv v2 upload |
 
 ---
 
@@ -57,10 +58,10 @@
 
 | Cohort A1 Stratum | `N_A1` | Mean A1 | ROC-AUC (vs. B1) | `Se (<5.0)` | `Se (<6.0)` | `Se (<6.5)` |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Raw agent-nominated Cohort A1 | 50 | 4.42 | 0.9688 | 66.0% | 76.0% | 80.0% |
-| Excl. Berg & Coop 2014 (`A24`) only | 49 | 4.33 | 0.9816 | 67.3% | 77.6% | 81.6% |
-| Excl. 3 GIANT upstream papers (`A11, A23, A24`) | 47 | 4.18 | 0.9857 | 70.2% | 80.9% | 85.1% |
-| Excl. upstream (`7`) + agent mis-pulls (`A35, A36, A42`) | **40** | **3.69** | **0.9952** | **82.5%** | **95.0%** | **97.5%** |
+| Raw agent-nominated Cohort A1 | 50 | 4.42 | 0.9662 | 66.0% | 76.0% | 80.0% |
+| Excl. Berg & Coop 2014 (`A24`) only | 49 | 4.33 | 0.9780 | 67.3% | 77.6% | 81.6% |
+| Excl. 3 GIANT upstream papers (`A11, A23, A24`) | 47 | 4.18 | 0.9832 | 70.2% | 80.9% | 85.1% |
+| Excl. upstream (`7`) + agent mis-pulls (`A35, A36, A42`) | **40** | **3.68** | **0.9952** | **82.5%** | **95.0%** | **97.5%** |
 
 **Actions:**
 - Remove `A24` (Berg & Coop 2014), `A11` (Field et al. 2016), `A23` (Turchin et al. 2012), and the 3 mis-pulled papers (`A35, A36, A42`) from the `"Flawed Controls"` label and from any text implying methodological errors or refutation of the underlying frameworks.
@@ -150,7 +151,17 @@
 
 ---
 
-## WS7 — Public Thread Closure, `MANUSCRIPT_META_V2` Blinded Gate & Release Checklist
+## WS7 — Forensic AI-Auditing vs. Blinded Epistemic Peer Review
+
+**Context & motivation:** Automated literature-auditing initiatives have proliferated across metascience and policy—from rule-based numeric checks (`statcheck`, `GRIM`) and image-duplication scanners to crowdsourced LLM error hunts (*Black Spatula Project*, *YesNoError*) and December 2026 repository-scale sweeps for pseudorandom-number-generator (`np.random.seed(42)`) outputs and duplicated tables (*Blacklight Science*, *Science Audit*), which prompted NIH Director Jay Bhattacharya's December 2026 pledge of Office of Research Integrity (ORI) fraud referrals and grant clawbacks. In v2 `paper/main.tex` (Introduction and Discussion), we explicitly distinguish BARS from these forensic fraud-hunting efforts across three dimensions:
+
+1. **Epistemic validity vs. misconduct detection:** Forensic sweeps target *data fabrication, synthetic placeholders, duplicated numbers, or arithmetic typos*. BARS does not hunt for fraud or inspect raw spreadsheets and images for PRNG seeds; a low BARS score diagnoses methodological, statistical, control, or claim-alignment defects rather than misconduct. Studies built on 100% authentic, honestly collected measurements still fail (`<5.0`) when they pseudoreplicate single-cell observations across two patients, omit negative extraction controls, leak test information, or claim clinical efficacy from unvalidated docking—explaining why 54% of recent open-access papers fail on core rigor, orders of magnitude above the small fraction attributable to deliberate fraud.
+2. **Calibrated specificity and header-de-identification vs. uncalibrated dragnets:** Uncalibrated "find flaws" LLM sweeps suffer 25%–29% false-positive rates on clean clinical trials (*Brian et al.* 2026) and risk reputational collateral damage when unverified public dumps conflate benign simulation/placeholder artifacts with falsification. BARS operates under header-de-identification and is anchored to **0% false rejections (`<5.0`) on verified Sound Controls** (`100%` specificity).
+3. **Constructive, confidential pre-publication quality floor vs. punitive post-publication enforcement:** Rather than retrospective "gotcha" sweeps aimed at retractions or ORI clawbacks, BARS serves as a 4-cent confidential pre-submission and editorial quality floor providing five actionable *WHY/WHAT/HOW* fixes using the authors' existing data (illustrated by our 238-paper career self-audit and `MANUSCRIPT_META` self-audit). Punitive enforcement against rare bad actors cannot solve an ecosystem incentive problem driven by megajournal volume and formulaic study templates.
+
+---
+
+## WS8 — Public Thread Closure, `MANUSCRIPT_META_V2` Blinded Gate & Release Checklist
 
 1. **Automated CI gate (all green before tagging `v2.0`):**
    - `python3 -m py_compile scripts/*.py`

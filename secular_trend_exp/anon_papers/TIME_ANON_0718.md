@@ -1,6 +1,8 @@
-# Anonymous Manuscript ID: TIME_ANON_0718
+# PMC12290511 ([YEAR])
+**Title:** Newly Developed Structure-Based Methods Do Not Outperform Standard Sequence-Based Methods for Large-Scale Phylogenomics.
+**Authors:** Mutti G, Ocaña-Pallarès E, Gabaldón T.
+**Journal:** Mol Biol Evol ([YEAR]) | **PMID:** 40580945
 
-*(All identifying metadata, author names, journal titles, DOIs, and publication/citation calendar years have been scrubbed for temporally blinded review.)*
 
 ## Abstract
 
@@ -49,7 +51,7 @@ Part : the trimmed alignments from LG and 3Di were concatenated and used as inpu
 
 For computational reasons, we subsampled 1,000 random seeds, filtered those with <4 common hits, and proceeded with inferring 32 phylogenies per seed (four target sets per eight tree reconstruction methods). We compared the accuracy of each gene tree reconstruction method according to three different metrics (see supplementary methods, Supplementary Material online for details).
 
-All the scripts used in this project were developed as a reproducible and customizable pipeline in Snakemake ( Mölder et al. [YEAR] ) available at [GITHUB_REPO_REDACTED] . These analyses can be reproduced with any taxon set present in UniProt. Check the supplementary methods, Supplementary Material online for additional information.
+All the scripts used in this project were developed as a reproducible and customizable pipeline in Snakemake ( Mölder et al. [YEAR] ) available at [CODE_REPO_REDACTED] . These analyses can be reproduced with any taxon set present in UniProt. Check the supplementary methods, Supplementary Material online for additional information.
 
 
 ## Divergences Between BlastP and Foldseek
@@ -87,14 +89,30 @@ As done in Moi et al. ([YEAR]) , we assessed ultrametricity (measured as the var
 Before the development of AlphaFold, structural protein data was scarce, especially for non-model species ( supplementary fig. S4, Supplementary Material online). Following the AlphaFold revolution, phylogenomic analyses based on structural information are now possible thanks to tools such as Foldseek and Foldtree. Despite this being a very important achievement, our results altogether point out that structure-based methods still do not outperform the standard sequence-based tools for large-scale phylogenetics, particularly in the phylogenetic reconstruction step. The potential of the structure-based tool Foldseek to detect highly-divergent homologs in the “twilight zone” ( Fig. 2a ) could be of particular interest when protein sequences provide limited resolution for homology search ( Himmel et al. [YEAR] ; Köstlbacher et al. [YEAR] ). However, its usage comes with the risk of missing sequences detected as homologs by Blast (BlastP singletons ), which are more phylogenetically proximal to the seed sequence than Foldseek singletons ( Fig. 2g ; supplementary fig. S2d, Supplementary Material online). Regarding gene tree reconstruction, the ML sequence-based method performed better than FT , even when run on the set of structural homologs identified by Foldseek ( Fig. 3 ). While ML sequence-based performed much better than ML structure-based for tree reconstruction, few differences in performance were observed between sequence and structure-based tree distance methods ( Fig. 3 ). This suggests that future improvements either in the recoding of structural information ( Edgar [YEAR] ) and/or in ML implementations of structure-based tree reconstruction methods ( Garg and Hochberg [YEAR] ; Puente-Lelievre et al. [YEAR] ) could eventually lead structure-based methods to surpass sequence-based methods in large-scale phylogenomics.
 
 
+## Contributor Information
+
+Giacomo Mutti, Barcelona Supercomputing Centre (BSC-CNS), Barcelona 08034, Spain; Institute for Research in Biomedicine (IRB Barcelona), The Barcelona Institute of Science and Technology, Barcelona 08028, Spain.
+
+Eduard Ocaña-Pallarès, Barcelona Supercomputing Centre (BSC-CNS), Barcelona 08034, Spain; Institute for Research in Biomedicine (IRB Barcelona), The Barcelona Institute of Science and Technology, Barcelona 08028, Spain; Institut de Biologia Evolutiva (CSIC-Universitat Pompeu Fabra), Barcelona, Spain.
+
+Toni Gabaldón, Barcelona Supercomputing Centre (BSC-CNS), Barcelona 08034, Spain; Institute for Research in Biomedicine (IRB Barcelona), The Barcelona Institute of Science and Technology, Barcelona 08028, Spain; Catalan Institution for Research and Advanced Studies (ICREA), Barcelona, Spain; CIBER de Enfermedades Infecciosas, Instituto de Salud Carlos III, Madrid, Spain.
+
+Supplementary material is available at Molecular Biology and Evolution online.
+
+G.M. received a predoctoral fellowship from the ‘la Caixa’ Foundation (LCF/BQ/DI22/11940014). E.O.-P. acknowledges support from FJC2021-046869-I funded by MCIN/AEI/10.13039/501100011033 and by “European Union NextGenerationEU/PRTR”, as well as from the Beatriu de Pinós programme (BP [YEAR], file number BP 00075). E.O.-P. also acknowledges that the project that gave rise to these results received the support of a fellowship from the “la Caixa” Foundation (ID 100010434). The fellowship code is “LCF/BQ/PI24/12040009”. T.G. acknowledges support from the Spanish Ministry of Science and Innovation (grant numbers PID2021-126067NB-I00, CPP2021-008552, PCI2022-135066-2, and PDC2022-133266-I00), cofounded by ERDF “A way of making Europe”, as well as support from the Agència de Gestió d'Ajuts Universitaris i de Recercadd (AGAUR) (grant number SGR01551), European Union's Horizon [YEAR] research and innovation programme (grant number ERC-[YEAR]-724173); Gordon and Betty Moore Foundation (grant number GBMF9742); “la Caixa” foundation (grant number LCF/PR/HR21/00737), and Instituto de Salud Carlos III (IMPACT grant IMP/00019 and CIBERINFEC CB21/13/00061-ISCIII-SGEFI/ERDF).
+
+
 ## Data Availability
 
-All the data is already publicly available. The code used in this project, including how to recreate the same dataset and figures, is available at [GITHUB_REPO_REDACTED] .
+All the data is already publicly available. The code used in this project, including how to recreate the same dataset and figures, is available at [CODE_REPO_REDACTED] .
 
 
 ## Associated Data
 
 
+## Supplementary Materials
+
+
 ## Data Availability Statement
 
-All the data is already publicly available. The code used in this project, including how to recreate the same dataset and figures, is available at [GITHUB_REPO_REDACTED] .
+All the data is already publicly available. The code used in this project, including how to recreate the same dataset and figures, is available at [CODE_REPO_REDACTED] .

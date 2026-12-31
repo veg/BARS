@@ -66,6 +66,6 @@ Any restrictions to use by non-academics None
 
 ## Additional file
 
-Additional file 1 Latest release of source code. A zip file of the source code from release 0.1.8. Accessed 4 May 2018. (ZIP 3513 kb)
+Additional file 1 Latest release of source code. A zip file of the source code from release 0.1.8. Accessed 4 May [YEAR]. (ZIP 3513 kb)
 
-Latest release of source code. A zip file of the source code from release 0.1.8. Accessed 4 May 2018. (ZIP 3513 kb)
+Latest release of source code. A zip file of the source code from release 0.1.8. Accessed 4 May [YEAR]. (ZIP 3513 kb)

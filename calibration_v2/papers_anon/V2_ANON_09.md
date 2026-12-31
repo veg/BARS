@@ -1,0 +1,155 @@
+# De-Identified Manuscript `V2_ANON_09`
+**Title:** [REDACTED FOR BLINDED REVIEW]
+**Authors:** [REDACTED FOR BLINDED REVIEW]
+**Venue / Year:** [REDACTED FOR BLINDED REVIEW]
+
+## Abstract
+To evaluate the efficacy and safety of anrikefon (formerly known as HSK21542), a novel selective peripherally restricted kappa opioid receptor agonist, in patients with chronic kidney disease associated pruritus.
+Multicentre, double blind, randomised placebo controlled phase 3 trial.
+50 centres in China, June 2022 to June 2024.
+652 patients with moderate to severe CKD associated pruritus undergoing haemodialysis were screened: 545 were randomly assigned (1:1 ratio) to receive either anrikefon (n=275) or placebo (n=270).
+Intravenous anrikefon (0.3 μg/kg body weight) or placebo three times weekly for 12 weeks, followed by an optional open label extension phase with anrikefon treatment for 40 weeks.
+The primary endpoint was the percentage of patients achieving at least a 4 point reduction in weekly mean 24 hour worst itching intensity numerical rating scale (WI-NRS) score from baseline to week 12. Secondary outcomes were the percentage of patients achieving at least a 3 point reduction in weekly mean WI-NRS score from baseline to week 12, as well as changes in itch related quality of life from baseline using the Skindex-10 and 5-D itch scales. The change in itch related quality of life from baseline to week 40 of open label treatment was also reported using the 5-D itch scale. The safety of anrikefon was evaluated throughout the trial.
+243/275 (88%) patients in the anrikefon group and 254/270 (94%) in the placebo group completed the 12 week double blind treatment. 443 subsequently entered the 40 week open label extension phase. 37% of patients in the anrikefon group showed at least a 4 point reduction in WI-NRS score at week 12 compared with 15% in the placebo group (P<0.001). The percentage of patients with at least a 3 point reduction in WI-NRS score from baseline to week 12 was 51% in the anrikefon group compared with 24% in the placebo group (P<0.001). The anrikefon group showed significant improvements in itch related quality of life (mean change from baseline in 5-D itch scale −5.3 v −3.1, P<0.001 and in Skindex-10 scale −15.2 v −9.3, P<0.001). Anrikefon also showed sustained long term efficacy during the open label extension phase at week 40, with persistent improvement in quality of life scores on the 5-D itch scale. Mild to moderate dizziness was more common in the anrikefon group than placebo group but without evident clinical consequences.
+In patients with moderate to severe pruritus undergoing haemodialysis, anrikefon was found to be safe and resulted in a noticeable reduction in itch intensity and an improvement in itch related quality of life.
+ClinicalTrials.gov NCT05135390.
+
+## Introduction
+Chronic kidney disease (CKD) associated pruritus is a common and distressing condition in patients with advanced disease, especially those undergoing renal replacement therapy. CKD associated pruritus affects more than 60% of patients undergoing haemodialysis, with 33-50% reporting moderate to severe itching.1 2 3 4 Pruritus not only worsens the quality of life of these patients but also leads to higher mortality rates.5 6 As shown in a large international study, pruritus in patients undergoing haemodialysis was associated with a 17% higher mortality risk.7 Thus, novel effective treatment strategies need to be evaluated, given the substantial side effects of off-label treatments used to manage CKD associated pruritus.
+Although the pathogenesis of CKD associated pruritus remains unclear, many risk factors, such as immune dysregulation, accumulation of uraemic toxins, and imbalances in the endogenous opioid system, are thought to be contributory factors.8 9 Notably, the imbalance between kappa opioid receptor and mu opioid receptor signalling is considered to play a crucial role in the development of pruritus.10 Moreover, targeting peripherally distributed kappa opioid receptors is considered a promising treatment strategy for CKD associated pruritus.11
+Anrikefon (formerly known as HSK21542) is a novel selective peripherally restricted kappa opioid receptor agonist that exerts antinociceptive and antipruritic effects by activating peripheral kappa opioid receptors.12 Anrikefon has a hydrophilic small peptide and spirocyclic structure that enhances its binding affinity to the kappa opioid receptor, resulting in minimal penetration of the blood-brain barrier.13 Thus, anrikefon can potentially reduce the systemic side effects that are commonly associated with activation of kappa opioid receptors in the central nervous system. A previous phase 2 trial involving patients receiving haemodialysis and with moderate to severe pruritus showed clinically meaningful reductions in itch intensity and statistically significant improvements in itch related quality of life in the anrikefon group compared with placebo group.14 We conducted a phase 3 trial to evaluate the efficacy and safety of anrikefon in patients with moderate to severe pruritus undergoing haemodialysis.
+
+## Methods
+### Trial sites and patient selection
+This phase 3 multicentre double blind randomised placebo controlled trial was conducted at 50 sites in China. The trial comprised a double blind treatment phase for 12 weeks, followed by an optional open label extension phase with anrikefon treatment for 40 weeks.
+Eligible patients for the double blind phase were adults (≥18 years) undergoing haemodialysis three times weekly for at least three months, with a dry body weight (ie, patients neither overhydrated or underhydrated, as determined by the doctor) of 40-135 kg and moderate to severe pruritus. We defined moderate to severe pruritus as a weekly mean score of >5 on the 24 hour worst itching intensity numerical rating scale (WI-NRS). The mean score was calculated from daily assessments during a week’s run-in period before randomisation. Notably, concomitant use of antihistamines, corticosteroids, calcineurin inhibitors, gabapentin, or pregabalin was permitted if doses had been maintained at stable levels for at least seven days before screening. Also, concomitant use of antipsychotics, sedatives, hypnotics, selective serotonin reuptake inhibitors, antianxiety drugs, or tricyclic antidepressants was permitted if doses had been maintained at stable levels for at least 14 days before screening. Initiation of new antipruritic drugs after the screening visit was prohibited. The supplementary appendix details the eligibility criteria. All the patients signed informed consent forms before trial participation.
+
+### Trial design and assessments
+Eligible patients were randomised in a 1:1 ratio to receive either intravenous anrikefon or placebo at a dose of 0.3 μg/kg three times weekly for 12 weeks. Any participant who underwent an extra dialysis session in any given week received a supplementary dose of anrikefon or placebo, with a maximum of four doses weekly. The dosage was calculated based on the patient’s dry body weight, which was assessed every four weeks. Anrikefon or placebo was administered intravenously within one hour after the dialysis session, either through the dialysis circuit or through an arm without a fistula or a non-fistula vessel in the arm with a fistula. Randomisation and blinding were performed using a computer generated sequence and stratified by baseline WI-NRS score (<7 (moderate itching) and ≥7 (severe itching)) to ensure that the groups were well balanced for disease severity.
+After the completion of the 12 week double blind phase (see fig 1), eligible patients in both randomisation groups were invited to participate in an open label extension phase of anrikefon treatment for 40 weeks (see fig 2). Anrikefon was administered to all patients according to the principles of the double blind phase.
+
+### Trial oversight
+The trial was conducted in accordance with the principles of the Declaration of Helsinki and the Good Clinical Practice guidelines. The institutional review board at each participating institution approved the trial protocol. All the patients provided written informed consent before trial participation. An independent data monitoring committee was established for this trial, which periodically reviewed all the data. The committee conducted an unblinded futility analysis after 182 participants had received treatment for 12 weeks and their 24 hour WI-NRS weekly average values were available. The results of the interim analysis supported the independent data monitoring committee’s decision to continue the trial.
+
+### Efficacy outcomes
+The primary endpoint was the percentage of patients achieving a reduction of ≥4 points in weekly mean 24 hour WI-NRS score from baseline to week 12. Secondary endpoints were the percentage of patients achieving at least a 3 point reduction in weekly mean WI-NRS score from baseline to week 12, and changes in itch related quality of life from baseline using the Skindex-10 and 5-D itch scales. Additionally, we also evaluated the changes from baseline in the 5-D itch scale during the open label extension phase. The safety of anrikefon was evaluated throughout the 12 week double blind treatment phase, as well as during the 40 week open label extension phase, providing insights into its long term safety profile. Here, preferred terms in the Medical Dictionary for Regulatory Activities, version 27.0, were used for the documentation of adverse events.15 The common terminology criteria for adverse events (CTCAE), version 5.0, were used for assessment of severity.16
+
+### Statistical analysis
+The sample size for the trial was determined based on the results from a phase 2 clinical trial ([AUTHOR]203), which indicated at least a 4 point decrease from baseline to week 12 in the weekly mean WI-NRS score for the anrikefon 0.30 μg/kg group compared with placebo group, with a difference of 13% (data not published). Using a one sided test with a significance level of 0.025 and a power of 80%, a total of 434 participants were required to detect a difference in the primary endpoint. Considering a 20% dropout rate, we aimed to enrol study 544 participants.
+The primary analysis was conducted on the full analysis dataset from the double blind treatment phase, with data handling according to the multiple imputation strategy for missing data (see supplementary table S1). For each imputed complete dataset, a logistic regression model was applied, using at least a 4 point change from baseline to week 12 in the weekly mean WI-NRS score as the dependent variable, the treatment group as the independent variable, and the baseline WI-NRS score as a covariate. Different additional strategies were used to analyse the primary endpoint in the full analysis and per protocol datasets to show the robustness of the results. The odds ratio for the anrikefon group versus the placebo group, along with its standard error (SE), was calculated from 100 imputed datasets. Rubin’s rule was then used to combine the results, yielding a pooled odds ratio, the corresponding 95% confidence interval, and the P value. If the lower limit of the 95% CI was >1, it indicated that the anrikefon group has a higher likelihood of response (the difference from baseline in WI-NRS ≥4 points) at week 12 compared with the placebo group, suggesting that the response rate of anrikefon is superior at week 12. We computed the least squares mean changes from baseline and corresponding 95% CIs for each treatment group. All statistical analyses were performed using SAS software (version 9.4).
+For the secondary endpoints, we analysed the mean changes from baseline to week 12 in the total scores of the 5-D itch and Skindex-10 scales using a repeated measures mixed effects model, with the trial group as a fixed effect, and the baseline score and stratification factors as covariates. Using the same logistic regression model that was used for the primary outcome, we analysed the percentage of patients with at least a 3 point reduction in the weekly mean WI-NRS score from baseline to week 12.
+Safety was evaluated by monitoring adverse events, vital signs, clinical laboratory measurements, and electrocardiograms throughout the study period. All patients who underwent randomisation and received at least one dose of the study drug were included in the safety analysis. The incidence and severity of treatment emergent adverse events were recorded and analysed in the context of the study treatment.
+
+### Patient and public involvement
+No funding was allocated for involvement of patients or the public in the design, conduct, reporting, or dissemination plans of this trial. However, the participants were aware of the purpose of the trial during recruitment. Although there was no direct patient and public involvement in this paper owing to funding restrictions, we did speak to patients about the study, and we asked a member of the public to read our manuscript after submission.
+
+## Results
+### Trial participants
+Of 652 patients screened, 545 were randomly assigned to receive either anrikefon (n=275) or placebo (n=270) between June 2022 and June 2024. Among these, 544 participants were included in the full analysis dataset. One patient was excluded owing to lack of post-dose efficacy assessments. Finally, 243 (88%) patients in the anrikefon group and 254 (94%) in the placebo group completed the 12 week double blind treatment (fig 1). Subsequently, 443 patients entered the 40 week open label extension phase (fig 2). The study population comprised predominantly men (70%), with a mean age of 52.7 years. The baseline weekly mean WI-NRS score was 7.0 (standard deviation (SD 1.1). More than half of the participants (52%) had a WI-NRS score of at least 7 at baseline. The baseline characteristics of the two groups were comparable (table 1). Moreover, the rate of concomitant use of antipruritic drugs was comparable between the two groups (see supplementary table S2).
+
+**Fig 1** Overall study design of phase 3 clinical trial of anrikefon in patients with moderate to severe pruritus undergoing haemodialysis. *Visit dates coincided with patients’ regular dialysis days, with at least one day between each of the planned visits. WI-NRS=worst itching intensity numerical rating scale
+
+**Fig 2** Patient flow chart. *Patients could have multiple reasons for being excluded during screening. †Participants missed three consecutive doses of study drug in either week 11 or week 12 or missed six consecutive doses of study drug throughout the entire treatment period. ‡Deaths due to disease progression during treatment period
+
+**Table 1** Baseline personal and disease characteristics of participants with chronic kidney disease associated pruritus undergoing haemodialysis assigned to receive anrikefon or placebo. Values are number (percentage) unless stated otherwise
+| Characteristics | Anrikefon (n=275) | Placebo (n=269) |
+| --- | --- | --- |
+| Sex: |  |  |
+| Men | 195 (71) | 185 (69) |
+| Women | 80 (29) | 84 (31) |
+| Age (years): |  |  |
+| Mean (SD) | 51.8 (10.7) | 53.6 (11.2) |
+| <65 | 237 (86) | 219 (81) |
+| ≥65 | 38 (14) | 50 (19) |
+| Mean (SD) height (cm) | 166.3 (7.9) | 166.2 (7.7) |
+| Mean (SD) dry body weight (kg)* | 62.3 (11.9) | 62.9 (12.6) |
+| Mean (SD) blood analyte testing: |  |  |
+| Calcium (mmol/L) | 2.3 (0.2) | 2.3 (0.2) |
+| Phosphorus (mmol/L) | 2.0 (0.6) | 2.0 (0.6) |
+| Weekly WI-NRS score (range 0-10)†: |  |  |
+| Mean (SD) | 7.0 (1.0) | 7.0 (1.1) |
+| <7 | 132 (48) | 129 (48) |
+| ≥7 | 143 (52) | 140 (52) |
+| Mean (SD) Skindex-10 scale score (range 0-60)‡ | 30.1 (12.4) | 29.1 (12.9) |
+| Mean (SD) 5-D itch scale (range 5-25)‡ | 16.0 (2.9) | 15.9 (3.0) |
+*Table note:* SD=standard deviation; WI-NRS=worst itching intensity numerical rating scale.*Body weight at which the patient’s volume shows neither overhydration nor underhydration, as determined by the doctor. At each dialysis session, fluid was removed to lower the patient’s body weight to this prescribed dry weight.†Measures worst itching intensity during previous 24 hours; higher scores indicate greater intensity of itching.‡Higher scores indicate worse itch related quality of life.
+
+### Primary endpoint
+Anrikefon resulted in significant improvements in the primary outcome compared with placebo. The percentage of participants in the anrikefon group who achieved at least a 4 point improvement from baseline on the 24 hour WI-NRS was 37% (95% CI 31% to 43%) compared with 15% (11% to 19%) in the placebo group. The odds ratio for the anrikefon group versus placebo group was 3.56 (95% CI 2.30 to 5.50), with a P<0.001 (fig 3). Results of additional analyses of the primary outcome matched with the primary analysis (see supplementary table S3).
+
+**Fig 3** Proportion of patients in anrikefon and placebo groups at week 12 with at least a 4 point reduction from baseline in weekly mean 24 hour WI-NRS score (A) and at least a 3 point reduction from baseline in weekly mean WI-NRS score (B). Mean change from baseline in Skindex-10 scale (C) and 5-D itch scale (D) total score at 12 weeks. The Skindex-10 scale is a validated instrument designed to measure the impact of skin disease on patients’ quality of life. The 5-D itch scale measures five dimensions of itch: degree, duration, direction, disability, and distribution. Whiskers represent standard errors. P values were calculated using χ2 test (A and B) and analysis of covariance (C and D). WI-NRS=worst itching intensity numerical rating scale
+
+Analysis of subgroups defined by baseline WI-NRS score, age, and sex showed that, with the exception of the subgroup of 65 years or older, all other subgroups showed statistically significant differences in the percentage of participants achieving a ≥4 point reduction in WI-NRS score from baseline to week 12 between the anrikefon and placebo groups (see supplementary figure S1).
+
+### Secondary endpoints
+The percentage of participants achieving a ≥3 point improvement from baseline on the WI-NRS at week 12 was significantly higher in the anrikefon group (51%, 95% CI 45% to 57%) compared with placebo group (24%, 19% to 29%). The odds ratio for the anrikefon group versus placebo group was 3.34 (95% CI 2.29 to 4.87, P<0.001) (fig 3). The least squares mean difference in change from baseline in weekly mean WI-NRS scores at week 12 between the anrikefon group and placebo group was −1.5 (95% CI −1.90 to −1.20, P<0.001). Moreover, a statistically significant improvement in mean WI-NRS starting at week 2 was sustained through 12 weeks of treatment (fig 4). Notably, the greatest change from baseline occurred at the 12th week. Supplementary figure S2 shows the absolute mean WI-NRS score for each group over the 12 week double blind period.
+
+**Fig 4** Mean change from baseline in 24 hour WI-NRS score over 12 weeks in anrikefon and placebo groups. Whiskers represent 95% confidence intervals. WI-NRS=worst itching intensity numerical rating scale
+
+The anrikefon group showed significant improvements in itch related quality of life at week 12 using the Skindex-10 and 5-D itch scales compared with placebo group (fig 5 and fig 6). For example, the least squares mean change from baseline in the Skindex-10 total score at week 12 was −15.2 (SE 0.7) in the anrikefon group and −9.3 (0.69) in the placebo group (fig 5), with a between group difference of −5.9 (95% CI −7.88 to −4.02, P<0.001). Similarly, the least squares mean change from baseline in the 5-D itch total score at week 12 was −5.3 (SE 0.21) in the anrikefon group and −3.1 (0.21) in the placebo group, with a between group difference of −2.2 (95% CI −2.77 to −1.62, P<0.001) (fig 6).
+
+**Fig 5** Mean change from baseline in Skindex-10 total score over 12 weeks in anrikefon and placebo groups. Whiskers represent 95% confidence intervals
+
+**Fig 6** Mean change from baseline in 5-D itch total score over 52 weeks. Whiskers represent 95% confidence intervals
+
+At week 40 of the open label extension phase, 356 participants showed a persistent improvement in quality of life scores on the 5-D itch scale, showing sustained efficacy of anrikefon (fig 5). Specifically, the change from baseline during the double blind phase for the 176 participants in the anrikefon group was −7.8 (SD 3.37) points, and for the 180 participants in the placebo group was −7.6 (SD 3.18) points.
+
+### Drug use and adverse events
+A total of 502 participants received anrikefon, with the longest duration of use for 374 days. During the double blind treatment phase, the incidence of treatment emergent adverse events was comparable between the anrikefon and placebo groups [228 (83%) and 222 (82%) participants, respectively]. Twenty participants (7%) in the anrikefon group and 12 (4%) in the placebo group discontinued treatment owing to treatment emergent adverse events. Fifty participants (18%) in the anrikefon group had CTCAE (common terminology criteria for adverse events) grade ≥3 treatment emergent adverse events compared with 56 participants (21%) in the placebo group. The most common drug related adverse event in patients receiving anrikefon was dizziness, which was generally mild to moderate and resolved without evident clinical consequences. Other common adverse events such as hyperkalaemia, dialysis related hypotension, hypotension, and muscle cramps were comparable between the two groups (table 2). In the open label extension phase, 410 participants (93%) reported treatment emergent adverse events, with 92 (21%) experiencing treatment emergent adverse events related to the study drug. The incidence of severe treatment emergent adverse events (CTCAE grade ≥3) was 42%, affecting four participants (1%) (table 3). The incidence of clinically relevant abnormalities in vital signs, laboratory test results, or electrocardiographic findings were comparable between the two groups. The types of adverse events were largely similar between the double blind treatment phase and the open label extension phase (see supplementary tables S4 and S5 for detailed data).
+**Table 2** Adverse events during double blind phase in participants with chronic kidney disease associated pruritus undergoing haemodialysis assigned to receive anrikefon or placebo
+| Double blind phase | No (%) |
+| --- | --- |
+| Anrikefon (n=275) | Placebo (n=270) |
+| Any adverse event* | 228 (83) | 222 (82) |
+| TEAEs | 228 (83) | 222 (82) |
+| Treatment related adverse events | 71 (26) | 47 (17) |
+| Grade ≥3 TEAEs | 50 (18) | 56 (21) |
+| TEAEs leading to temporary discontinuation of study drug | 20 (7) | 12 (4) |
+| TEAEs leading to study discontinuation | 7 (3) | 5 (2) |
+| Most frequent adverse events† |  |  |
+| Hyperkalaemia | 48 (17) | 37 (14) |
+| Hypoglycaemia | 15 (5) | 12 (4) |
+| Dialysis related hypotension | 40 (15) | 31 (11) |
+| Hypotension | 33 (12) | 28 (10) |
+| Hypertension | 13 (5) | 16 (6) |
+| Covid-19 | 29 (11) | 34 (13) |
+| Upper respiratory tract infection | 10 (4) | 19 (7) |
+| Muscle cramps | 31 (11) | 24 (9) |
+| Dizziness | 28 (10) | 13 (5) |
+| Chest discomfort | 17 (6) | 11 (4) |
+| Serious adverse events | 37 (13) | 36 (13) |
+| Death | 3 (1) | 5 (2) |
+*Table note:* TEAEs=treatment emergent adverse events.The double blind phase is defined as all patients who had undergone randomisation and received at least one dose of placebo or anrikefon between randomisation and end of 12 week double blind intervention period.*Preferred terms in the Medical Dictionary for Regulatory Activities, version 27.0, were used for the documentation of adverse events.15 †Defined as those with an incidence >5% in either group. See supplementary table S4 for adverse events that were reported in at least 1.5% of patients.
+
+**Table 3** Adverse events during open label phase in participants with chronic kidney disease associated pruritus undergoing haemodialysis assigned to receive anrikefon or placebo
+| Open label phase | No (%) of participants (n=442) |
+| --- | --- |
+| Any adverse event | 410 (93) |
+| TEAEs | 410 (93) |
+| Treatment related adverse events | 92 (21) |
+| Grade ≥3 TEAEs | 187 (42) |
+| TEAEs leading to temporary discontinuation of study drug | 80 (18) |
+| TEAEs leading to study discontinuation | 35 (8) |
+| Serious adverse events | 153 (35) |
+| Death | 20 (4) |
+*Table note:* TEAEs=treatment emergent adverse events.The open label phase is defined as patients with at least one visit in the period of drug discontinuation during the 40 week open label treatment phase.
+
+Three deaths (1%) occurred in the anrikefon group and five (2%) in the placebo group during the double blind treatment phase. Moreover, 20 deaths (4.5%) occurred during the open label extension phase (table 3). Supplementary table S6 provides detailed data.
+
+## Discussion
+In the present phase 3 ([AUTHOR]) trial, anrikefon led to a statistically significant improvement in pruritus intensity and itch related quality of life in patients with CKD associated pruritus undergoing haemodialysis, compared with placebo. The improvements in quality of life persisted throughout the 52 weeks of treatment. Moreover, anrikefon was well tolerated throughout the double blind and open label treatment phases.
+The discovery of imbalance between kappa opioid receptor and mu opioid receptor signalling in pruritus facilitated the development of kappa opioid receptor agonists as potential treatment strategies for CKD associated pruritus.17 18 A preclinical study suggested that anrikefon could be a potent effective kappa opioid receptor agonist for relieving itching.19 Furthermore, a multicentre double blind randomised placebo controlled phase 2a trial indicated that anrikefon was well tolerated in the dose range of 0.05-0.80 μg/kg in patients undergoing haemodialysis,14 making it a promising candidate for managing CKD associated pruritus. The present phase 3 trial showed a more important effect of anrikefon on CKD associated pruritus in Chinese patients with moderate to severe pruritus undergoing haemodialysis. Anrikefon statistically significantly reduced itch intensity and improved itch related quality of life in these patients.
+### Comparison with other studies
+Difelikefalin, a synthetic peptide agonist of the kappa opioid receptor, has been approved in the US and Europe for the treatment of CKD associated moderate to severe pruritus in adults undergoing haemodialysis.20 Notably, anrikefon has a spiral ring structural modification, which improves the binding affinity of kappa opioid receptor, providing stronger agonistic activity.19 An in vitro study revealed that the agonistic activity of anrikefon was more than 12 times higher than that of difelikefalin.19 Moreover, the treatment dose of anrikefon was lower than that of difelikefalin (0.3 μg/kg v 0.5 μg/kg).21 22 Importantly, the present phase 3 trial showed that anrikefon’s efficacy with a lower treatment dose was comparable to that of difelikefalin (37.2% v 37.1%) in treating pruritus in patients undergoing haemodialysis.21
+Anrikefon’s high affinity for peripheral kappa opioid receptors makes it a potentially safe and effective treatment for CKD associated pruritus. However, the long term effects of kappa opioid receptor agonists remain unknown. In addition to the 12 week double blind treatment phase, the present trial included a 40 week open label extension phase, offering a comprehensive assessment of anrikefon’s long term efficacy and safety. The sustained improvement observed in the open label extension phase at week 40 supports the long term efficacy of anrikefon in managing pruritus. This investigation therefore provided critical evidence for the efficacy and safety of long term treatment with anrikefon in patients with CKD associated pruritus undergoing haemodialysis.
+In this trial, although the adverse event of dizziness seemed to be more frequent in patients receiving anrikefon compared with placebo, most of the treatment emergent adverse events were mild to moderate. Importantly, the treatment emergent adverse events did not increase with prolonged use of anrikefon. Moreover, the incidence of diarrhoea did not increase, which was reported in patients receiving difelikefalin.21 During the open label extension phase, the incidence of treatment emergent adverse events did not statistically significantly increase despite longer use of anrikefon. The types and rates of adverse events, including serious adverse events and those with higher incidence, were largely consistent between the anrikefon group and placebo group. In addition, no dysphoria or hallucination events were observed, both of which are well documented adverse events associated with centrally acting kappa opioid receptor agonists.23 24 Thus, anrikefon was well tolerated, even with prolonged use.
+
+### Strengths and limitations of this study
+Given the pharmacological characteristics of kappa opioid receptor agonists, the potential physical dependence associated with long term use remains a concern.25 A preclinical study specifically designed to evaluate the addictive properties of anrikefon suggested a low probability of misuse.26 In a phase 2 trial, no withdrawal symptoms were detected throughout the two week discontinuation period, as measured by the short opioid withdrawal scale and objective opioid withdrawal scale scores (unpublished data), which further confirmed the low potential for misuse. Taken together, these data indicate that long term use of kappa opioid receptor agonists is potentially safe for patients with CKD associated pruritus undergoing haemodialysis.
+This study has several limitations. Firstly, it exclusively enrolled patients with end stage renal disease requiring haemodialysis. Therefore, the efficacy and safety of anrikefon in patients with non-dialysis dependent CKD remain to be investigated. Secondly, the implications for discontinuation of long term treatment and the potential for physical dependence associated with long term treatment with kappa opioid receptor agonists were not evaluated. Thirdly, this was a placebo controlled trial. An active controlled trial comparing the drug with established treatments should be further conducted. Although residual placebo effects cannot be entirely excluded, rigorous standardisation of methods minimised the impact of these effects on the trial outcomes. Finally, the open label design during the extension phase could have introduced bias in adverse event reporting by both patients and investigators.
+
+### Conclusions
+This phase 3 trial showed that a new peripheral kappa opioid receptor agonist, anrikefon, could statistically significantly reduce the intensity of pruritus and improve the quality of life of patients with moderate to severe CKD associated pruritus undergoing haemodialysis. The sustained therapeutic effect and low incidence of central opioid adverse reactions make anrikefon a promising new treatment option for patients with CKD associated pruritus.
+
+## Data availability statement
+[CORRESPONDENCE_REDACTED]

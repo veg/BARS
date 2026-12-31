@@ -1,6 +1,8 @@
-# Anonymous Manuscript ID: TIME_ANON_0152
+# PMC7656900 ([YEAR])
+**Title:** Adaptive venom evolution and toxicity in octopods is driven by extensive novel gene formation, expansion, and loss.
+**Authors:** Whitelaw BL, Cooke IR, Finn J, da Fonseca RR, Ritschard EA, Gilbert MTP, Simakov O, Strugnell JM.
+**Journal:** Gigascience ([YEAR]) | **PMID:** 33175168
 
-*(All identifying metadata, author names, journal titles, DOIs, and publication/citation calendar years have been scrubbed for temporally blinded review.)*
 
 ## Abstract
 
@@ -198,7 +200,7 @@ A single ribo-depleted RNA sample of H. maculosa PSG was examined using the SAMS
 
 Project name: BRO_annotation
 
-Project home page: [GITHUB_REPO_REDACTED]
+Project home page: [CODE_REPO_REDACTED]
 
 Operating system(s): Linux
 
@@ -213,7 +215,7 @@ Any restrictions to use by non-academics: none
 
 ## Availability of Supporting Data and Materials
 
-Genomic and transcriptomic data produced and used in this article have been made available in the NCBI BioProject: PRJNA602771 under the following accession numbers: raw transcriptome (SAMN13930963–SAMN13930975), genome assembly (SAMN13906985), raw genome reads (SAMN13906958), and gene models (SAMN13942395). Voucher specimen for the transcriptome is stored at Melbourne Museum. All supporting data and materials are available in the [REDACTED_VENUE] GigaDB database [ 126 ]. This includes expression data for the transcriptome, raw transcriptome reads, gene models, gene annotation gff and assembled genome, as well as files used in figure generation (i.e., trees, heat maps).
+Genomic and transcriptomic data produced and used in this article have been made available in the NCBI BioProject: PRJNA602771 under the following accession numbers: raw transcriptome (SAMN13930963–SAMN13930975), genome assembly (SAMN13906985), raw genome reads (SAMN13906958), and gene models (SAMN13942395). Voucher specimen for the transcriptome is stored at Melbourne Museum. All supporting data and materials are available in the GigaScience GigaDB database [ 126 ]. This includes expression data for the transcriptome, raw transcriptome reads, gene models, gene annotation gff and assembled genome, as well as files used in figure generation (i.e., trees, heat maps).
 
 
 ## Additional Files
@@ -273,5 +275,65 @@ Supplementary Figure S10. Expression of Nav1 and Nav2 channels across shared tis
 Supplementary Data 1 : Table of genomic Illumina library insert sizes
 
 
+## Abbreviations
+
+BLAST: Basic Local Alignment Search Tool; bp: base pairs; BUSCO: Benchmarking Universal Single-Copy Orthologs; BWA: Burrows-Wheeler Aligner; CHGN: chondroitin N-acetylgalactosaminyltransferase, C2H2: Cys2-His2; GATK: Genome Analysis Toolkit; Gb: gigabase pairs; kb: kilobase pairs; LINE: long interspersed nuclear element; MAFFT: Multiple Alignment using Fast Fourier Transform; Mb: megabase pairs; MSMC: multiple sequentially Markovian coalescent; mya: million years ago; NCBI: National Center for Biotechnology Information: PASA: Program to Assemble Spliced Alignments; PSG: posterior salivary gland; PSMC: pairwise sequentially Markovian coalescent; RAxML: Randomized Axelerated Maximum Likelihood; SINE: short interspersed nuclear element; SPRR: small proline-rich proteins; STX: saxitoxin; TE: transposable element; TPM: transcripts per million; TTX: tetrodotoxin.
+
+
+## Ethics Declaration
+
+Animal Ethics Approval: field collection of fishes, cephalopods (nautiluses, squids, cuttlefishes, and octopuses), and decapod crustaceans (crabs, lobsters, crayfishes, and their allies) was conducted for Museums Victoria (Animal Ethics Committee: Museums Victoria; AEC Approval No. 10006).
+
+The authors declare that they have no competing interests.
+
+This work was supported by an Australian Biological Resources Study (ABRS) grant (ref: RF211–41). O.S. was supported by the Austrian Science Fund (FWF) grant P30686-B29.
+
+Frank Anderson -- 6/3/[YEAR] Reviewed
+
+Frank Anderson -- 8/21/[YEAR] Reviewed
+
+Shana Geffeney -- 6/8/[YEAR] Reviewed
+
+Shana Geffeney -- 8/25/[YEAR] Reviewed
+
+Bryan Fry -- 6/10/[YEAR] Reviewed
+
+We thank Dr. Mark Norman and Colin Silvey for aiding J.F. in collection of the 2 blue-ringed octopus specimens. We thank Jacqui Stuart for her brilliant illustrations and work on Figure beautification.
+
+
+## Contributor Information
+
+Brooke L Whitelaw, Centre for Sustainable Tropical Fisheries and Aquaculture, James Cook University, 1 James Cook Dr, Douglas QLD 4811 , Australia; Sciences, Museum Victoria, 11 Nicholson St, Carlton, Victoria 3053, Australia.
+
+Ira R Cooke, College of Public Health, Medical and Vet Sciences, James Cook University,1 James Cook Dr, Douglas QLD 4811 , Australia; La Trobe Institute of Molecular Science, La Trobe University, Plenty Rd &, Kingsbury Dr, Bundoora, Melbourne, Victoria 3086, Australia.
+
+Julian Finn, Sciences, Museum Victoria, 11 Nicholson St, Carlton, Victoria 3053, Australia.
+
+Rute R da Fonseca, Center for Macroecology, Evolution and Climate (CMEC), GLOBE Institute, University of Copenhagen, Universitetsparken 15, 2100 Copenhagen, Denmark.
+
+Elena A Ritschard, Department of Neurosciences and Developmental Biology, University of Vienna,Universitätsring 1, 1010 Wien, Vienna, Austria; Department of Biology and Evolution of Marine Organisms, Stazione Zoologica Anton Dohrn, Naples, Italy.
+
+M T P Gilbert, Center for Evolutionary Hologenomics, GLOBE Institute, University of Copenhagen, Øster Voldgade 5–7, 1350 Copenhagen, Denmark.
+
+Oleg Simakov, Department of Neurosciences and Developmental Biology, University of Vienna,Universitätsring 1, 1010 Wien, Vienna, Austria.
+
+Jan M Strugnell, Centre for Sustainable Tropical Fisheries and Aquaculture, James Cook University, 1 James Cook Dr, Douglas QLD 4811 , Australia; Department of Ecology, Environment and Evolution, La Trobe University, Plenty Rd &, Kingsbury Dr, Bundoora, Melbourne, Victoria 3086, Australia.
+
+
 ## Associated Data
 
+
+## Data Citations
+
+
+## Supplementary Materials
+
+Frank Anderson -- 6/3/[YEAR] Reviewed
+
+Frank Anderson -- 8/21/[YEAR] Reviewed
+
+Shana Geffeney -- 6/8/[YEAR] Reviewed
+
+Shana Geffeney -- 8/25/[YEAR] Reviewed
+
+Bryan Fry -- 6/10/[YEAR] Reviewed

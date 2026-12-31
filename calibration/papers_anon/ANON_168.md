@@ -170,31 +170,17 @@ In summary, we demonstrated that GRN inference analysis was used for prognostic 
 ## Supplementary Information
 
 
-## Acknowledgements
-
-We thank lab members of the Bioinformatics and Systems Medicine Laboratory (BSML) for the valuable discussion. T.I. and W.L. are CPRIT Postdoctoral Fellow and Predoctoral Fellow, respectively, in the Biomedical Informatics, Genomics, and Translational Cancer Research Training Program (BIG-TCR) funded by Cancer Prevention & Research Institute of Texas (CPRIT, RP210045). ZZ was partially supported by National Institutes of Health grants (R01CA276513 and R01LM012806). D.F.L. was partially supported by NIH R01CA246130. We thank the technical support from the CPRIT-funded Cancer Genomics Core (RP240610). The funders had no role in the study design, data collection and analysis, decision to publish, or preparation of the manuscript.
-
-
-
-T.I.: Conceptualization, Methodology, Software, Formal analysis, Investigation, Resources, Data Curation, Writing – Original Draft, Visualization. Y. D.: Validation, Writing – Review & Editing W. L.: Validation, Writing – Review & Editing. D.F.L.: Writing—Original Draft, Writing – Review & Editing, Supervision, Project administration, Funding acquisition. Z.Z.: Conceptualization, Methodology, Writing – Review & Editing, Supervision, Project administration, Funding acquisition.
-
-
 ## Data availability
 
-We used five public datasets (GEO: GSE165897 , GSE191301 , GSE201047 , GSE151214 , and GSE184880 ). The metacell and regulon data generated from the five datasets are available upon request. Interested researchers should contact the corresponding author for access.
+[CORRESPONDENCE_REDACTED]
 
 
 ## Code availability
 
-All R and Python scripts to obtain the results presented in this manuscript are available on [GITHUB_REPO_REDACTED] .
+All R and Python scripts to obtain the results presented in this manuscript are available on [CODE_REPO_REDACTED] .
 
 
 ## Declarations
-
-
-### Competing interests
-
-Zhongming Zhao serves as an associate editor for Scientific Reports. The other authors declare no competing interests.
 
 
 ## Footnotes
@@ -209,6 +195,6 @@ This section collects any data citations, data availability statements, or suppl
 
 ### Data Availability Statement
 
-We used five public datasets (GEO: GSE165897 , GSE191301 , GSE201047 , GSE151214 , and GSE184880 ). The metacell and regulon data generated from the five datasets are available upon request. Interested researchers should contact the corresponding author for access.
+[CORRESPONDENCE_REDACTED]
 
-All R and Python scripts to obtain the results presented in this manuscript are available on [GITHUB_REPO_REDACTED] .
+All R and Python scripts to obtain the results presented in this manuscript are available on [CODE_REPO_REDACTED] .

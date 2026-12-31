@@ -40,7 +40,7 @@
 ## Frederik Coppens
 
 
-## Darren P Martin
+## [AUTHOR]
 
 
 ## Andrew Lonie
@@ -54,7 +54,7 @@
 
 ## Anton [AUTHOR_REDACTED]
 
-[EMAIL_REDACTED] ; [USER_REDACTED]@temple.edu ; [EMAIL_REDACTED]
+[EMAIL_REDACTED] ; [EMAIL_REDACTED] ; [EMAIL_REDACTED]
 
 To the Editor — The COVID-19 pandemic is the first health crisis characterized by large amounts of genomic data 1 . Computational infrastructure can be a bottleneck for data analysis, amplifying global inequalities in ability to track SARS-CoV-2 evolution. This is an issue even in developed countries, as computational infrastructure requires expertise in resource procurement, configuration and maintenance. Commercial computational clouds do not fully address the problem because these resources must still be configured and funded. Furthermore, commercial clouds are predominantly US-based and many countries have policies making payments to foreign providers impractical. In developing countries, research computing infrastructure is rare and researchers often cannot afford commercial cloud-based computation. Here, we present the COVID-19 effort by the Galaxy Project, which pools free worldwide public computational infrastructure, making the analysis of deep sequencing data accessible to anyone while also providing an analytical framework for global pathogen genomic surveillance based on raw sequencing-read data.
 
@@ -69,6 +69,6 @@ ONT, Oxford Nanopore Technologies; VCF, variant call format; TSV, tab-separated 
 
 Four primary analysis workflows ( Supplementary Table 1 ) support the identification of SARS-CoV-2 AVs from deep-sequencing reads via the production of annotated AVs through a series of steps including quality control, trimming, mapping, deduplication, AV calling and filtering. Their output is processed by the Reporting and Consensus workflows ( Supplementary Table 1 ) to generate standardized data tables describing AVs along with consensus genome sequences. These are further processed to summarize and visualize the data using interactive notebooks.
 
-To illustrate the platform’s utility and scalability, we refer the reader to two large SARS-CoV-2 Illumina datasets (PRJNA622837, 619 samples from early SARS-CoV-2 transmission in the Boston area 7 ; and PRJEB37886, ~100,000 samples analyzed as of the time of writing from the COVID-19 Genomics UK (COG-UK) genomic surveillance effort 8 ) detailed in Supplementary Tables 1 – 3 and Supplementary Figs. 1 – 3 . Analysis on COVID-19 Galaxy Project resources provides insights into co-occurrence patterns, presence of mutations defining variants of concern ( https://cov-lineages.github.io/lineages-website/global_report.html ), and intersection with sites under selection, including non-random associations among common low-frequency AVs that may reflect shared intra-host dynamics ( Supplementary Fig. 1 and Supplementary Table 2 ). It can also highlight the emergence of mutations interfering with binding of polyclonal antibodies 9 (for example, COG-UK data in Supplementary Fig. 2 ), suggesting possible intra-host dynamics. These and other interactive notebooks and dashboards on the platform could identify AVs that warrant closer monitoring as the pandemic continues.
+To illustrate the platform’s utility and scalability, we refer the reader to two large SARS-CoV-2 Illumina datasets (PRJNA622837, 619 samples from early SARS-CoV-2 transmission in the Boston area 7 ; and PRJEB37886, ~100,000 samples analyzed as of the time of writing from the COVID-19 Genomics UK (COG-UK) genomic surveillance effort 8 ) detailed in Supplementary Tables 1 – 3 and Supplementary Figs. 1 – 3 . Analysis on COVID-19 Galaxy Project resources provides insights into co-occurrence patterns, presence of mutations defining variants of concern ( [PERSONAL_URL_REDACTED] ), and intersection with sites under selection, including non-random associations among common low-frequency AVs that may reflect shared intra-host dynamics ( Supplementary Fig. 1 and Supplementary Table 2 ). It can also highlight the emergence of mutations interfering with binding of polyclonal antibodies 9 (for example, COG-UK data in Supplementary Fig. 2 ), suggesting possible intra-host dynamics. These and other interactive notebooks and dashboards on the platform could identify AVs that warrant closer monitoring as the pandemic continues.
 
 Our system is designed to encourage scalable collaborative worldwide genomic surveillance to identify and respond to emerging variants. By relying on raw read data rather than assembled genomes and allowing every result to be traced back to its raw data, it goes a step beyond current surveillance efforts. Specifically, it enables surveillance of intra-patient minor AV frequencies—a distinction that could yield early warnings of epidemiological conditions conducive to the emergence of variants with altered pathogenicity, vaccine sensitivity or drug resistance.

@@ -94,12 +94,7 @@ Although ecologic relationships may point the way for additional research, our f
 
 ## Data Availability
 
-The data underlying the results presented in the study are available from the COVID-19 Data Repository by the Center for Systems Science and Engineering (CSSE) at Johns Hopkins University ( [GITHUB_REPO_REDACTED] ).
-
-
-## Funding Statement
-
-ML and PL receive funding from the Sydney E. Frank Foundation. The funder had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.
+The data underlying the results presented in the study are available from the COVID-19 Data Repository by the Center for Systems Science and Engineering (CSSE) at Johns Hopkins University ( [CODE_REPO_REDACTED] ).
 
 
 # Decision Letter 0
@@ -309,4 +304,4 @@ Submitted filename: Response to Reviewers (1).docx
 
 ## Data Availability Statement
 
-The data underlying the results presented in the study are available from the COVID-19 Data Repository by the Center for Systems Science and Engineering (CSSE) at Johns Hopkins University ( [GITHUB_REPO_REDACTED] ).
+The data underlying the results presented in the study are available from the COVID-19 Data Repository by the Center for Systems Science and Engineering (CSSE) at Johns Hopkins University ( [CODE_REPO_REDACTED] ).

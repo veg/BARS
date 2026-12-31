@@ -1,6 +1,8 @@
-# Anonymous Manuscript ID: TIME_ANON_0160
+# PMC12661658 ([YEAR])
+**Title:** Pan-Angiosperm Analysis of the CLE Signaling Peptide Gene Family Unveils Paths, Patterns, and Predictions of Paralog Diversification.
+**Authors:** Gentile I, Santo Domingo M, Zebell SG, Fitzgerald B, Lippman ZB.
+**Journal:** Mol Biol Evol ([YEAR]) | **PMID:** 41231740
 
-*(All identifying metadata, author names, journal titles, DOIs, and publication/citation calendar years have been scrubbed for temporally blinded review.)*
 
 ## Abstract
 
@@ -113,12 +115,12 @@ All previously annotated CLE genes were searched in available resources of the C
 
 For LRR genes, we run HHMER [hmmsearch with parameters: hmmsearch –max -T 0] for all the proteins from the Conservatory genomes. We then filtered for those proteins with >10 LRRs and a kinase domain.
 
-All scripts mentioned above are available on [GITHUB_REPO_REDACTED] .
+All scripts mentioned above are available on [CODE_REPO_REDACTED] .
 
 
 ## Sequence Similarity Hierarchical Analysis and Conservation Analysis
 
-We generated an all-by-all reciprocal BLASTp comparison using CLANS 2.0 ( Frickey and Lupas [YEAR] , available on CLANS2.0 [GITHUB_REPO_REDACTED] ). We constructed an undirected network using − log10 (BLASTp E-value) as edge weight. We then pruned the network so that each node maintained the top 500 connections (customized Python script). Node2Vec ( Grover and Leskovec [YEAR] ), implemented in SNAP ( Leskovec and Sosic [YEAR] ), was then used to vectorize the outputted graph [-l:200 -r:600 -k:100 -e:1 -w]. The vectorized network in 128 dimensions was then projected into a lower-dimensional space using PHATE ( Moon et al. [YEAR] ). To detect paralogy and homology, we implemented the Leiden algorithm (customized Python script). We adopted multiple increasing resolution parameters and reconciled all the outputs into a hierarchical structure using the Multi-resolution Reconciled Tree in R ( Peng et al. [YEAR] ). To assess and resolve the overclustering at the leaf level in the generated tree, we implemented a RandomForest-based permutation test (similar to the system used in CHOIR ( Petersen et al. [YEAR] )) using the dodecapeptide as a 12-dimensional label space. Sister leaves that failed the permutation test were pruned. To resolve the polytomy at higher nodes, we adopted a parsimonious entropy minimization test based on the dodecapeptide amino acid composition (customized Python script). To integrate promoter information into the structure to better delineate paralogy and homology, we first constructed a kNN graph based on the vectorized BLASTp network. Each node was unlabeled except for those CLE genes that overlapped with the Conservatory project. We extracted from the Conservatory project the promoter conservation levels with other CLE genes within the same genome or between species. CLE genes with shared promoters were labeled as a joint or the group and labeled accordingly. To sort the remaining CLE genes that did not have promoter information available, we applied a label propagation algorithm to the partially annotated kNN graph (customized Python script).
+We generated an all-by-all reciprocal BLASTp comparison using CLANS 2.0 ( Frickey and Lupas [YEAR] , available on CLANS2.0 [CODE_REPO_REDACTED] ). We constructed an undirected network using − log10 (BLASTp E-value) as edge weight. We then pruned the network so that each node maintained the top 500 connections (customized Python script). Node2Vec ( Grover and Leskovec [YEAR] ), implemented in SNAP ( Leskovec and Sosic [YEAR] ), was then used to vectorize the outputted graph [-l:200 -r:600 -k:100 -e:1 -w]. The vectorized network in 128 dimensions was then projected into a lower-dimensional space using PHATE ( Moon et al. [YEAR] ). To detect paralogy and homology, we implemented the Leiden algorithm (customized Python script). We adopted multiple increasing resolution parameters and reconciled all the outputs into a hierarchical structure using the Multi-resolution Reconciled Tree in R ( Peng et al. [YEAR] ). To assess and resolve the overclustering at the leaf level in the generated tree, we implemented a RandomForest-based permutation test (similar to the system used in CHOIR ( Petersen et al. [YEAR] )) using the dodecapeptide as a 12-dimensional label space. Sister leaves that failed the permutation test were pruned. To resolve the polytomy at higher nodes, we adopted a parsimonious entropy minimization test based on the dodecapeptide amino acid composition (customized Python script). To integrate promoter information into the structure to better delineate paralogy and homology, we first constructed a kNN graph based on the vectorized BLASTp network. Each node was unlabeled except for those CLE genes that overlapped with the Conservatory project. We extracted from the Conservatory project the promoter conservation levels with other CLE genes within the same genome or between species. CLE genes with shared promoters were labeled as a joint or the group and labeled accordingly. To sort the remaining CLE genes that did not have promoter information available, we applied a label propagation algorithm to the partially annotated kNN graph (customized Python script).
 
 For LRR gene classification, we took previously published and analyzed sequences ( Man et al. [YEAR] ) and classified them in their specific phylogenetic classes and built a random-forest classifier for each phylogenetic clade based on pairwise comparison. We then applied this classification model to the discovered sequences in this study and overlapped the distributions of these predicted labels to the outputs of Leiden clustering, observing clear overlaps.
 
@@ -126,12 +128,12 @@ For the conservation analysis via EMS2, we adopted the method in Yeung et al. ([
 
 For MMseq2, we used default options and converted the output to an edge list using a customized script.
 
-All above scrips are available at [GITHUB_REPO_REDACTED] .
+All above scrips are available at [CODE_REPO_REDACTED] .
 
 
 ## ME Estimation and Validation
 
-To assess the mutational burden between paralogs or homologs, we extracted all the CLE motifs from our dataset based on the match derived from hmmsearch. The subsequent list of sequences was treated as a gapless multiple sequence alignment and inputted in EVmutation ( Hopf et al. [YEAR] ) following the author's guidelines and implemented in pipeline available on GitHub. The derived results were validated computationally by focusing on SlCLV3. The three-dimensional structure of SpriCLV3 interacting with its LRR receptor SpriCLV1 was obtained using AlphaFold-Multimer (default parameter—relaxed) (AlphaFold-Multimer). The generated structure was cross-validated with known information about the physical interaction between CLE peptides and LRR receptors ( Morita et al. [YEAR] ). To validate AlphaFold-Multimer, AlphaFold3 was used using default options on the AlphaFold3 server ( Abramson et al. [YEAR] ). For both models, the extracellular domain of SpriCLV1 was used (sequence details in the json file generator code). Once the structure was validated, confirming the power of AlphaFold-Multimer to generate outputs resembling the expected interactions, we performed an in silico saturation mutagenesis using SSIPe ( Huang et al. [YEAR] ) to evaluate binding affinity and AlphaFold-Multimer to assess docking, following the method described in Yang et al. ([YEAR]) . In addition to these measurements, ME values were also compared to the biochemical properties of the substitutions (Sneath index). The resulting quantifications were used in a regression analysis to evaluate our predicted MEs. For the molecular dynamics emulations, we followed the method developed in Lewis et al. ([YEAR]) using SpriCLV3 as tested peptides. The mentioned scripts are available at [GITHUB_REPO_REDACTED] .
+To assess the mutational burden between paralogs or homologs, we extracted all the CLE motifs from our dataset based on the match derived from hmmsearch. The subsequent list of sequences was treated as a gapless multiple sequence alignment and inputted in EVmutation ( Hopf et al. [YEAR] ) following the author's guidelines and implemented in pipeline available on GitHub. The derived results were validated computationally by focusing on SlCLV3. The three-dimensional structure of SpriCLV3 interacting with its LRR receptor SpriCLV1 was obtained using AlphaFold-Multimer (default parameter—relaxed) (AlphaFold-Multimer). The generated structure was cross-validated with known information about the physical interaction between CLE peptides and LRR receptors ( Morita et al. [YEAR] ). To validate AlphaFold-Multimer, AlphaFold3 was used using default options on the AlphaFold3 server ( Abramson et al. [YEAR] ). For both models, the extracellular domain of SpriCLV1 was used (sequence details in the json file generator code). Once the structure was validated, confirming the power of AlphaFold-Multimer to generate outputs resembling the expected interactions, we performed an in silico saturation mutagenesis using SSIPe ( Huang et al. [YEAR] ) to evaluate binding affinity and AlphaFold-Multimer to assess docking, following the method described in Yang et al. ([YEAR]) . In addition to these measurements, ME values were also compared to the biochemical properties of the substitutions (Sneath index). The resulting quantifications were used in a regression analysis to evaluate our predicted MEs. For the molecular dynamics emulations, we followed the method developed in Lewis et al. ([YEAR]) using SpriCLV3 as tested peptides. The mentioned scripts are available at [CODE_REPO_REDACTED] .
 
 
 ## Plant Materials, Growth Conditions, and Phenotyping
@@ -153,17 +155,42 @@ As previously described in Ciren et al. ([YEAR]) , CRISPR/Cas9 mutagenesis and g
 
 As described, second- and third-generation transgenic plants (T2/3) were genotyped via Illumina-based WGS on NextSeq [YEAR] P3 sequencing platform (Illumina). Plants showing a phenotype were bulked together and sequenced. Reads were aligned to the M82 Genome ( Alonge et al. [YEAR] ) via BWA ( Li and Durbin [YEAR] ). Polymorphisms were called with SnpSift ( Cingolani et al. [YEAR] ) ( Table S7 for CLE gene-specific alleles and Table S8 for the entire SnpSift output) and analyzed in a customized Python script based on comparison of a segregating population against two fixed populations, wt-like and mutant-like.
 
-The authors would like to thank members of the [REDACTED_AUTHOR] laboratory for their support and feedback and T. Mulligan, K. Schlecht, and S. Qiao for their assistance with plant care.
+The authors would like to thank members of the Lippman laboratory for their support and feedback and T. Mulligan, K. Schlecht, and S. Qiao for their assistance with plant care.
+
+
+## Contributor Information
+
+Iacopo Gentile, Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA; Howard Hughes Medical Institute, Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA.
+
+Miguel Santo Domingo, Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA; Howard Hughes Medical Institute, Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA.
+
+Sophia G Zebell, Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA; Howard Hughes Medical Institute, Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA.
+
+Blaine Fitzgerald, Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA; Howard Hughes Medical Institute, Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA.
+
+Zachary B Lippman, Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA; Howard Hughes Medical Institute, Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA.
+
+Supplementary material is available at Molecular Biology and Evolution online.
+
+Z.B.L. is supported by the National Science Foundation program grants IOS-2129189 and IOS-2216612 and the Howard Hughes Medical Institute.
+
+
+## Conflict of Interest
+
+Z.B.L. is a consultant for and a member of the Scientific Strategy Board of Inari Agriculture.
 
 
 ## Data Availability
 
-All alignments, trees, rate test results, selection test results, and phenotyping data are available on the [REDACTED_AUTHOR] lab's GitHub ( [GITHUB_REPO_REDACTED] ).
+All alignments, trees, rate test results, selection test results, and phenotyping data are available on the Lippman lab's GitHub ( [CODE_REPO_REDACTED] ).
 
 
 ## Associated Data
 
 
+## Supplementary Materials
+
+
 ## Data Availability Statement
 
-All alignments, trees, rate test results, selection test results, and phenotyping data are available on the [REDACTED_AUTHOR] lab's GitHub ( [GITHUB_REPO_REDACTED] ).
+All alignments, trees, rate test results, selection test results, and phenotyping data are available on the Lippman lab's GitHub ( [CODE_REPO_REDACTED] ).
