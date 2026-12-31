@@ -1,5 +1,48 @@
 # Empirical Calibration & Literature Error Estimation (`N = 200` Study)
 
+## v2 Calibration, Provenance Audit & Cross-Model Re-Anchoring Addendum (2026-12-31)
+
+*(All frozen v1 `Gemini 4 Argon` tables below remain preserved verbatim as the historical baseline.)*
+
+### A. WS1 — Cohort A1 Provenance Audit (`N = 50` Raw LLM-Nominated vs. `N = 40` Audited Internal-Flaw Primary Studies)
+
+In v1, Cohorts A1 and B1 were nominated from a prompt specification by an unguided LLM cohort-builder (`scripts/build_cohorts.py`, `scripts/expand_to_200.py`) to reduce human selection bias. Full provenance auditing (`calibration/cohorts_200.json`, `audit_status`) confirmed that Cohort B1 (`50/50`) is clean, while 10 of 50 raw Cohort A1 nominations were not internally flawed primary empirical studies—and header-de-identified BARS passed all 10 (`6.2–9.1 / 10.0`):
+
+- **Sound methodological frameworks consuming upstream consortium/draft data (`n = 4`):** `A24` Berg & Coop 2014 (`PMC4125079`, `9.1/10`, `ANON_20`, *Exemplary*; sound `Q_X` framework applied to GIANT height summary stats later revised by Berg et al. 2019), `A11` Field et al. 2016 (`PMC5182071`, `8.1/10`), `A23` Turchin et al. 2012 (`PMC3480734`, `7.4/10`), and `A30` Bakewell, Shi & Zhang 2007 (`PMC1863478`, `7.4/10`).
+- **External reanalysis / mathematical congruence cases (`n = 3`):** `A19` Nejman et al. 2020 (`PMC7757858`, `7.2/10`), `A07` van Dorp et al. 2020 (`PMC7199730`, `6.6/10`), and `A25` Rabosky 2014 (`PMC3935878`, `6.2/10`).
+- **Cohort-builder genre/polarity/title mis-pulls (`n = 3`):** `A35` Sallard et al. 2021 (`PMC7859469`, `7.8/10`, review article), `A42` Ledesma et al. 2022 (`PMC9488757`, `7.3/10`, methodological refutation), and `A36` Gralinski & Menachery 2020 (`PMC7077245`, `6.7/10`, Jan 2020 overview title/PMCID mix-up).
+
+| Cohort A1 Stratum | `N_A1, N_B1` | Mean A1 ± SD | Mean B1 ± SD | ROC-AUC | `Se (<5.0)` | `Sp (<5.0)` | `Se (<6.0)` | `Se (<6.5)` |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Raw agent-nominated Cohort A1 | 50, 50 | 4.42 ± 1.97 | 8.61 ± 0.93 | 0.9662 | 66.0% | 100.0% | 76.0% | 80.0% |
+| Excl. Berg & Coop 2014 (`A24`) only | 49, 50 | 4.33 ± 1.87 | 8.61 ± 0.93 | 0.9780 | 67.3% | 100.0% | 77.6% | 81.6% |
+| Excl. 3 GIANT upstream papers (`A11, A23, A24`) | 47, 50 | 4.18 ± 1.77 | 8.61 ± 0.93 | 0.9832 | 70.2% | 100.0% | 80.9% | 85.1% |
+| Audited internal-flaw primary studies (excl. 7 upstream + 3 mis-pulls) | **40, 50** | **3.68 ± 1.39** | **8.61 ± 0.93** | **0.9952** | **82.5%** | **100.0%** | **95.0%** | **97.5%** |
+
+### B. WS2 & WS3 — Pre-Registered Validation Cohort (`Cohort A2 / B2`, `N = 50`) & Cross-Model Re-Anchoring (`Neon` & `Helium`)
+
+Because `Gemini 4 Argon` (`gemini-4-argon`) was retired from standard catalogs in November 2026, we benchmarked **`Gemini 4 Neon (High)`** (`gemini-4-neon-high`) and **`Gemini Helium (High)`** (`gemini-helium-high`) in isolated, stateless, tool-free sessions (`235 / 235` OK, `num_turns = 1`, `0` URL/email leaks; commit `11bddae`) after pre-registering and pushing `calibration_v2/cohorts_v2_50.json`, scrubbed inputs, and SHA-256 hashes (commit `3b12b7d`) prior to running any review.
+
+#### 30-Paper Cross-Model Repeatability Anchor (`repeatability/v2_cross_model_30.json`)
+
+| Comparison | Pearson `r` | Spearman `ρ` | `ICC(2,1)` Consistency / Abs | Mean `Δ` (`SD`) | `<5.0` Agreement | `<6.0` Agreement | Median Latency |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `Gemini 4 Neon (High)` vs. `Argon` Mean3 | 0.9652 | 0.9698 | 0.9188 / 0.7974 | -1.224 (0.886) | 26/30 (86.7%) | 24/30 (80.0%) | 117.3s |
+| `Gemini Helium (High)` vs. `Argon` Mean3 | 0.9514 | 0.9517 | 0.8537 / 0.7298 | -1.238 (1.132) | 26/30 (86.7%) | 23/30 (76.7%) | 67.0s |
+| `Gemini Helium (High)` vs. `Neon (High)` | 0.9811 | 0.9860 | 0.9691 / 0.9701 | -0.013 (0.423) | 30/30 (100.0%) | 29/30 (96.7%) | ~1.75× faster |
+
+Linear anchor maps fitted strictly on the 30-paper repeatability anchor: `Argon_mean3 = -0.267 + 1.325 * Neon` (`Argon 5.0` → `3.98`, `Argon 6.0` → `4.73`) and `Argon_mean3 = -1.180 + 1.528 * Helium` (`Argon 5.0` → `4.04`, `Argon 6.0` → `4.70`). Verified `B1` anchor scores (`n = 10`): `6.73` (`Neon`, min `5.3`, `10/10 >= 5.0`) and `6.35` (`Helium`, min `5.5`, `10/10 >= 5.0`).
+
+#### Pre-Locked `Cohort A2 / B2` Validation (`N = 50`, Zero Post-Review Label Changes; `calibration_v2/results_v2_50.json`)
+
+- **`Cohort A2` (`n = 25`):** 2024–2026 open-access primary biomedical/epidemiological/bioinformatics articles retracted or issued Expressions of Concern in 2025–2026 strictly for internal statistical, analytical, coding, experimental-design, or text/table flaws (0–11 citations, median 2; median 33.9 KB).
+- **`Cohort B2` (`n = 25`):** 1:1 subfield- and year-matched (2024–2026) non-retracted primary research articles from selective flagship or society journals (0–54 citations, median 6; median 37.1 KB; 0% BARS author overlap; 0% `catalog.json` overlap).
+- **`Gemini 4 Neon (High)`:** `A2 = 3.23 ± 1.38` (median `3.3`) vs. `B2 = 5.42 ± 1.23` (median `5.6`), Welch `p = 3.2e-7`, **ROC-AUC = `0.8816` (`[0.7824, 0.9576]`)** (Core AUC `0.8520`). Raw `<5.0`: `Se = 20/25 (80.0%)`, `Sp = 17/25 (68.0%)`; raw `<6.0`: `Se = 25/25 (100.0%)`, `Sp = 11/25 (44.0%)`; anchor-adjusted `<3.98`: `Se = 18/25 (72.0%)`, `Sp = 21/25 (84.0%)` (`J = 0.56`). Against verified `B1` anchor (`n = 10`): **AUC = `0.9920`** (`23/25` `A2 < min(B1)`).
+- **`Gemini Helium (High)`:** `A2 = 3.46 ± 1.15` (median `3.4`) vs. `B2 = 5.34 ± 0.99` (median `5.3`), Welch `p = 1.5e-7`, **ROC-AUC = `0.8856` (`[0.7856, 0.9640]`)** (Core AUC `0.8528`). Raw `<5.0`: `Se = 20/25 (80.0%)`, `Sp = 19/25 (76.0%)`; raw `<6.0`: `Se = 25/25 (100.0%)`, `Sp = 8/25 (32.0%)`; `<4.0`: `Se = 18/25 (72.0%)`, `Sp = 24/25 (96.0%)` (`J = 0.68`). Against verified `B1` anchor (`n = 10`): **AUC = `0.9980`** (`24/25` `A2 < min(B1)`).
+- **Qualitative inspection (zero relabeling):** All 5 `A2` papers scoring `5.1–5.8` on `Neon` (`A2_10` `PMC13379683`, `A2_22` `PMC12630158`, `A2_15` `PMC12107082`, `A2_13` `PMC11740317`, `A2_14` `PMC11060085`) were offline spreadsheet, coding, or conversion-formula bugs invisible from prose alone; the remaining `20/25` scored `<= 4.3`. The lowest-scoring un-retracted `B2` peer (`B2_15`, `PMC12494219`, *Rheumatology (Oxford)*, `2.7` `Neon` / `2.6` `Helium`) exhibited genuine severe defects caught independently by both models (conflating *B. adolescentis* and *B. bifidum*, attributing butyrate synthesis to *Bifidobacterium*, single-cage `N_eff = 1` SCFA confounding, and Discussion statements inverting Results).
+
+---
+
 > **Executive Two-Paragraph Summary**
 >
 > Can an automated AI forensic reviewer detect fatal scientific flaws at the time of publication—and if we calibrate its sensitivity and specificity on ground-truth papers, what fraction of the broader computational biology and genomics literature is actually broken? To test this, we conducted a double-blinded forensic audit of 200 full-text manuscripts (stripped of titles, author names, affiliations, journals, and dates, and isolated from any post-publication commentary) across three cohorts: (A) 50 studies later retracted or formally refuted under post-publication scrutiny (e.g., contaminated cancer/placental/fetal microbiomes, flawed SARS-CoV-2 origin/clock claims, alignment-artifact selection scans, and confounded GWAS/clinical models), (B) 50 subfield- and genre-matched validated controls (43 replicated empirical discovery studies plus 7 foundational methods benchmarks), and (C) a stratified random "wild" sample of 100 unscrutinized papers across five subfields (20 each in molecular evolution, viral evolution, statistical genetics/GWAS, cancer/microbiome, and transcriptomics/ML). Using a standardized 7-pillar forensic rubric on a 1–10 scale, the double-blinded reviewer separated validated controls (Cohort B: mean 8.64, median 8.85; empirical controls alone: mean 8.64, median 9.00; 100% specificity at <5.5 and 96% at <6.5) from known invalid studies (Cohort A: mean 4.42, median 4.10) with an ROC-AUC of 0.969 (0.967 against empirical controls alone). On the 45 Cohort A papers whose flaws were internal to the manuscript's own methods, data, or tables (rather than hidden inside external consortium summary statistics like GIANT GWAS), the reviewer achieved 73.3% sensitivity (33/45) at a strict failure threshold (<5.0) and 86.7% sensitivity (39/45) for major flaws (<6.5), while paired comparison against unblinded reviews (r = 0.91) showed a mean +0.20-point shift when identifying metadata were visible (N=75 pairs; mean |Δ| = 0.70); the shift is +0.36 in low-prestige Cohort A and +0.33 in high-prestige Cohort B, so it is not prestige-specific (+0.15 excluding the version-mismatched ANON_26 pair).

@@ -1,0 +1,38 @@
+{
+  "id": "MANUSCRIPT_META_V2",
+  "pmid": "",
+  "doi": "",
+  "url": "https://github.com/veg/BARS",
+  "title": "Auditing biomedical literature with blinded AI peer review (v2 Blinded Self-Audit)",
+  "authors": "Kosakovsky Pond SL, Pond SJK, Weaver S, Zehr JD, Martin DP, Nekrutenko A.",
+  "authors_short": "Kosakovsky Pond SL et al. (Nekrutenko A.)",
+  "venue": "bioRxiv v2 Working Manuscript Draft (2026)",
+  "year": 2026,
+  "cohort": "Self-Audit",
+  "cohort_id": "META_V2",
+  "anon_id": "MANUSCRIPT_META_V2",
+  "domain": "Metascience & Biomedical Peer Review",
+  "reviewed_at": "2026-12-31T14:40:44.633583+00:00",
+  "scores": {
+    "rigor": 2.2,
+    "claims": 1.5,
+    "biology": 1.3,
+    "reproducibility": 1.4,
+    "overall": 6.4
+  },
+  "tier": "Mixed / Salvageable",
+  "model": "gemini-4-neon-high",
+  "rubric_version": "REVIEW_TEMPLATE v1.1",
+  "telemetry": {
+    "conversation_id": "2a2c2b60-87ef-453f-8f77-5d7540545498",
+    "duration_seconds": 214.310432,
+    "num_turns": 1,
+    "usage": {
+      "input_tokens": 63607,
+      "output_tokens": 34541,
+      "thinking_tokens": 27591,
+      "cache_read_tokens": 0,
+      "total_tokens": 98148
+    }
+  }
+}

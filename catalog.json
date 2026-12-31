@@ -1,5 +1,5 @@
 {
-  "total_records": 1778,
+  "total_records": 1779,
   "cohort_summaries": [
     {
       "experiment": "Calibration: Cohort B (Validated Controls)",
@@ -102,12 +102,12 @@
     },
     {
       "experiment": "Community / Issue-Triggered Reviews",
-      "n": 4,
-      "mean": 6.83,
-      "sd": 0.97,
-      "median": 6.85,
+      "n": 5,
+      "mean": 6.74,
+      "sd": 0.86,
+      "median": 6.4,
       "fail_50_pct": 0.0,
-      "flaw_65_pct": 50.0
+      "flaw_65_pct": 60.0
     }
   ],
   "records": [
@@ -46678,6 +46678,46 @@
       "model": "Gemini 4 Argon",
       "rubric_commit": "d0bda72bbe7d2fc22509e55e108c9d9daa14ff85",
       "review_date": "2026-10-29"
+    },
+    {
+      "uid": "CAL_META_V2",
+      "code": "META_V2",
+      "anon_id": "MANUSCRIPT_META_V2",
+      "experiment": "Community / Issue-Triggered Reviews",
+      "sampling_mode": "community_request",
+      "is_wild": false,
+      "pmcid": "",
+      "pmid": "",
+      "doi": "",
+      "url": "https://github.com/veg/BARS",
+      "title": "Auditing biomedical literature with blinded AI peer review (v2 Blinded Self-Audit)",
+      "authors": "Kosakovsky Pond SL, Pond SJK, Weaver S, Zehr JD, Martin DP, Nekrutenko A.",
+      "authors_short": "Kosakovsky Pond SL et al. (Nekrutenko A.)",
+      "journal": "bioRxiv v2 Working Manuscript Draft",
+      "year": 2026,
+      "decade": "2020s",
+      "subfield": "Metascience & Biomedical Peer Review",
+      "venue_tier": "Selective / Established",
+      "citedByCount": 0,
+      "overall": 6.4,
+      "rigor": 2.2,
+      "claims": 1.5,
+      "biology": 1.3,
+      "reproducibility": 1.4,
+      "sci_core_8": 5.0,
+      "tier": "Mixed / Salvageable",
+      "study_modality": "Not Annotated (Calibration)",
+      "tech_maturity": "Not Annotated (Calibration)",
+      "epistemic_stage": "Not Annotated (Calibration)",
+      "bias_category": "",
+      "verdict": "",
+      "review_path": "reviews/2026/blinded-ai-peer-review-meta-audit-v2/review.md",
+      "human_review_path": "",
+      "has_human_review": false,
+      "canonical_journal": "bioRxiv v2 Working Manuscript Draft",
+      "publisher_group": "Selective / Society / Academic",
+      "bmc_series": false,
+      "model": "Gemini 4 Argon"
     },
     {
       "uid": "SEC_TIME_ANON_0099",
