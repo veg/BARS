@@ -41,7 +41,7 @@ BANNED_LEAKS = [
     r"u24ai183870",
     r"\bs\.l\.k\.p\.",
     r"\ba\.n\.",
-    r"\bbars\b",
+    r"\bBARS\b",
 ]
 
 
@@ -64,7 +64,6 @@ def deidentify_tex(tex: str, label: str) -> str:
         (r"https?://usegalaxy\.org/?", "[REDACTED_SERVER]"),
         (r"veg/BARS", "[REDACTED_REPO]"),
         (r"spond/gemini-reviews", "[REDACTED_REPO]"),
-        (r"\\texttt\{BARS\}|\bBARS\b", "SYSTEM_X"),
         (r"Blinded AI Review System", "[REDACTED_SYSTEM_NAME]"),
         (r"Kosakovsky\s+Pond\s+et\s+al\.?", "[AUTHORS et al.]"),
         (r"Kosakovsky\s+Pond", "[AUTHOR_1]"),
@@ -73,9 +72,11 @@ def deidentify_tex(tex: str, label: str) -> str:
         (r"A\.N\.\\?\s*", "Author B "),
         (r"U24AI183870", "[GRANT_REDACTED]"),
         (r"spond@temple\.edu", "[EMAIL_REDACTED]"),
-        (r"spond", "[HANDLE_REDACTED]"),
-        (r"\\textbf\{|\}", lambda m: "" if m.group(0) == r"\textbf{" else "}"),
+        (r"\bspond\b", "[HANDLE_REDACTED]"),
+        (r"\\textbf\{([^}]*)\}", r"\1"),
     ]
+    # Replace uppercase acronym BARS case-sensitively so lowercase English "bars" stays intact
+    tex = re.sub(r"\\texttt\{BARS\}|\bBARS\b", "SYSTEM_X", tex)
     for pat, rep in replacements:
         tex = re.sub(pat, rep, tex, flags=re.I)
     # Strip remaining author/institution mentions defensively
@@ -104,7 +105,8 @@ def main() -> None:
     # Zero-leak gate
     leaks = []
     for pat in BANNED_LEAKS:
-        hits = re.findall(pat, scrubbed, flags=re.I)
+        flags = 0 if pat == r"\bBARS\b" else re.I
+        hits = re.findall(pat, scrubbed, flags=flags)
         if hits:
             leaks.append((pat, len(hits), hits[:3]))
     if leaks:

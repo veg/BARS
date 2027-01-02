@@ -115,7 +115,7 @@ Across all **`1,480` unique scrubbed full-text manuscripts** and **`1,568` gener
 | **35-Year Secular Trend (N=915)** | `915` | **6.57** $\pm$ 1.75 | **6.80** | **19.7%** | **41.5%** | [`SECULAR_TRENDS_AND_COVARIATES.md`](SECULAR_TRENDS_AND_COVARIATES.md) · [Explore](https://veg.github.io/BARS/#experiment=35-Year%20Secular%20Trend%20(N%3D915)) |
 | **Career Self-Audit: S. Pond (N=164)** | `164` | **7.53** $\pm$ 1.38 | **7.85** | **4.9%** | **20.7%** | [`SPOND_SELF_AUDIT.md`](SPOND_SELF_AUDIT.md) · [Explore](https://veg.github.io/BARS/#experiment=Career%20Self-Audit%3A%20S.%20Pond%20(N%3D164)) |
 | **Career Self-Audit: A. Nekrutenko (N=74)** | `74` | **7.68** $\pm$ 0.86 | **7.75** | **1.4%** | **8.1%** | [`ANTON_SELF_AUDIT.md`](ANTON_SELF_AUDIT.md) · [Explore](https://veg.github.io/BARS/#experiment=Career%20Self-Audit%3A%20A.%20Nekrutenko%20(N%3D74)) |
-| **Community / Issue-Triggered Reviews** | `5` | **6.74** $\pm$ 0.86 | **6.40** | **0.0%** | **60.0%** | [`PROTOCOL.md`](PROTOCOL.md) · [Explore](https://veg.github.io/BARS/#experiment=Community%20%2F%20Issue-Triggered%20Reviews) |
+| **Community / Issue-Triggered Reviews** | `5` | **6.92** $\pm$ 0.87 | **7.30** | **0.0%** | **40.0%** | [`PROTOCOL.md`](PROTOCOL.md) · [Explore](https://veg.github.io/BARS/#experiment=Community%20%2F%20Issue-Triggered%20Reviews) |
 
 *Complete machine-readable indices are committed in [`catalog.json`](catalog.json) (all cohorts) and [`index.json`](index.json) (calibration & issue ledger).*
 <!-- LEADERBOARD_END -->
